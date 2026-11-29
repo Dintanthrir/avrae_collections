@@ -37,7 +37,7 @@ def _convert_from_bb_counter(counter):
 
 def _convert_from_bb(automation):
     automations = []
-    if 'list' in typeof(automation.get('automation')):
+    if 'List' in typeof(automation.get('automation')):
         automations = automation.get('automation')
     else:
         automations = [automation.get('automation')]
