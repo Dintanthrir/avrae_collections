@@ -1,0 +1,76 @@
+!list -group "General Feats"
+---
+title: "Behold! My stuff."
+description: "Use `!mockalias equip -group <group> -item <item>` to add automations for an item to Aelar Wyn"
+fields:
+  - name: "Northlands General Feats"
+    value: "Battle Cry
+
+      Blessing of Angrboda and Bergelmir
+
+      Blessing of Heimdall
+
+      Blessing of Hel
+
+      Blessing of Njord
+
+      Blessing of Skadi
+
+      Blessing of the Snow Queen
+
+      Blessing of Tyr
+
+      Blood of the Berserker
+
+      Bloodied Resilience
+
+      Bloody Resolve
+
+      Boisterous Roar
+
+      Brazen Courage
+
+      Chosen by Fate
+
+      Combat Flyting
+
+      Faster Crafting
+
+      Frost-Touched
+
+      Greater Blessing of Baldur
+
+      Greater Blessing of Boreas
+
+      Greater Blessing of Freyr and Freyja
+
+      Greater Blessing of Jormungandr
+
+      Greater Blessing of Loki
+
+      Greater Blessing of Sif
+
+      Greater Blessing of Thor
+
+      Greater Blessing of Wotan
+
+      Heroic Rush
+
+      Ice Mastery
+
+      Lightning Mastery
+
+      Moon-Touched
+
+      Primal
+
+      Ravens' Friend
+
+      Surtr's Touch
+
+      Trickster's Toolbox
+    "
+---
+vars:
+  uvars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"

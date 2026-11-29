@@ -1,0 +1,85 @@
+!equip -group "Basic Rules" -item "Acid"
+---
+|+
+  multiline
+  !embed "-title" "**Aelar Wyn** equips Acid" "-desc" "Updating 1 abilities.
+  Avrae will prompt to overwrite existing abilities..." "-footer" "!mockalias equip -group <group name> -item <item name>" "-thumb" "https://example.invalid/aelar.png" "-f" "Created 0 counters:|‌"
+  !a import - name: Vial of Acid
+    automation:
+      - type: target
+        target: each
+        effects:
+          - type: attack
+            hit:
+              - type: damage
+                damage: 2d6 [acid]
+            miss: []
+            attackBonus: dexterityMod
+    _v: 2
+    verb: throws
+    phrase: As an action, you can splash the contents of this vial onto a creature
+      within 5 feet of you or throw the vial up to 20 feet, shattering it on
+      impact. In either case, make a ranged attack against a creature or object,
+      treating the acid as an improvised weapon. On a hit, the target takes 2d6
+      acid damage.
+    activation_type: 1
+  
+
+---
+vars:
+  uvars:
+    my_stuff: "Basic Rules Items: 9ead6d6d-d838-4ac0-985d-1fec79c72bc4"
+
+!equip -group "General Feats" -item "Blessing of Heimdall"
+---
+|
+  multiline
+  !embed "-title" "**Aelar Wyn** equips Blessing of Heimdall" "-desc" "Updating 2 abilities.
+  Avrae will prompt to overwrite existing abilities..." "-footer" "!mockalias equip -group <group name> -item <item name>" "-thumb" "https://example.invalid/aelar.png" "-f" "Created 2 counters:|Awareness of the Guardian
+  Vigilance"
+  !a import _v: 2
+  name: Awareness of the Guardian
+  verb: uses
+  proper: true
+  automation:
+  - type: counter
+    amount: '1'
+    counter: Awareness of the Guardian
+    errorBehaviour: raise
+  - type: target
+    target: self
+    effects:
+    - adv: 1
+      fail: []
+      type: check
+      ability:
+      - perception
+      success: []
+  - text: '**Awareness of the Guardian.** When you make a Wisdom (Perception) check,
+      you can decide to give yourself Advantage. You can do this a number of times per
+      day equal to your Proficiency Bonus, and you regain all uses when you finish a
+      Long Rest.'
+    type: text
+    title: ''
+  activation_type: 1
+
+  !a import _v: 2
+  name: Vigilance
+  verb: has
+  proper: true
+  automation:
+  - type: counter
+    amount: '1'
+    counter: Vigilance
+    errorBehaviour: warn
+  - text: '**Vigilance.** When you roll Initiative, you can reroll the check but must
+      use the new result. Once you use this feature, you must finish a Long Rest before
+      you can use it again.'
+    type: text
+    title: ''
+  activation_type: 2
+---
+vars:
+  uvars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"
+  

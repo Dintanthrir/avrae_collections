@@ -1,0 +1,36 @@
+stuff.groups()
+---
+- Northlands General Feats
+---
+vars:
+  svars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"
+
+stuff.items("Northlands General Feats")
+---
+- Battle Cry
+---
+vars:
+  svars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"
+
+stuff.get_automations("Northlands General Feats", "Battle Cry")
+---
+---
+vars:
+  svars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"
+
+stuff.get_automations("Northlands General Feats", "Blessing of Heimdall")
+---
+---
+vars:
+  svars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"
+
+stuff.get_automations("Basic Rules Items", "Acid")
+---
+---
+vars:
+  svars:
+    my_stuff: "Basic Rules Items: 9ead6d6d-d838-4ac0-985d-1fec79c72bc4"

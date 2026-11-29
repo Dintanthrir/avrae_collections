@@ -40,7 +40,17 @@ elif len(matching_items) > 1:
     err(f"\nMultiple matches for item `{item_search_str}`:\n`{matching_items}`")
 
 automations = stuff.get_automations(group=matching_groups[0], item=matching_items[0])
-automation_names = [load_yaml(automation)[0].name for automation in automations]
+automation_names = []
+for automation in automations:
+    if 'str' in typeof(automation):
+        automation = load_yaml(automation)
+
+    if 'Dict' in typeof(automation):
+        automation_names.append(automation.name)
+    elif 'List' in typeof(automation):
+        automation_names.append(load_yaml(automation)[0].name)
+    else:
+        err(f"unexpected data type: {typeof(automation)}")
 
 counters = stuff.get_counters(group=matching_groups[0], item=matching_items[0])
 deleted_counters = []

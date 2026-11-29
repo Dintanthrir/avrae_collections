@@ -1,0 +1,24 @@
+!unequip -group "Basic Rules" -item "Acid"
+---
+|
+  multiline
+  !embed "-title" "**Aelar Wyn** unequips Acid" "-desc" "Removing 1 abilities.
+  Avrae will prompt to remove abilities..." "-footer" "!mockalias unequip -group <group name> -item <item name>" "-thumb" "https://example.invalid/aelar.png" "-f" "Deleted 0 counters:|‌"
+  !a remove "Vial of Acid"
+---
+vars:
+  uvars:
+    my_stuff: "Basic Rules Items: 9ead6d6d-d838-4ac0-985d-1fec79c72bc4"
+
+!unequip -group "General Feats" -item "Blessing of Heimdall"
+---
+|
+  multiline
+  !embed "-title" "**Aelar Wyn** unequips Blessing of Heimdall" "-desc" "Removing 2 abilities.
+  Avrae will prompt to remove abilities..." "-footer" "!mockalias unequip -group <group name> -item <item name>" "-thumb" "https://example.invalid/aelar.png" "-f" "Deleted 0 counters:|‌"
+  !a remove "Awareness of the Guardian"
+  !a remove "Vigilance"
+---
+vars:
+  uvars:
+    my_stuff: "Northlands General Feats: 092e0997-8e64-41f8-94c6-dc271bb2537d"
