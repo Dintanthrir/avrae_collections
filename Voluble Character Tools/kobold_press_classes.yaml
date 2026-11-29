@@ -225,7 +225,7 @@
                     amount: "1"
                     errorBehaviour: raise
                   - type: roll
-                    dice: 1d{6 + 2*(caster.levels.get("Bard")//5}
+                    dice: 1d{6 + 2*(caster.levels.get("Bard"))//5}
                     name: bardic_inspiration
                     displayName: Bardic Inspiration
                   - type: text
@@ -302,7 +302,7 @@
                                   allowOverflow: false
                                   errorBehaviour: raise
                                 - type: roll
-                                  dice: 1d{6 + 2*(caster.levels.get("Bard")//5}
+                                  dice: 1d{6 + 2*(caster.levels.get("Bard"))//5}
                                   name: bardic_inspiration
                                   hidden: false
                                   displayName: Bardic Inspiration
