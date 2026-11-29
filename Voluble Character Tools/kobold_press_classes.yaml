@@ -50,6 +50,7 @@
                 proper: true
                 verb: has
                 activation_type: 2
+                list_display_override: Add `-d <weapon die>` to weapon attacks while raging.
         Crushing Steps:
           level: 6
           actions:
@@ -100,6 +101,7 @@
                 _v: 2
                 proper: true
                 activation_type: 2
+                list_display_override: Improve Brutal Strike and Hamstring Blow.
         Rage of the Titans:
           level: 14
           actions:
@@ -121,11 +123,12 @@
                       Greataxe deals 3d12, and so on).
 
 
-                      Use `-d <weapon die>` to add additional damage to weapon attacks e.g. `!a
+                      Use `-d 2<weapon die>` to add additional damage to weapon attacks e.g. `!a
                       "Greataxe" -d 2d12 -t ...`
                 _v: 2
                 proper: true
                 activation_type: 2
+                list_display_override: Add `-d 2<weapon die>` to weapon attacks while raging.
     Skald:
       parent: Bard
       counters:
@@ -163,6 +166,7 @@
                 proper: false
                 verb: speaks
                 activation_type: 2
+                list_display_override: Vicious Cantrip. Flyting Master.
               - name: Martial Training
                 automation:
                   - type: text
@@ -180,6 +184,7 @@
                 proper: true
                 verb: has
                 activation_type: 2
+                list_display_override: Proficiencies, Weapon as Sepllcasting Focus, one weapon mastery.
         Bragi's Rune of Speech:
           level: 6
           actions:
@@ -790,6 +795,7 @@
                 proper: true
                 verb: is
                 activation_type: 2
+                list_display_override: Advantage against being pushed, piloting water vehicles.
         Viking Weapon Mastery:
           level: 3
           actions:
@@ -803,9 +809,10 @@
                       with that weapon.
 
 
-                      Use `-d proficiencyBonus` to add the extra damage to an attack.
+                      Use `-d {proficiencyBonus}` to add the extra damage to an attack.
                 _v: 2
                 proper: true
+                list_display_override: Add `-d {proficiencyBonus}` to weapon attacks once per turn.
         Savage Charge:
           level: 7
           actions:
@@ -819,6 +826,7 @@
                       space of the target and do not provoke Opportunity Attacks.
                 _v: 2
                 proper: false
+                list_display_override: Charge through enemies.
         Call of the Northlands:
           level: 10
           actions:
@@ -844,6 +852,7 @@
                 _v: 2
                 proper: true
                 verb: knows the
+                list_display_override: Dragonslayer/Hardy Swimmer/Inured to Cold/Trollslayer
         Marauder's Reprisal:
           level: 15
           actions:
@@ -1129,6 +1138,7 @@
                 proper: true
                 verb: has
                 activation_type: 2
+                list_display_override: Use Charisma for Arcana and Religion checks.
           Spirit Guidance:
             level: 3
             actions:
@@ -1483,6 +1493,7 @@
                 proper: true
                 verb: uses
                 activation_type: 2
+                list_display_override: Swap objects subtly.
         Distant Switch:
           level: 6
           actions:
