@@ -43,7 +43,7 @@ def _convert_from_bb(automation):
         automations = [automation.get('automation')]
     return {
         'counters': [_convert_from_bb_counter(counter) for counter in automation.get('consumables', [])],
-        'automations': [dump_yaml(a) for a in automation.get('automation')],
+        'automations': [dump_yaml(a) for a in automations],
     }
 
 def _load_group(group):
