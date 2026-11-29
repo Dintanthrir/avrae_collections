@@ -985,20 +985,49 @@
           level: 7
           actions:
             - |
-              - name: Thunderous Aura
-                automation:
-                  - type: text
-                    text: >-
-                      You and your allies have Immunity to Thunder damage while in your Aura of
-                      Protection.
+              name: Thunderous Aura
+              automation:
+                - type: target
+                  target: self
+                  effects:
+                    - type: ieffect2
+                      name: Thunderous Aura
+                      effects:
+                        immunities:
+                          - thunder
+                      attacks:
+                        - attack:
+                            _v: 2
+                            name: Share Thunderous Aura
+                            automation:
+                              - type: target
+                                target: all
+                                effects:
+                                  - type: ieffect2
+                                    name: Thunderous Aura
+                                    effects:
+                                      immunities:
+                                        - thunder
+                                    buttons:
+                                      - label: Leave Thunderous Aura
+                                        automation:
+                                          - type: remove_ieffect
+                                        style: "2"
+                            verb: uses
+                            proper: true
+                            activation_type: 2
+                - type: text
+                  text: >-
+                    You and your allies have Immunity to Thunder damage while in your Aura of
+                    Protection.
 
 
-                      Also, when you cast Find Steed, you can choose your Faithful Steed's
-                      attacks to deal Thunder damage instead of its typical damage.
-                _v: 2
-                proper: false
-                verb: has
-                activation_type: 2
+                    Also, when you cast Find Steed, you can choose your Faithful Steed's
+                    attacks to deal Thunder damage instead of its typical damage.
+              _v: 2
+              verb: has
+              proper: false
+              activation_type: 2
         Valorous Soul:
           level: 15
           actions:
