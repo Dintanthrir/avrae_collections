@@ -113,7 +113,7 @@
   },
   {
     "id": "cmwx1blg100iq01pdhaketyw3",
-    "name": "Blessing of Angrboda and Bergelmir ",
+    "name": "Blessing of Angrboda and Bergelmir",
     "description": "",
     "tag": "",
     "collectionId": "cmwx0q7j000in01pdvc974qgu",
