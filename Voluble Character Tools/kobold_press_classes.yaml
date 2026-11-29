@@ -1596,7 +1596,7 @@
               - name: Painful Unreality
                 automation:
                   - type: roll
-                    dice: 8d6[fire]
+                    dice: 4d10[psychic]
                     name: damage
                   - type: target
                     target: all
