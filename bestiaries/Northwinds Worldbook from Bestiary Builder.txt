@@ -773,7 +773,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-5[healing]"
+                    "damage": "-5[heal]"
                   }
                 ]
               },
@@ -4433,7 +4433,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-15[healing]"
+                    "damage": "-15[heal]"
                   }
                 ]
               }
@@ -6547,7 +6547,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-10[healing]"
+                    "damage": "-10[heal]"
                   }
                 ]
               },
@@ -6963,7 +6963,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-15[healing]"
+                    "damage": "-15[heal]"
                   }
                 ]
               }
@@ -18786,7 +18786,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-5[healing]"
+                    "damage": "-5[heal]"
                   }
                 ]
               },
@@ -20409,7 +20409,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-3d6[healing]"
+                    "damage": "-3d6[heal]"
                   }
                 ]
               },
@@ -21570,7 +21570,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-15[healing]"
+                    "damage": "-15[heal]"
                   }
                 ]
               },

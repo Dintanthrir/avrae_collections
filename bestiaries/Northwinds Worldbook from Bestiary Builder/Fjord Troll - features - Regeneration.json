@@ -8,7 +8,7 @@
       "effects": [
         {
           "type": "damage",
-          "damage": "-15[healing]"
+          "damage": "-15[heal]"
         }
       ]
     }
