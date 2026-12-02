@@ -1,0 +1,36 @@
+{
+  "_v": 2,
+  "name": "Electrifying Flesh",
+  "automation": [
+    {
+      "dice": "1d6 [Lightning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "A lightning giant's flesh constantly sparks with electricity. A creature striking a lightning giant with a melee weapon must succeed on a DC 16 Constitution saving throw or take 3 (1d6) Lightning damage, or 5 (1d10) damage if the weapon is made out of a conductive metal such as iron. A lightning giant can suppress this ability with a Bonus Action.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Lightning Giant"
+}

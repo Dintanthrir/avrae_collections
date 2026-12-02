@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d10 + 3 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +6, reach 5 ft. *Hit:* 14 (2d10 + 3) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Peony Dragon"
+}

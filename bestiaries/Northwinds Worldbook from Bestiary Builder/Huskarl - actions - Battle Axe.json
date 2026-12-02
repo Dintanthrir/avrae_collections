@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Battle Axe",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d10 + 2 [Slashing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (1d10 + 2) Slashing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Huskarl"
+}

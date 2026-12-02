@@ -1,0 +1,25 @@
+{
+  "_v": 2,
+  "name": "Legendary Resistance (4/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Legendary Resistance Used",
+          "type": "ieffect2",
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "If the jotun fails a saving throw, it can choose to succeed instead.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Jotun"
+}

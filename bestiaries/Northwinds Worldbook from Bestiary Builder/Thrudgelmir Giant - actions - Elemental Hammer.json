@@ -1,0 +1,40 @@
+{
+  "_v": 2,
+  "name": "Elemental Hammer",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d8 + 8 [Bludgeoning]",
+              "overheal": false
+            },
+            {
+              "dice": "1d6",
+              "name": "damage_type",
+              "type": "roll",
+              "displayName": "Damage Type"
+            },
+            {
+              "type": "damage",
+              "damage": "2d8[{['acid', 'cold', 'fire', 'lightning', 'poison', 'thunder'][damage_type]}]"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "12"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +12 to hit, reach 10 ft., one target. *Hit:* 26 (4d8 + 8) Bludgeoning damage plus 9 (2d8) damage (roll 1d6 to determine damage type: 1. Acid, 2. Cold, 3. Fire, 4. Lightning, 5. Poison, 6. Thunder).",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Thrudgelmir Giant"
+}

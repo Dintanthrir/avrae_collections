@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Evade",
+  "automation": [
+    {
+      "text": "*Trigger:* The jarl is Bloodied and is hit by an attack. *Response:* The jarl adds 3 to its AC against that attack. If that causes the attack to miss, the jarl can move up to half its Speed away from the attacker without provoking Opportunity Attacks.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Jarl"
+}

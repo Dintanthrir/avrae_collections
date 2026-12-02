@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Entrap",
+  "automation": [
+    {
+      "text": "Fafnir moves up to half his Speed and makes one Constrict attack.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Fafnir"
+}

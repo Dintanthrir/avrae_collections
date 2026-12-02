@@ -1,0 +1,66 @@
+{
+  "_v": 2,
+  "name": "Tense Muscles (Recharge 6).",
+  "automation": [
+    {
+      "type": "counter",
+      "amount": "0",
+      "counter": "Tense Muscles Counter",
+      "errorBehaviour": "ignore"
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-({lastCounterRequestedAmount}/2)[restored]"
+        },
+        {
+          "name": "Tense Muscles Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Tense Muscles",
+              "label": "Recharge Tense Muscles",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Tense Muscles!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Tense Muscles!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 6",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Great Ogre"
+}

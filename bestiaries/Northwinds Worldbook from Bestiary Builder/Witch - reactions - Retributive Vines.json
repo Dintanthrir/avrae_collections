@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Retributive Vines",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "desc": "Restrained.",
+          "name": "Retributive Vines",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "1"
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* The witch takes 5 or more damage from an attacker it can see. *Response:* Vines grow out of the ground to wrap around the attacker. The target has the Restrained condition until the start of its next turn.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Witch"
+}

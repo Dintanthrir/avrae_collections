@@ -1,0 +1,23 @@
+{
+  "_v": 2,
+  "name": "Regeneration",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-10[healing]"
+        }
+      ]
+    },
+    {
+      "text": "The gilitrutt troll regains 10 Hit Points at the start of each of its turns. If the troll takes Acid or Fire damage, this trait doesn't function on the troll's next turn. The troll dies only if it starts its turn with 0 Hit Points and doesn't regenerate.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Gilitrutt Troll"
+}

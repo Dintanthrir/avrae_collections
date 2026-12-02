@@ -1,0 +1,50 @@
+{
+  "_v": 2,
+  "name": "Bind Fates (1/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": 1,
+      "effects": [
+        {
+          "dc": "17",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Any damage or condition the target suffers is inflicted on the ally to which it is bound instead, and vice versa.",
+              "name": "Bind Fates",
+              "type": "ieffect2",
+              "effects": {},
+              "save_as": "bind_fates"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "condition",
+      "onTrue": [],
+      "onFalse": [
+        {
+          "type": "target",
+          "target": 2,
+          "effects": [
+            {
+              "desc": "Any damage or condition the target suffers is inflicted on the ally to which it is bound instead, and vice versa.",
+              "name": "Bind Fates",
+              "type": "ieffect2",
+              "parent": "bind_fates",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "condition": "lastSaveDidPass"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Skein Witch"
+}

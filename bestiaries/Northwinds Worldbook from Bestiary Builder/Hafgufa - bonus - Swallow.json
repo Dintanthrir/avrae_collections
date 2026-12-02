@@ -1,0 +1,98 @@
+{
+  "_v": 2,
+  "name": "Swallow",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "18",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Blinded and Restrained",
+              "name": "Swallowed",
+              "type": "ieffect2",
+              "buttons": [],
+              "effects": {
+                "save_dis": [
+                  "dex"
+                ],
+                "attack_advantage": "-1"
+              },
+              "save_as": "swallowed"
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Swallowing",
+          "type": "ieffect2",
+          "parent": "swallowed",
+          "buttons": [
+            {
+              "verb": "begins to Digest",
+              "label": "Digest",
+              "style": "3",
+              "automation": [
+                {
+                  "type": "target",
+                  "target": "parent",
+                  "effects": [
+                    {
+                      "type": "damage",
+                      "damage": "8d6[acid]"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "verb": "might be forced to Regurgitate",
+              "label": "Regurgitate",
+              "style": "4",
+              "automation": [
+                {
+                  "type": "target",
+                  "target": "self",
+                  "effects": [
+                    {
+                      "dc": "20",
+                      "adv": 0,
+                      "fail": [
+                        {
+                          "type": "remove_ieffect",
+                          "removeParent": "always"
+                        }
+                      ],
+                      "stat": "con",
+                      "type": "save",
+                      "success": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Strength Saving Throw:* DC 18 One Large or smaller creature within 5 feet that is Grappled by the hafgufa (it can have up to six creatures swallowed at a time). *Failure:* The target is swallowed, and the Grappled condition ends. A swallowed creature has the Blinded and Restrained conditions, it has Total Cover against attacks and other effects outside the hafgufa, and it takes 28 (8d6) Acid damage at the start of each of the hafgufa's turns.\r\n\r\nIf the hafgufa takes 40 damage or more on a single turn from a creature inside it, the hafgufa must succeed on a DC 20 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 10 feet of the hafgufa and has the Prone condition. If the hafgufa dies, any swallowed creature no longer has the Restrained condition and can escape from the corpse using 20 feet of movement, exiting Prone.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Hafgufa"
+}

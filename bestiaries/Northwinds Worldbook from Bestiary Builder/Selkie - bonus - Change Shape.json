@@ -1,0 +1,29 @@
+{
+  "_v": 2,
+  "name": "Change Shape",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Seal Form",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "uses Change Shape",
+              "label": "Change Shape",
+              "style": "3",
+              "automation": []
+            }
+          ],
+          "effects": {
+            "ac_bonus": "2"
+          }
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Selkie"
+}

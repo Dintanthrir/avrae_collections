@@ -1,0 +1,142 @@
+{
+  "_v": 2,
+  "name": "Grasping Vines (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Grasping Vines Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Grasping Vines",
+              "label": "Recharge Grasping Vines",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Grasping Vines!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Grasping Vines!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "dice": "4d8[piercing]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "18",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "Escape DC 19. Restrained.",
+              "name": "Grappled by {{caster.name}}",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "tries to escape from {{caster.name}}'s grapple",
+                  "label": "Escape {{caster.name}}'s grapple",
+                  "style": "1",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "19",
+                          "fail": [],
+                          "type": "check",
+                          "ability": [
+                            "athletics",
+                            "acrobatics"
+                          ],
+                          "success": [
+                            {
+                              "type": "remove_ieffect",
+                              "removeParent": "if_no_children"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "verb": "is restrained by",
+                  "label": "Grasping Vines",
+                  "style": "4",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "type": "damage",
+                          "damage": "4d8 [piercing]"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "save_as": "grapple"
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "{damage}/2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The monster spews fire in a 60-foot line that is 5 feet wide. Each creature in that line must make a DC 18 Dexterity saving throw, taking 54 (12d8) fire damage on a failed save, or half as much damage on a successful one.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wisteria Dragon "
+}

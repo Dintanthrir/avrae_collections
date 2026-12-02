@@ -1,0 +1,23 @@
+{
+  "_v": 2,
+  "name": "Regeneration",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-5[healing]"
+        }
+      ]
+    },
+    {
+      "text": "The trollkin regains 5 hp at the start of its turn. If the trollkin takes Acid or Fire damage, this trait doesn't function at the start of the trollkin's next turn. The trollkin dies only if it starts its turn with 0 hp and doesn't regenerate.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Trollkin Raider"
+}

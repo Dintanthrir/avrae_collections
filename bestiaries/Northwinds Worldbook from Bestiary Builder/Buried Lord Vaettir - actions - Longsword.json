@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Longsword",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 5 [Slashing] + 1d6 [Necrotic]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 14 (2d8 + 5) Slashing damage plus 3 (1d6) Necrotic damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Buried Lord Vaettir"
+}

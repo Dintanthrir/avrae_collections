@@ -1,0 +1,32 @@
+{
+  "_v": 2,
+  "name": "Intimidate",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "14",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Intimidated",
+              "type": "ieffect2",
+              "effects": {
+                "attack_advantage": "-1"
+              },
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Warlord"
+}

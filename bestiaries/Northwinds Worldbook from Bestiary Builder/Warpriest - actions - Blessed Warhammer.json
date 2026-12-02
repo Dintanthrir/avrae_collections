@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Blessed Warhammer",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 3 [Bludgeoning] + 3d8 [{choice or 'Radiant'}}]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +6 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) Bludgeoning damage plus 13 (3d8) Radiant or Necrotic damage (warpriest's choice).\r\n\r\nUse `-choice` to pick the damage type.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Warpriest"
+}

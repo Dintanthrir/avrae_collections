@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Talons",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Slashing] + 1d10 [Poison]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +6, reach 10 ft. *Hit:* 10 (2d6 + 3) Slashing damage plus 5 (1d10) Poison damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Larkspur Dragon"
+}

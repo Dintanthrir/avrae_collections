@@ -1,0 +1,95 @@
+{
+  "_v": 2,
+  "name": "Static Discharge (Recharge 6 or Special)",
+  "automation": [
+    {
+      "dice": "6d6 [Lightning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "end": true,
+              "name": "Stunned",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Static Discharge Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Static Discharge",
+              "label": "Recharge Static Discharge",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Static Discharge!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Static Discharge!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 6",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 15 All creatures in a 20-foot radius Sphere surrounding the lightning giant. *Failure:* 21 (6d6) Lightning Damage, and the target has the Stunned condition until the end of its next turn. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lightning Giant"
+}

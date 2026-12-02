@@ -1,0 +1,23 @@
+{
+  "_v": 2,
+  "name": "Healing Light (3/Day)",
+  "automation": [
+    {
+      "dice": "6d8",
+      "name": "healing",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-{healing}[healing]"
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Apple Tree Dragon"
+}

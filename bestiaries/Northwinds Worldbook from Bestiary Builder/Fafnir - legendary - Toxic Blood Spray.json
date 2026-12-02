@@ -1,0 +1,47 @@
+{
+  "_v": 2,
+  "name": "Toxic Blood Spray",
+  "automation": [
+    {
+      "dice": "4d4 [Poison]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "17",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "end": true,
+              "name": "Poisoned",
+              "type": "ieffect2",
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "1"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 17 Each creature within 20 feet of Fafnir. *Failure:* 10 (4d4) Poison damage, and the target has the Poisoned condition until the end of the target's next turn. *Failure or Success:* Fafnir cannot take this action again until the start of his next turn. Fafnir can only use this ability if he's missing at least one of its Hit Points.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Fafnir"
+}

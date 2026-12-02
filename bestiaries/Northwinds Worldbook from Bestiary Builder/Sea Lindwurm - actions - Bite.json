@@ -1,0 +1,82 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "3d10 + 5 [Piercing]",
+              "overheal": false
+            },
+            {
+              "dc": "14",
+              "adv": 0,
+              "fail": [
+                {
+                  "desc": "Restrained",
+                  "name": "Paralyzing Toxin",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "verb": "suffers from Paralyzing Toxin",
+                      "label": "Paralyzing Toxin",
+                      "style": "4",
+                      "automation": [
+                        {
+                          "type": "target",
+                          "target": "self",
+                          "effects": [
+                            {
+                              "dc": "14",
+                              "adv": 0,
+                              "fail": [
+                                {
+                                  "desc": "Paralyzed",
+                                  "name": "Paralyzing Toxin",
+                                  "type": "ieffect2",
+                                  "effects": {},
+                                  "duration": "600"
+                                }
+                              ],
+                              "stat": "con",
+                              "type": "save",
+                              "success": [
+                                {
+                                  "type": "remove_ieffect"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "8"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +8 to hit, reach 10 ft., one target. *Hit:* 21 (3d10 + 5) Piercing damage. The target is also subject to the sea lindwurm's paralyzing toxin. *Constitution Saving Throw:* DC 14. *First Failure:* The creature has the Restrained condition. The target repeats the save at the end of its next turn if it's still Restrained, ending the effect on itself on a success. *Second Failure:* The target has the Paralyzed condition for 1 hour.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Sea Lindwurm"
+}

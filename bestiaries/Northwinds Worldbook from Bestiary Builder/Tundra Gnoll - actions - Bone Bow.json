@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bone Bow",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d10 + 2 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +4 to hit, range 150/600 ft., one target. *Hit:* 7 (1d10 + 2) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Tundra Gnoll"
+}

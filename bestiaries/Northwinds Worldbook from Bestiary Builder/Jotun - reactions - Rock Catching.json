@@ -1,0 +1,18 @@
+{
+  "_v": 2,
+  "name": "Rock Catching",
+  "automation": [
+    {
+      "dice": "1d20 + 30",
+      "name": "reduction",
+      "type": "roll"
+    },
+    {
+      "text": "*Trigger:* The jotun is hit by a ranged weapon attack. *Response:* The jotun reduces the damage by 1d20 + 30. If this reduces the damage to 0, the jotun can throw the weapon or ammunition at a creature within 60 feet of it, using the same attack roll total and damage total of the originating creature.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Jotun"
+}

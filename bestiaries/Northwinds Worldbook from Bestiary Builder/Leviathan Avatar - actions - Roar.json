@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Roar",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "10",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Frightened of {{caster.name}}.",
+              "name": "Frightened",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Leviathan Avatar"
+}

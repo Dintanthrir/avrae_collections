@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Spear",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d6 + 3 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +5 to hit, reach 5 ft. or range 20/60 ft., one target. *Hit:* 6 (1d6 + 3) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Trollkin Raider"
+}

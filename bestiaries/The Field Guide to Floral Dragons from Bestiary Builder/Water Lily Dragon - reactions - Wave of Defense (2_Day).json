@@ -1,0 +1,27 @@
+{
+  "_v": 2,
+  "name": "Wave of Defense (2/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "14",
+          "adv": 0,
+          "fail": [],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "When an attack is made against a creature on the dragon\u2019s back, the dragon can use its reaction to smack its front flippers against the water\u2019s surface, imposing disadvantage on the roll. Whether the attack hits or misses, the attacker must then succeed on a DC 14 Strength saving throw or be pushed 15 feet away from the dragon.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Water Lily Dragon"
+}

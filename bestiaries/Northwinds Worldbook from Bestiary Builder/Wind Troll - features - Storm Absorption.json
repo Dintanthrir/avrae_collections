@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Storm Absorption",
+  "automation": [
+    {
+      "text": "Whenever the wind troll is subjected to Lightning or Thunder damage, it regains a number of Hit Points equal to the Lightning and Thunder damage dealt.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Wind Troll"
+}

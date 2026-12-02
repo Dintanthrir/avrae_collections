@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Hoof",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 3 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +5 to hit, reach 5 ft., one creature. *Hit:* 12 (2d8 + 3) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Sleipnirspringr"
+}

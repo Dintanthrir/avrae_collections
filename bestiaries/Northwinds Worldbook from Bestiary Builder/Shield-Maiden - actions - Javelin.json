@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Javelin",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d6 + 3 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +5 to hit, range 30/120 ft., one target. *Hit:* 6 (1d6 + 3) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Shield-Maiden"
+}

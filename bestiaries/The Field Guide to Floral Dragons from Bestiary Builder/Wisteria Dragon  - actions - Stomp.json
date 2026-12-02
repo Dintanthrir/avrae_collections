@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Stomp",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 7 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "13"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +13, reach 5 ft. *Hit:* 14 (2d6 + 7) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wisteria Dragon "
+}

@@ -1,0 +1,71 @@
+{
+  "_v": 2,
+  "name": "Torrential Tune (2/day)",
+  "automation": [
+    {
+      "dice": "4d6 [Bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Torrential Tune Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "The Fossegrim plays its musical instrument, conjuring a wave of water to crash down upon its enemies. *Dexterity Saving Throw:* DC 15 All creatures in a 20-foot Cone. *Failure:* 14 (4d6) Bludgeoning damage, and the target has the Prone condition. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fossegrim"
+}

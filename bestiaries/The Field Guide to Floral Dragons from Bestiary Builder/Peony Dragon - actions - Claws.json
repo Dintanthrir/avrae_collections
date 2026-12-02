@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Claws",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Slashing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +6, reach 5 ft. *Hit:* 10 (2d6 + 3) Slashing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Peony Dragon"
+}

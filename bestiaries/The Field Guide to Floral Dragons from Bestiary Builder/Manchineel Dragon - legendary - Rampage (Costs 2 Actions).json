@@ -1,0 +1,42 @@
+{
+  "_v": 2,
+  "name": "Rampage (Costs 2 Actions)",
+  "automation": [
+    {
+      "dice": "3d12 [bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "26",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Stunned",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "The dragon moves up to its speed in a straight line without provoking opportunity attacks. Each creature in its path is targeted once by the following effect. *Dexterity Saving Throw:* DC 26. Failure: 19 (3d12) bludgeoning damage and has the Stunned condition until the start of the dragon\u2019s next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Manchineel Dragon"
+}

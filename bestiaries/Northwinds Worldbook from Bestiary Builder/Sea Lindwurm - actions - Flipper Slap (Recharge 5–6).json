@@ -1,0 +1,95 @@
+{
+  "_v": 2,
+  "name": "Flipper Slap (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "4d6 [Bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "end": true,
+              "name": "Stunned",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Flipper Slap Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Flipper Slap",
+              "label": "Recharge Flipper Slap",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Flipper Slap!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Flipper Slap!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 16 All creatures in a 10-foot radius Sphere around the sea lindwurm. *Failure:* 14 (4d6) Bludgeoning damage, and the creature has the Stunned condition until the end of its next turn. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Sea Lindwurm"
+}

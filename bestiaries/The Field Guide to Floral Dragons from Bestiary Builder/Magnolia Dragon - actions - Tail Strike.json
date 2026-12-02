@@ -1,0 +1,58 @@
+{
+  "_v": 2,
+  "name": "Tail Strike",
+  "automation": [
+    {
+      "dice": "2d8 + 4 [Bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The dragon uses its tail to attempt to knock another creature off balance. *Strength Saving Throw:* DC 15, one Large or smaller creature within 10 feet. *Failure:* 13 (2d8 + 4) Bludgeoning damage and target has the Prone condition. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Magnolia Dragon"
+}

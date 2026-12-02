@@ -1,0 +1,107 @@
+{
+  "_v": 2,
+  "name": "Corpse Breath (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Poisoned",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Poisoned",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "10",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Used Corpse Breath",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to",
+              "label": "Recharge Corpse Breath",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll"
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "text": "{target.name} recharges their Corpse Breath!",
+                      "type": "text",
+                      "title": ""
+                    },
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "Corpse Breath does not recharge.",
+                      "type": "text",
+                      "title": ""
+                    }
+                  ],
+                  "condition": "recharge > 5"
+                }
+              ]
+            }
+          ],
+          "effects": {}
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Buried Lord Vaettir"
+}

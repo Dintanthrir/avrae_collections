@@ -1,0 +1,46 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 5 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        },
+        {
+          "type": "condition",
+          "onTrue": [
+            {
+              "end": true,
+              "desc": "Frightened of {caster.name}.",
+              "name": "Frightened",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "2",
+              "tick_on_caster": true
+            }
+          ],
+          "onFalse": [],
+          "condition": "lastAttackDidCrit"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) Piercing damage. On a Critical Hit, the target has the Frightened condition until the end of the grendelkyn's next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Grendelkyn"
+}

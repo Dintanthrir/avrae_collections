@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Ancient Imprisonment",
+  "automation": [
+    {
+      "text": "Rage and terror at Nidhogg's imprisonment by Wotan reverberates down the generations within his brood. When rolling saves against effects that cause the Restrained or Grappled condition, as well as any that would entrap it, the Nidhogg spawn drake has Disadvantage.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Nidhogg-Blooded Drake"
+}

@@ -1,0 +1,61 @@
+{
+  "_v": 2,
+  "name": "Rotten Shake (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Rotten Shake Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Rotten Shake",
+              "label": "Recharge Rotten Shake",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Rotten Shake!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Rotten Shake!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 13 Each creature within 5 feet of the garmr. *Failure:* The target is infested with maggots (see Maggoty Hide).",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Garmr"
+}

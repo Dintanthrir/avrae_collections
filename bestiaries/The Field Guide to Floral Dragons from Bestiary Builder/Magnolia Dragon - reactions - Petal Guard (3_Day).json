@@ -1,0 +1,23 @@
+{
+  "_v": 2,
+  "name": "Petal Guard (3/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "name": "Petal Guard",
+          "type": "ieffect2",
+          "effects": {
+            "ac_bonus": "5"
+          },
+          "duration": "1",
+          "tick_on_caster": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Magnolia Dragon"
+}

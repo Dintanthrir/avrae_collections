@@ -1,0 +1,40 @@
+{
+  "_v": 2,
+  "name": "Windstorm (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "2d8 [Bludgeoning] + 2d8 [Thunder]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "*Strength Saving Throw:* DC 15 Each creature in a 20-foot radius around the troll. *Failure:* 9 (2d8) Bludgeoning damage plus 9 (2d8) Thunder damage, and the target is pushed up to 10 feet away from the troll. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wind Troll"
+}

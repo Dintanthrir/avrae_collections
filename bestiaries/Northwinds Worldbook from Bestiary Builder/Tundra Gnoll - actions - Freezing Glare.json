@@ -1,0 +1,36 @@
+{
+  "_v": 2,
+  "name": "Freezing Glare",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "12",
+          "adv": 0,
+          "fail": [
+            {
+              "end": true,
+              "desc": "Speed = 0",
+              "name": "Chilled",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 12 One creature within 20 feet of the tundra gnoll. *Failure:* The creature's Speed is reduced to 0 feet until the end of its next turn by a supernatural chill.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Tundra Gnoll"
+}

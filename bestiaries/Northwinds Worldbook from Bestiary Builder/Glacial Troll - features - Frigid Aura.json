@@ -1,0 +1,14 @@
+{
+  "_v": 2,
+  "name": "Frigid Aura",
+  "phrase": "Nonmagical flames within 15 feet of the troll are snuffed out. Ongoing magical flames, such as those from a Flaming Sphere or Wall of Fire spell, also have a chance of being snuffed out. If any part of such a magical flame overlaps with the aura, the caster must make a DC 16 Constitution saving throw. *Failure:* The spell ends. If the caster succeeds on the save, they do not need to make additional saves for that casting of that spell.",
+  "automation": [
+    {
+      "text": "",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Glacial Troll"
+}

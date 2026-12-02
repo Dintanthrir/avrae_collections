@@ -1,0 +1,76 @@
+{
+  "_v": 2,
+  "name": "Call to Arms (Recharge 6)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "name": "Call to Arms",
+          "type": "ieffect2",
+          "effects": {
+            "attack_advantage": "1"
+          },
+          "duration": "1",
+          "tick_on_caster": true
+        }
+      ]
+    },
+    {
+      "text": "Up to three creatures of the shield-maiden's choice that are within 30 feet of her and can hear her gain Advantage on attack rolls until the start of the shield-maiden's next turn.",
+      "type": "text",
+      "title": ""
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Call to Arms Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Call to Arms",
+              "label": "Recharge Call to Arms",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Call to Arms!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Call to Arms!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 6",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Shield-Maiden"
+}

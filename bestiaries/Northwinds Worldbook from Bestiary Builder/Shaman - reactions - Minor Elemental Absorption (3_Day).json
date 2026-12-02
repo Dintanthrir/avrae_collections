@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Minor Elemental Absorption (3/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Minor Elemental Absorption Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* The shaman takes Acid, Cold, Fire, Lightning, or Thunder damage. *Response:* The shaman gives itself Resistance to that instance of damage.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Shaman"
+}

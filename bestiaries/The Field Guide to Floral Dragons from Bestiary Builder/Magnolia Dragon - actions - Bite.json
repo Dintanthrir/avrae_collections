@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d10 + 4 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +7, reach 10 ft. *Hit:* 15 (2d10 + 4) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Magnolia Dragon"
+}

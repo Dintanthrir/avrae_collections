@@ -1,0 +1,14 @@
+{
+  "_v": 2,
+  "name": "Flying Charge",
+  "verb": "makes",
+  "automation": [
+    {
+      "text": "The wind troll flies up to half its Fly Speed.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Wind Troll"
+}

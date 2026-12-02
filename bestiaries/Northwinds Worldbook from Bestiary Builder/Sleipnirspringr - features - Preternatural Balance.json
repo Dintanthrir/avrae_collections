@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Preternatural Balance",
+  "automation": [
+    {
+      "text": "Sleipnirspringr automatically succeed on saving throws against the Prone condition, and they cannot be Pushed or Pulled through nonmagical means.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Sleipnirspringr"
+}

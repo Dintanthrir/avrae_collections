@@ -1,0 +1,78 @@
+{
+  "_v": 2,
+  "name": "Noxious Floral Presence (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Exhaustion",
+              "type": "ieffect2",
+              "effects": {},
+              "stacking": true
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Noxious Floral Presence",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        },
+        {
+          "name": "Noxious Floral Presence Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Noxious Floral Presence",
+              "label": "Recharge Noxious Floral Presence",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Noxious Floral Presence!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Noxious Floral Presence!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Ornithogalum Dragon"
+}

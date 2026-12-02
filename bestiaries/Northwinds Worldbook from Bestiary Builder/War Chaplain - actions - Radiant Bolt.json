@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Radiant Bolt",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d10 + 2 [Radiant]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +4 to hit, range 90 ft., one target. *Hit:* 13 (2d10 + 2) Radiant damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "War Chaplain"
+}

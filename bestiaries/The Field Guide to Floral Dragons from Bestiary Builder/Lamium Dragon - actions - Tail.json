@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d12 + 9 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "14"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +14, reach 20 ft. *Hit:* 22 (2d12 + 9) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lamium Dragon"
+}

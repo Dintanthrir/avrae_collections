@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Verdant Bolt",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "3d6 + 4 [Radiant]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +7 to hit, range 90 ft., one target. *Hit:* 14 (3d6 + 4) Radiant damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wandering Druid"
+}

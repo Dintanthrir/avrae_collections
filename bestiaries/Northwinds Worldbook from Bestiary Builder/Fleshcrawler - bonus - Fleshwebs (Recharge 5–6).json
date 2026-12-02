@@ -1,0 +1,83 @@
+{
+  "_v": 2,
+  "name": "Fleshwebs (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Restrained",
+              "type": "ieffect2",
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Fleshwebs Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge Fleshwebs",
+              "label": "Recharge Fleshwebs",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Fleshwebs!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Fleshwebs!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 15 One creature the fleshcrawler can see within 60 feet. *Failure:* The target has the Restrained condition until the web is destroyed (AC 15; HP 15; Immunity to Poison and Psychic damage).\r\n\r\n```\r\n!i add 0 \"Fleshweb\" -p 0 -hp 15 -ac 15 -immune poison -immune psychic -note \"Restraining <target>\"\r\n```",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Fleshcrawler"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Hooves",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 2 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +4 to hit, reach 5 ft., one creature. *Hit:* 7 (1d8 + 2) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Reindeer"
+}

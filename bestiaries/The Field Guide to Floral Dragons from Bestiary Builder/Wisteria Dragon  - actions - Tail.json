@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 7 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "13"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +13, reach 15 ft. *Hit:* 16 (2d8 + 7) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wisteria Dragon "
+}

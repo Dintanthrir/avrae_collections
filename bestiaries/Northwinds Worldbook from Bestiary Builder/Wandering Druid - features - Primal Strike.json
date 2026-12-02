@@ -1,0 +1,18 @@
+{
+  "_v": 2,
+  "name": "Primal Strike",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "1d8[{choice or 'cold'}]"
+        }
+      ]
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Wandering Druid"
+}

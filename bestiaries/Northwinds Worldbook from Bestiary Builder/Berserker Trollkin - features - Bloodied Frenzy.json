@@ -1,0 +1,42 @@
+{
+  "_v": 2,
+  "name": "Bloodied Frenzy",
+  "verb": "goes into",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Bloodied Frenzy",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "uses",
+              "label": "emove Bloodied Frenzy",
+              "style": "3",
+              "automation": [
+                {
+                  "type": "remove_ieffect"
+                }
+              ]
+            }
+          ],
+          "effects": {
+            "save_adv": [
+              "all"
+            ],
+            "attack_advantage": "1"
+          }
+        }
+      ]
+    },
+    {
+      "text": "While Bloodied, the trollkin has Advantage on attack rolls and saving throws.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Berserker Trollkin"
+}

@@ -1,0 +1,47 @@
+{
+  "_v": 2,
+  "name": "Freezing Bryntroll",
+  "automation": [
+    {
+      "type": "target",
+      "target": 1,
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d12 + 4 [Slashing] + 1d8 [Cold]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 10 ft., one target. *Hit:* 10 (1d12 + 4) Slashing damage plus 4 (1d8) Cold damage. Once per round, if the berserker hits with its bryntroll, it can make a melee attack roll with the weapon against a second creature within 5 feet of the first, and that is within reach. On a hit, the second creature takes 13 (2d12) Slashing damage.\r\n\r\nTarget two creatures and the second will be attacked with the secondary attack.",
+      "type": "text"
+    },
+    {
+      "type": "target",
+      "target": 2,
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d12[Slashing]"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Berserker Trollkin"
+}

@@ -1,0 +1,62 @@
+{
+  "_v": 2,
+  "name": "Deadly Chemicals",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "5",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Poisoned and Blinded.",
+              "name": "Deadly Chemicals",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Deadly Chemicals",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "25",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Manchineel Dragon"
+}

@@ -1,0 +1,52 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d10 + 2 [Piercing]",
+              "overheal": false
+            },
+            {
+              "dc": "12",
+              "adv": 0,
+              "fail": [
+                {
+                  "end": true,
+                  "name": "Poisoned",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "1"
+                },
+                {
+                  "name": "Corruption",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "stacking": true
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +4, reach 5 ft. Hit: 7 (1d10 + 2) Piercing damage and if the target is a creature, it must succeed on a DC 12 Constitution Saving Throw or gain the Poisoned condition until the end of its next turn and gain a level of corruption. Floral dragons have disadvantage on this saving throw.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Corrupted Azalea Dragon"
+}

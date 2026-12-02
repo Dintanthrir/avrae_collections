@@ -1,0 +1,17 @@
+{
+  "_v": 2,
+  "name": "Spellcasting",
+  "automation": [
+    {
+      "id": 2619133,
+      "type": "spell"
+    },
+    {
+      "text": "The witch casts Misty Step.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Witch"
+}

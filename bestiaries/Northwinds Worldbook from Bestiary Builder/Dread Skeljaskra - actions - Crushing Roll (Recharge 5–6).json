@@ -1,0 +1,99 @@
+{
+  "_v": 2,
+  "name": "Crushing Roll (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "5d12 [Bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "If the dread skeljaskra begins its turn in its Armored Ball form, it can roll up to 60 feet. *Dexterity Saving Throw:* DC 16 Each creature in a 60-foot Line that is 15 feet wide. *Failure:* 32 (5d12) Bludgeoning damage, and the target has the Prone condition.",
+      "type": "text"
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Used Crushing Roll",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to",
+              "label": "echarge Crushing Roll",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll"
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{target.name} recharges their Crushing Roll!",
+                      "type": "text",
+                      "title": ""
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "Crushing Roll does not recharge.",
+                      "type": "text",
+                      "title": ""
+                    }
+                  ],
+                  "condition": "recharge >= 5"
+                }
+              ]
+            }
+          ],
+          "effects": {}
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Dread Skeljaskra"
+}

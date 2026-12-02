@@ -1,0 +1,116 @@
+{
+  "_v": 2,
+  "name": "Hoary Breath (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "3d6 [Cold]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Restrained",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to Break Free",
+                  "label": "Break Free",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "16",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "dex",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Hoary Breath Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Hoary Breath",
+              "label": "Recharge Hoary Breath",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Hoary Breath!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Hoary Breath!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 16 One target within 5 feet of it. *Failure:* 14 (3d6) Cold damage, and the target has the Restrained condition for 1 minute due to ice forming around it. A creature with the Restrained condition can make a DC 16 Strength saving throw at the end of each of its turns to break free from the ice, ending the Restrained condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Glacial Troll"
+}

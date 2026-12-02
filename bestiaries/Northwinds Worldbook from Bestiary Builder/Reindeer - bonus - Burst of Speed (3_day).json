@@ -1,0 +1,33 @@
+{
+  "_v": 2,
+  "name": "Burst of Speed (3/day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Burst of Speed Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        },
+        {
+          "desc": "Speed doubled.",
+          "name": "Burst of Speed",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "1"
+        }
+      ]
+    },
+    {
+      "text": "The reindeer's Speed doubles until the start of its next turn.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Reindeer"
+}

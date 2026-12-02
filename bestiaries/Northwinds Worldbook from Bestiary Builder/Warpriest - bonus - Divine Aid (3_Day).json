@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Divine Aid (3/Day)",
+  "automation": [
+    {
+      "text": "The warpriest casts Bless, Dispel Magic, Healing Word, or Lesser Restoration.",
+      "type": "text",
+      "title": ""
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Divine Aid Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Warpriest"
+}

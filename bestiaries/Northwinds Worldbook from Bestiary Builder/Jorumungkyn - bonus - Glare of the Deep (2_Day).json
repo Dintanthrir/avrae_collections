@@ -1,0 +1,93 @@
+{
+  "_v": 2,
+  "name": "Glare of the Deep (2/Day)",
+  "automation": [
+    {
+      "dice": "6d6 [Psychic]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "14",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Charmed and Incapacitated",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "New Button",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "14",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "int",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            },
+                            {
+                              "name": "Immune to Glare of the Deep",
+                              "type": "ieffect2",
+                              "effects": {},
+                              "duration": "14400"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "int",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Glare of the Deep",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Glare of the Deep Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Intelligence Saving Throw:* DC 14 One creature within 60 feet. *Failure:* 21 (6d6) Psychic damage, and the target has the Charmed condition for 1 minute. While Charmed, the target has the Incapacitated condition. If the target is more than 5 feet from the jorumungkyn, the target moves on its turn toward the jorumungkyn by the most direct route, trying to get within 5 feet of the jorumungkyn. Before moving into damaging terrain and whenever it takes damage from a source other than the jorumungkyn, the target repeats the save. Success: The target has Immunity to the jorumungkyn's Glare of the Deep for 24 hours.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Jorumungkyn"
+}

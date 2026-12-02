@@ -1,0 +1,48 @@
+{
+  "_v": 2,
+  "name": "Fang and Claw (Wild Shape Only)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d6 + 3 [Radiant]",
+              "overheal": false
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 17 (4d6 + 3) Radiant damage, and the target has the Prone condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wandering Druid"
+}

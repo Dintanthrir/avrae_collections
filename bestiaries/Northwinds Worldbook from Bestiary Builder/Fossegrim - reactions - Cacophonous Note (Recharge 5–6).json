@@ -1,0 +1,62 @@
+{
+  "_v": 2,
+  "name": "Cacophonous Note (Recharge 5\u20136)",
+  "phrase": "*Trigger:* A creature succeeds on a d20 Test within 30 feet of the fossegrim. *Response:* The creature must roll again and take the new result.",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Cacophonous Note Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Cacophonous Note",
+              "label": "Recharge Cacophonous Note",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Cacophonous Note!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Cacophonous Note!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* A creature succeeds on a d20 Test within 30 feet of the fossegrim. *Response:* The creature must roll again and take the new result.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Fossegrim"
+}

@@ -1,0 +1,61 @@
+{
+  "_v": 2,
+  "name": "Dig In",
+  "automation": [
+    {
+      "dice": "1d6 [piercing]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Attached Florivore",
+              "type": "ieffect2",
+              "effects": {},
+              "save_as": "attached_florivore",
+              "stacking": true
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "Using its sharp claws, the florivore digs into the foliage or skin of a creature. *Constitution Saving Throw:* DC 15, one creature within 5 feet. Floral dragons and plants have disadvantage on this saving throw. *Failure:* 3 (1d6) piercing damage and the florivore becomes attached to the target. While attached, the florivore can make bite attacks only against the target and has advantage on the attack roll. The florivore can detach itself by spending 5 feet of its movement. A creature, including the target, can use its action to detach the florivore by succeeding on a DC 15 Strength check.",
+      "type": "text"
+    },
+    {
+      "type": "condition",
+      "onTrue": [
+        {
+          "type": "target",
+          "target": "self",
+          "effects": [
+            {
+              "name": "Attached",
+              "type": "ieffect2",
+              "parent": "attached_florivore",
+              "effects": {}
+            }
+          ]
+        }
+      ],
+      "onFalse": [],
+      "condition": "not lastSaveDidPass"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Florivore"
+}

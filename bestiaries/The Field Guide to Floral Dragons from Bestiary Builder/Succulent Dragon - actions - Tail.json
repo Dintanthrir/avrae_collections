@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d10 + 6 [Bludgeoning] + 1d12 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "10"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +10, reach 10 ft. *Hit:* 11 (1d10 + 6) Bludgeoning damage, plus 6 (1d12) Piercing damage. This damage ignores resistance to Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Succulent Dragon"
+}

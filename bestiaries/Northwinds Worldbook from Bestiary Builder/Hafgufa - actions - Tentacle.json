@@ -1,0 +1,67 @@
+{
+  "_v": 2,
+  "name": "Tentacle",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d10 + 6 [Bludgeoning]",
+              "overheal": false
+            },
+            {
+              "desc": "Escape DC 13",
+              "name": "Grappled by {{caster.name}}",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "tries to escape from {{caster.name}}'s grapple",
+                  "label": "Escape {{caster.name}}'s grapple",
+                  "style": "1",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "18",
+                          "fail": [],
+                          "type": "check",
+                          "ability": [
+                            "athletics",
+                            "acrobatics"
+                          ],
+                          "success": [
+                            {
+                              "type": "remove_ieffect",
+                              "removeParent": "if_no_children"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "save_as": "grapple"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "10"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +10 to hit, reach 30 ft., one target.* Hit:* 11 (1d10 + 6) Bludgeoning damage. If the target is a Huge or smaller creature, the target has the Grappled condition (escape DC 18) from one of four tentacles, and the hafgufa can pull the target up to 25 feet straight toward itself.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Hafgufa"
+}

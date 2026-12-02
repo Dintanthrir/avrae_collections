@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Lightning Staff",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 6 [Bludgeoning] + 2d6 [Lightning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "9"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +9 to hit, reach 10 ft., one target. *Hit:* 13 (2d6 + 6) Bludgeoning damage plus 7 (2d6) Lightning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lightning Giant"
+}

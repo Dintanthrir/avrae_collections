@@ -1,0 +1,57 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 3 [Bludgeoning]",
+              "overheal": false
+            },
+            {
+              "dc": "14",
+              "adv": 0,
+              "fail": [
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "stat": "str",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +6, reach 5 ft. *Hit:* 12 (2d8 + 3) Bludgeoning damage. The target must succeed on a DC 14 Strength Saving Throw or be knocked Prone. If the target is Prone, the dragon can make one bite attack against it as a Bonus Action.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Peony Dragon"
+}

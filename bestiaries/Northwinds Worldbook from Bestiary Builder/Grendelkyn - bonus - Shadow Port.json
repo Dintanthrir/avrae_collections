@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Shadow Port",
+  "automation": [
+    {
+      "text": "A grendelkyn in an area of Dim Light or Darkness can teleport up to 30 feet to an unoccupied space it can see in Dim Light or Darkness. If the grendelkyn teleports while it has a creature trapped in a Shadow Snare, that creature also teleports 30 feet, to an unoccupied space within 10 feet of the grendelkyn that is in Dim Light or Darkness. If no such space is available, the grendelkyn releases the trapped creature when it teleports.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Grendelkyn"
+}

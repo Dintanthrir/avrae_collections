@@ -1,0 +1,178 @@
+{
+  "_v": 2,
+  "name": "Faces of Evil (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "1d6",
+      "name": "expression",
+      "type": "roll",
+      "displayName": "Facial Expression"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "end": true,
+                  "desc": "Disadvantage on all D20 Tests",
+                  "name": "Sad",
+                  "type": "ieffect2",
+                  "effects": {
+                    "save_dis": [
+                      "all"
+                    ],
+                    "check_dis": [
+                      "all"
+                    ],
+                    "attack_advantage": "-1"
+                  },
+                  "duration": "2",
+                  "tick_on_caster": true
+                }
+              ],
+              "onFalse": [],
+              "condition": "expression == 1"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "end": true,
+                  "desc": "The creature sees allies as enemies and the thrudgelmir as an ally.",
+                  "name": "Angry",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "2",
+                  "tick_on_caster": true
+                }
+              ],
+              "onFalse": [],
+              "condition": "expression == 2"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "desc": "Charmed by {caster.name}.",
+                  "name": "Happy",
+                  "type": "ieffect2",
+                  "effects": {}
+                }
+              ],
+              "onFalse": [],
+              "condition": "expression == 3"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "end": true,
+                  "desc": "Unconcious",
+                  "name": "Sleepy",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "2",
+                  "tick_on_caster": true
+                }
+              ],
+              "onFalse": [],
+              "condition": "expression == 4"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "type": "damage",
+                  "damage": "4d6[psychic]"
+                }
+              ],
+              "onFalse": [],
+              "condition": "expression == 5"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "end": true,
+                  "desc": "Frightened of {caster.name}.",
+                  "name": "Scared",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "2",
+                  "tick_on_caster": true
+                }
+              ],
+              "onFalse": [],
+              "condition": "expression == 6"
+            }
+          ],
+          "stat": "cha",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Faces of Evil Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Faces of Evil",
+              "label": "Recharge Faces of Evil",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Faces of Evil!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Faces of Evil!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Charisma Saving Throw:* DC 16. *Failure:* All creatures within 30 feet of the thrudgelmir that can see it are subjected to one of the following conditions or effects until the end of the giant's next turn.\r\n\r\n```\r\n1d6\tExpression\tEffect\r\n1\tSad\t        Disadvantage on all D20 Tests\r\n2\tAngry\t    The creature sees allies as enemies and the thrudgelmir as an ally\r\n3\tHappy\t    Charmed\r\n4\tSleepy\t    Unconscious\r\n5\tPained\t    14 (4d6) Psychic damage\r\n6\tScared\t    Frightened\r\n```",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Thrudgelmir Giant"
+}

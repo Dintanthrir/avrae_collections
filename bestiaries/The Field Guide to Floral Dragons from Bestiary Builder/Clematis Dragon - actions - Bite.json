@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d4 + 1 [piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "3"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +3, reach 5 ft. *Hit:* 3 (1d4 + 1) piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Clematis Dragon"
+}

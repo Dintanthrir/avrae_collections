@@ -1,0 +1,57 @@
+{
+  "_v": 2,
+  "name": "Claws",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d6 + 2 [slashing]",
+              "overheal": false
+            },
+            {
+              "dc": "13",
+              "adv": 0,
+              "fail": [
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "stat": "str",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +4, reach 5 ft., Hit: 5 (1d6 + 2) slashing damage and if the target is a creature, it must succeed on a DC 13 Strength saving throw or be pushed 10 feet away from the dragon and has the Prone condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Rhododendron Dragon"
+}

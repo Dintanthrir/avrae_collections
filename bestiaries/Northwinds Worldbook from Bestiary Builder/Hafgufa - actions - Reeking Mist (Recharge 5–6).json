@@ -1,0 +1,109 @@
+{
+  "_v": 2,
+  "name": "Reeking Mist (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "17",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Incapacitated",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to Resist Incapacitated",
+                  "label": "Resist Incapacitated",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "17",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "100"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Reeking Mist Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Reeking Mist",
+              "label": "Recharge Reeking Mist",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Reeking Mist!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Reeking Mist!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 17 Each creature in a 40-foot Cube. *Failure:* The target has the Incapacitated condition for 10 minutes. At the end of each of its turns, a target can repeat the saving throw, ending the condition on a success.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Hafgufa"
+}

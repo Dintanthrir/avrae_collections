@@ -1,0 +1,46 @@
+{
+  "_v": 2,
+  "name": "No Escape",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* A creature the Northern hunter can see within 40 feet of it moves into a space more than 10 feet away from it. *Response:* *Strength Saving Throw:* DC 16 The hunter flings a bola, tangle of rope, or similar object at the creature. *Failure:* The target has the Prone condition.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Northern Hunter"
+}

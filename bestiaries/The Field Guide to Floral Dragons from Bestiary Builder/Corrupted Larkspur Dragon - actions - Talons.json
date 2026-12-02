@@ -1,0 +1,45 @@
+{
+  "_v": 2,
+  "name": "Talons",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Slashing]",
+              "overheal": false
+            },
+            {
+              "dc": "13",
+              "adv": 0,
+              "fail": [
+                {
+                  "name": "Corruption",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "stacking": true
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +6, reach 10 ft. *Hit:* 10 (2d6 + 3) Slashing damage and the target must succeed on a DC 13 Constitution Saving Throw or gain one level of corruption. Floral dragons have Disadvantage on this Saving Throw.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Corrupted Larkspur Dragon"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Frigid Punch",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d4 + 2 [Bludgeoning] + 2d4 [Cold]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +4 to hit, reach 5 ft., one target. *Hit:* 7 (2d4 + 2) Bludgeoning damage plus 5 (2d4) Cold damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Frost-Afflicted"
+}

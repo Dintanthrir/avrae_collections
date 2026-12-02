@@ -1,0 +1,18 @@
+{
+  "_v": 2,
+  "name": "Regeneration",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-10[healing]"
+        }
+      ]
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Wisteria Dragon "
+}

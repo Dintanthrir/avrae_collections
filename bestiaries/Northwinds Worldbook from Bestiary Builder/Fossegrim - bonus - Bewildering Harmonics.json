@@ -1,0 +1,54 @@
+{
+  "_v": 2,
+  "name": "Bewildering Harmonics",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "adv": 0,
+          "fail": [
+            {
+              "end": true,
+              "name": "Confused",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "determines their next action",
+                  "label": "Confused Action",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "dice": "1d8",
+                      "name": "action",
+                      "type": "roll"
+                    },
+                    {
+                      "text": "    1-4. The target does nothing.\r\n    5-6. The target takes no action or Bonus Action and uses all its movement to move in a random direction.\r\n    7-8. The target makes a melee attack against a random creature within its reach, or it does nothing if it can't make such an attack.",
+                      "type": "text",
+                      "title": ""
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 15 One creature the fossegrim can see within 30 feet. *Failure:* The target becomes confused until the end of its next turn. The target can't take Reactions and must roll 1d8 to determine what it does on its next turn:\r\n\r\n    1-4. The target does nothing.\r\n    5-6. The target takes no action or Bonus Action and uses all its movement to move in a random direction.\r\n    7-8. The target makes a melee attack against a random creature within its reach, or it does nothing if it can't make such an attack.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Fossegrim"
+}

@@ -1,0 +1,225 @@
+{
+  "_v": 2,
+  "name": "Mystical Chain",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Mystical Chain",
+          "type": "ieffect2",
+          "hidden": true,
+          "attacks": [
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Chain",
+                "automation": [
+                  {
+                    "type": "target",
+                    "target": "each",
+                    "effects": [
+                      {
+                        "hit": [
+                          {
+                            "type": "damage",
+                            "damage": "2d6 + 5[Bludgeoning]",
+                            "overheal": false
+                          },
+                          {
+                            "desc": "Escape DC 16, you cannot move further than 20 feet from the fenrikyn, and your Speed is reduced by 10 feet.",
+                            "name": "Grappled by {{caster.name}}",
+                            "type": "ieffect2",
+                            "buttons": [
+                              {
+                                "verb": "tries to escape from {{caster.name}}'s grapple",
+                                "label": "Escape {{caster.name}}'s grapple",
+                                "style": "1",
+                                "automation": [
+                                  {
+                                    "type": "target",
+                                    "target": "self",
+                                    "effects": [
+                                      {
+                                        "dc": "16",
+                                        "fail": [],
+                                        "type": "check",
+                                        "ability": [
+                                          "athletics",
+                                          "acrobatics"
+                                        ],
+                                        "success": [
+                                          {
+                                            "type": "remove_ieffect",
+                                            "removeParent": "if_no_children"
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ],
+                            "effects": {},
+                            "save_as": "grapple"
+                          }
+                        ],
+                        "miss": [],
+                        "type": "attack",
+                        "attackBonus": "8"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "*Melee Attack Roll:* +8 to hit, reach 20 ft., one target. *Hit:* 12 (2d6 + 5) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Grappled condition (escape DC 16). While grappled, the target cannot move further than 20 feet from the fenrikyn, and its Speed is reduced by 10 feet.",
+                    "type": "text"
+                  }
+                ]
+              }
+            },
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Whirling Chain (Recharge 6)",
+                "automation": [
+                  {
+                    "type": "target",
+                    "target": "self",
+                    "effects": [
+                      {
+                        "name": "Whirling Chain Used",
+                        "type": "ieffect2",
+                        "buttons": [
+                          {
+                            "verb": "attempts to recharge their Whirling Chain",
+                            "label": "Recharge Whirling Chain",
+                            "style": "3",
+                            "automation": [
+                              {
+                                "dice": "1d6",
+                                "name": "recharge",
+                                "type": "roll",
+                                "hidden": false,
+                                "cantripScale": false
+                              },
+                              {
+                                "type": "condition",
+                                "onTrue": [
+                                  {
+                                    "type": "remove_ieffect"
+                                  },
+                                  {
+                                    "text": "{{caster.name}} recharges their Whirling Chain!",
+                                    "type": "text"
+                                  }
+                                ],
+                                "onFalse": [
+                                  {
+                                    "text": "{{caster.name}} doesn't recharge their Whirling Chain!",
+                                    "type": "text"
+                                  }
+                                ],
+                                "condition": "int(recharge) >= 6",
+                                "errorBehaviour": "false"
+                              }
+                            ]
+                          }
+                        ],
+                        "effects": {},
+                        "stacking": true
+                      }
+                    ]
+                  },
+                  {
+                    "dice": "6d6 [Bludgeoning]",
+                    "name": "damage",
+                    "type": "roll"
+                  },
+                  {
+                    "type": "target",
+                    "target": "each",
+                    "effects": [
+                      {
+                        "dc": "16",
+                        "adv": 0,
+                        "fail": [
+                          {
+                            "type": "damage",
+                            "damage": "{damage}"
+                          }
+                        ],
+                        "stat": "dex",
+                        "type": "save",
+                        "success": [
+                          {
+                            "type": "damage",
+                            "damage": "{damage}/2"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "text": "*Dexterity Saving Throw:* DC 16 All creatures within 20 feet of the fenrikyn. *Failure:* 21 (6d6) Bludgeoning damage, and the target is pushed or pulled 10 feet. *Success:* Half damage only.",
+                    "type": "text",
+                    "title": ""
+                  }
+                ]
+              }
+            },
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Deflecting Chain",
+                "verb": "reacts with",
+                "automation": [
+                  {
+                    "text": "*Trigger:* The fenrikyn is hit by an attack. *Response:* The fenrikyn adds 3 to its AC against that attack, possibly causing it to miss.",
+                    "type": "text",
+                    "title": ""
+                  }
+                ],
+                "activation_type": 4
+              }
+            }
+          ],
+          "buttons": [
+            {
+              "verb": "has",
+              "label": "Severed Chain",
+              "style": "4",
+              "automation": [
+                {
+                  "type": "target",
+                  "target": "self",
+                  "effects": [
+                    {
+                      "type": "damage",
+                      "damage": "4d8[Psychic]"
+                    },
+                    {
+                      "end": true,
+                      "name": "Stunned",
+                      "type": "ieffect2",
+                      "effects": {},
+                      "duration": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "text": "The mystical chain attached to the fenrikyn is its greatest weakness and can be severed by an attack dealing 20 Slashing damage against AC 17, which deals no damage to the fenrikyn. If the fenrikyn's chain is destroyed, it takes 18 (4d8) Psychic damage and has the Stunned condition until the end of its next turn. It also loses its Chain Attack action, Whirling Chain action, and Deflecting Chain Reaction.\r\n\r\n```\r\n!i opt \"<Fenrikyn #>\" -group \"Fenrikyn and Chain #\"\r\n!i add 0 \"Mystical Chain #\" -p 0 -hp 20 -ac 17 -immune bludgeoning -immune piercing -immune acid -immune cold -immune fire -immune force -immune lightning -immune necrotic -immune poison -immune psychic -immune radiant -immune thunder -group \"Fenrikyn and Chain #\" -note \"Worn by <Fenrikyn #>\"\r\n```",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Fenrikyn"
+}

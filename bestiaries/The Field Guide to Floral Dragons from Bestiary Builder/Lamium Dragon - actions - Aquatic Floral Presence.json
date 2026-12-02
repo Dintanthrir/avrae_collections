@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Aquatic Floral Presence",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "temphp",
+          "amount": "2d10"
+        },
+        {
+          "name": "Aquatic Floral Presence",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "10"
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lamium Dragon"
+}

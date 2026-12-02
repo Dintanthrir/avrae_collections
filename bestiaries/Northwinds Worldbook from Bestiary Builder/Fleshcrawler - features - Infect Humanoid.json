@@ -1,0 +1,66 @@
+{
+  "_v": 2,
+  "name": "Infect Humanoid",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "adv": 0,
+          "fail": [
+            {
+              "dice": "1d4",
+              "name": "duration",
+              "type": "roll"
+            },
+            {
+              "name": "Charmed",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Charm",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "15",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "int",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "duration * 14400"
+            }
+          ],
+          "stat": "int",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Intelligence Saving Throw:* DC 15 A creature Restrained in a fleshcrawler's fleshwebs for 1 hour. *Failure:* The target has the Charmed condition for 1d4 days. While a creature has the Charmed condition in this way, the fleshcrawler can issue telepathic instructions that the creature does its best to obey. If it completes an order and doesn't receive further direction from the fleshcrawler, it acts and moves as it likes, focusing on protecting itself. Whenever the target takes damage, it repeats the save, ending the Charmed condition on a success. A creature with the Charmed condition can make a save to end the effect at the end of each day.\r\n\r\nIf a creature is still Charmed at the end of the duration, it dies, and its body transforms into a flesh cocoon gestating a new fleshcrawler that hatches in 1 hour.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Fleshcrawler"
+}

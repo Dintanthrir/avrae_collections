@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Aim",
+  "automation": [
+    {
+      "text": "The raider has Advantage on the next ranged attack roll it makes during the current turn.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Trollkin Raider"
+}

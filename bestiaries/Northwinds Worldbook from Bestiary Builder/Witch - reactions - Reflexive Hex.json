@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Reflexive Hex",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dice": "1d6",
+          "name": "reduction",
+          "type": "roll"
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* A creature the witch can see within 60 feet succeeds on a D20 Test. *Response:* The target must roll a d6 and subtract the number rolled from the triggering roll.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Witch"
+}

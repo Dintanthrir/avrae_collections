@@ -1,0 +1,45 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d4 + 2 [Piercing]",
+              "overheal": false
+            },
+            {
+              "dc": "11",
+              "adv": 0,
+              "fail": [
+                {
+                  "name": "Corruption",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "stacking": true
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +4, reach 5 ft. *Hit:* 4 (1d4 + 2) Piercing damage, and the target must succeed on a DC 11 Constitution Saving Throw or gain one level of corruption. Floral dragons have Disadvantage on this Saving Throw.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Corrupted Dandelion Dragon"
+}

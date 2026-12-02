@@ -1,0 +1,94 @@
+{
+  "_v": 2,
+  "name": "Earth Rending Howl (Recharge 6)",
+  "automation": [
+    {
+      "dice": "5d6 [Thunder]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Deafened",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Earth Rending Howl Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Earth Rending Howl",
+              "label": "Recharge Earth Rending Howl",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Earth Rending Howl!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Earth Rending Howl!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Strength Saving Throw:* DC 13 Each creature in a 20-foot Cone. *Failure:* 17 (5d6) Thunder damage, and the target has the Deafened condition for 1 minute. *Success:* Half damage only. Unattended objects and structures in the area are not allowed a saving throw, they take double damage, and the howl ignores their damage threshold.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Garmr"
+}

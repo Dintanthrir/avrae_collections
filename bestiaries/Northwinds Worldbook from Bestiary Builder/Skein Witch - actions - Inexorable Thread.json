@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Inexorable Thread",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "5d8 + 5 [Radiant]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "9"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +9 to hit, reach 5 ft. or range 60 ft., one creature. *Hit:* 27 (5d8 + 5) Radiant damage. If the skein witch hits with this attack, it can teleport, along with any equipment it is wearing or carrying, up to 30 feet to an unoccupied space it can see.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Skein Witch"
+}

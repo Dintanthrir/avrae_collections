@@ -1,0 +1,28 @@
+{
+  "_v": 2,
+  "name": "Armored Ball",
+  "verb": "becomes an",
+  "proper": true,
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Armored Ball",
+          "type": "ieffect2",
+          "effects": {
+            "resistances": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ]
+          },
+          "duration": "1"
+        }
+      ]
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Skeljaskra"
+}

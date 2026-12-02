@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Rend",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 5 [Slashing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) Slashing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Skeljaskra"
+}

@@ -1,0 +1,47 @@
+{
+  "_v": 2,
+  "name": "Greater Heart Sight",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "condition",
+          "onTrue": [
+            {
+              "text": "{target.name} automatically fails the saving throw. The dragon magically learns {target.name}\u2019s current emotional state and alignment.",
+              "type": "text",
+              "title": ""
+            }
+          ],
+          "onFalse": [
+            {
+              "dc": "16",
+              "adv": 0,
+              "fail": [
+                {
+                  "text": "The dragon magically learns {target.name}\u2019s current emotional state and alignment.",
+                  "type": "text",
+                  "title": ""
+                }
+              ],
+              "stat": "cha",
+              "type": "save",
+              "success": [
+                {
+                  "text": "The dragon magically learns {target.name}\u2019s current emotional state.",
+                  "type": "text",
+                  "title": ""
+                }
+              ]
+            }
+          ],
+          "condition": "target.creature_type and 'celestial' in target.creature_type or 'fiend' in target.creature_type or 'undead' in target.creature_type"
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lamium Dragon"
+}

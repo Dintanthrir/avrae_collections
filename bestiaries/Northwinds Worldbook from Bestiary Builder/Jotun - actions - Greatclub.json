@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Greatclub",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d8 + 10 [Bludgeoning] + 6d8 [Cold]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "17"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +17 to hit, reach 15 ft., one target. *Hit:* 28 (4d8 + 10) Bludgeoning damage plus 27 (6d8) Cold damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Jotun"
+}

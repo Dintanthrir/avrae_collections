@@ -1,0 +1,40 @@
+{
+  "_v": 2,
+  "name": "Wild Shape",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Beast Form",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "ends their Wild Shape",
+              "label": "End Wild Shape",
+              "style": "3",
+              "automation": [
+                {
+                  "type": "remove_ieffect"
+                }
+              ]
+            }
+          ],
+          "effects": {}
+        },
+        {
+          "type": "temphp",
+          "amount": "18"
+        }
+      ]
+    },
+    {
+      "text": "The druid shapeshifts into a beast form or back to humanoid form. Its game statistics are the same in each form, except where listed. Any equipment it is wearing or carrying is absorbed into its body when it shifts into beast form. When the druid shifts into a beast form, it gains 18 Temporary Hit Points.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Wandering Druid"
+}

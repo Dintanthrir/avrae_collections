@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d10 + 6 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "10"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +10, reach 5 ft. *Hit:* 17 (2d10 + 6) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Succulent Dragon"
+}

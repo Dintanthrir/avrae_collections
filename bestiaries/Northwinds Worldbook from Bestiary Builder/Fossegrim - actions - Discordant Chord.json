@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Discordant Chord",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Thunder]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Spell Attack Roll:* +6 to hit, reach 5 ft. or range 60 feet, one target. *Hit:* 10 (2d6 + 3) Thunder damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fossegrim"
+}

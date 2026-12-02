@@ -1,0 +1,48 @@
+{
+  "_v": 2,
+  "name": "Bite (Hound Form Only)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Piercing]",
+              "overheal": false
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +5 to hit, reach 5 ft., one target. *Hit:* 10 (2d6 + 3) Piercing damage. If the target is a Large or smaller creature, it has the Prone condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Gilitrutt Troll"
+}

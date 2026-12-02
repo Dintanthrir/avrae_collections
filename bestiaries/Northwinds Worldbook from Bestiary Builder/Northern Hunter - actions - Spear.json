@@ -1,0 +1,52 @@
+{
+  "_v": 2,
+  "name": "Spear",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 5 [Slashing]",
+              "overheal": false
+            },
+            {
+              "desc": "Disadvantage on next attack roll.",
+              "name": "Skewered",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "removes Skewered",
+                  "label": "Remove Skewered",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              },
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "9"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +9 to hit, reach 5 ft., one target. *Hit:* 12 (2d6 + 5) Slashing damage. The target has Disadvantage on its next attack roll before the start of the Northern Hunter's next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Northern Hunter"
+}

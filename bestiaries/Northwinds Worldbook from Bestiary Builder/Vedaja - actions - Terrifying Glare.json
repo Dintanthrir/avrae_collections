@@ -1,0 +1,32 @@
+{
+  "_v": 2,
+  "name": "Terrifying Glare",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "11",
+          "adv": 0,
+          "fail": [
+            {
+              "end": true,
+              "desc": "Frightened of {caster.name}. Paralyzed.",
+              "name": "Terrifying Glare",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "2",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Vedaja"
+}

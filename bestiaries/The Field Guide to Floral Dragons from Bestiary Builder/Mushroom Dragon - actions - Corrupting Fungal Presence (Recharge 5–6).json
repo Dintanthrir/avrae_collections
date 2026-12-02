@@ -1,0 +1,46 @@
+{
+  "_v": 2,
+  "name": "Corrupting Fungal Presence (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "5d12 [Poison] + 5d12 [Necrotic]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "22",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Corruption",
+              "type": "ieffect2",
+              "effects": {},
+              "stacking": true
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The dragon exhales putrid spores. *Dexterity Saving Throw:* DC 22, each creature in a 120-foot Cone. *Failure:* 32 (5d12) Poison damage and 32 (5d12) Necrotic damage and gains a level of corruption. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Mushroom Dragon"
+}

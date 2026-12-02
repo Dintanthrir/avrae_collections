@@ -1,0 +1,25 @@
+{
+  "_v": 2,
+  "name": "Regeneration",
+  "verb": "has",
+  "proper": true,
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-15[healing]"
+        }
+      ]
+    },
+    {
+      "text": "The wind troll regains 15 Hit Points at the start of each of its turns. If the troll takes Acid or Fire damage, this trait doesn't function on the troll's next turn. The troll dies only if it starts its turn with 0 Hit Points and doesn't regenerate.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Wind Troll"
+}

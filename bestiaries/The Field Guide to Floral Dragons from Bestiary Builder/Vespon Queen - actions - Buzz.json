@@ -1,0 +1,44 @@
+{
+  "_v": 2,
+  "name": "Buzz",
+  "automation": [
+    {
+      "dice": "1d6 [thunder]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "12",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "Deafened until the start of the queen\u2019s next turn.",
+              "name": "Buzzed",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "The queen beats its wings violently and creates a buzzing sound. *Constitution Saving Throw:* DC 12, each creature within 10 feet of the queen that can hear it. *Failure:* 3 (1d6) thunder damage and the target has the Deafened condition until the start of the queen\u2019s next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Vespon Queen"
+}

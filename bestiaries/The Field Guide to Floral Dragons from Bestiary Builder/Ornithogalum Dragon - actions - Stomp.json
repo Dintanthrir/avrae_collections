@@ -1,0 +1,41 @@
+{
+  "_v": 2,
+  "name": "Stomp",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Ornithogalum Dragon"
+}

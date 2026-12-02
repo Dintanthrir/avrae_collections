@@ -1,0 +1,59 @@
+{
+  "_v": 2,
+  "name": "Ram",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d12 + 4 [Piercing] + 2d4 [Necrotic]",
+              "overheal": false
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "type": "damage",
+                  "damage": "2d8[Piercing]"
+                },
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "onFalse": [],
+              "condition": "choice and 'prone' in choice"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 17 (2d12 + 4) Piercing damage plus 5 (2d4) Necrotic damage. If the target is Huge or smaller, and the eikthyrnir moved 20+ feet straight toward it immediately before the hit, the target takes an extra 9 (2d8) Piercing damage and has the Prone condition.\r\n\r\nAdd `-choice prone` to include the secondary damage and prone effect on a hit.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Eikthyrnir"
+}

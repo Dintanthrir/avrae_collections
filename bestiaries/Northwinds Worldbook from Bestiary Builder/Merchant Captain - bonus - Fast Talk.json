@@ -1,0 +1,48 @@
+{
+  "_v": 2,
+  "name": "Fast Talk",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Disadvantage on next attack roll or save.",
+              "name": "Fast Talk",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "removes Fast Talk",
+                  "label": "Remove Fast Talk",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "save_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "cha",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Merchant Captain"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Eldritch Burst",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d6 + 4 [Force]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "8"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +8 to hit, reach 5 ft., or range 120 ft., one target. *Hit:* 18 (4d6 + 4) Force damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Witch"
+}

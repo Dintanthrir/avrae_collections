@@ -1,0 +1,67 @@
+{
+  "_v": 2,
+  "name": "Tentacle",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 4 [Bludgeoning]",
+              "overheal": false
+            },
+            {
+              "desc": "Escape DC 13",
+              "name": "Grappled by {{caster.name}}",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "tries to escape from {{caster.name}}'s grapple",
+                  "label": "Escape {{caster.name}}'s grapple",
+                  "style": "1",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "15",
+                          "fail": [],
+                          "type": "check",
+                          "ability": [
+                            "athletics",
+                            "acrobatics"
+                          ],
+                          "success": [
+                            {
+                              "type": "remove_ieffect",
+                              "removeParent": "if_no_children"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "save_as": "grapple"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 15 ft., one target. *Hit:* 8 (1d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature, it has the Grappled condition (escape DC 15) from one of four tentacles, and the hafgufa spawn can pull the target up to 10 feet straight toward itself.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Hafgufa Spawn"
+}

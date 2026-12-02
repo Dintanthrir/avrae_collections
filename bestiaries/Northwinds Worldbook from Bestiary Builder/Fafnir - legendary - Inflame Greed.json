@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Inflame Greed",
+  "automation": [
+    {
+      "text": "Fafnir casts Compel Avarice, requiring no Material components or Concentration and using Wisdom as the spellcasting ability (spell save DC 13). Fafnir cannot take this action again until the start of his next turn.\r\n\r\n```\r\n!i cast \"Compel Avarice\" noconc -i -with wis -t <target> \r\n```",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Fafnir"
+}

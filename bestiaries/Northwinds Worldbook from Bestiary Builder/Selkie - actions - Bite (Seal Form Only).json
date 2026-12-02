@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite (Seal Form Only)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 +2 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +4 to hit, reach 5 ft., one target. *Hit:* 9 (2d6 +2) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Selkie"
+}

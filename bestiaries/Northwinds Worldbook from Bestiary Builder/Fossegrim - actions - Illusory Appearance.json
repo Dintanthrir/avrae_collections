@@ -1,0 +1,12 @@
+{
+  "_v": 2,
+  "name": "Illusory Appearance",
+  "automation": [
+    {
+      "id": 2619102,
+      "type": "spell"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fossegrim"
+}

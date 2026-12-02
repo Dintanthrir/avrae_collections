@@ -1,0 +1,40 @@
+{
+  "_v": 2,
+  "name": "Water Purge",
+  "automation": [
+    {
+      "dice": "2d6 [Necrotic]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "12",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 12 Each creature in a 20-foot-long, 5-foot-wide Line. *Failure:* 7 (2d6) Necrotic damage, and the target has the Poisoned condition until the end of its next turn. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Drowned Raider Vaettir"
+}

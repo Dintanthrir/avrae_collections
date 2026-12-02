@@ -1,0 +1,59 @@
+{
+  "_v": 2,
+  "name": "Hooves",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 4 [Bludgeoning]",
+              "overheal": false
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "type": "damage",
+                  "damage": "1d6[bludgeoning]"
+                },
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "onFalse": [],
+              "condition": "choice and 'prone' in choice"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +6 to hit, reach 5 ft., one creature. *Hit:* 8 (1d8 + 4) Bludgeoning damage. If the target is a Large or smaller creature and the moose moved 10+ feet straight toward it immediately before the hit, the target takes an extra 3 (1d6) Bludgeoning damage and has the Prone condition.\r\n\r\nUse `-choice prone` to knock the target prone on a hit.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Moose"
+}

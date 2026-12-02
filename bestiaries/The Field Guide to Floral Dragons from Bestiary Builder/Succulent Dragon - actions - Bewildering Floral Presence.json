@@ -1,0 +1,61 @@
+{
+  "_v": 2,
+  "name": "Bewildering Floral Presence",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "17",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Incapacitated",
+              "name": "Bewildered",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Floral Presence",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "17",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 17, each creature of the dragon\u2019s choice within 120 feet. *Failure:* The target has the Incapacitated condition for 1 minute or until it takes damage. An Incapacitated creature can repeat this saving throw at the end of each of its turns, ending the effect on itself on a success. If the creature succeeds on its save or the effect ends for it, it is immune to the dragon\u2019s floral presence for the next 24 hours.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Succulent Dragon"
+}

@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Trickster Spawn",
+  "automation": [
+    {
+      "text": "The horse can use a Bonus Action to take the Dash, Disengage, or Dodge action.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Sleipnirspringr"
+}

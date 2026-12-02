@@ -1,0 +1,70 @@
+{
+  "_v": 2,
+  "name": "Overwhelming Spores",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "16",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Charmed by {caster.name}.",
+              "name": "Overwhelming Spores",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Overwhelming Spores",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "16",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            },
+                            {
+                              "name": "Immune to Overwhelming Spores",
+                              "type": "ieffect2",
+                              "effects": {},
+                              "duration": "14400"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Overwhelming Spores",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Mushroom Dragon"
+}

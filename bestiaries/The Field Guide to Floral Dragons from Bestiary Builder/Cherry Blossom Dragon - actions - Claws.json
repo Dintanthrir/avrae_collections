@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Claws",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 6 [slashing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "11"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +11, reach 5 ft. *Hit:* 13 (2d6 + 6) slashing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Cherry Blossom Dragon"
+}

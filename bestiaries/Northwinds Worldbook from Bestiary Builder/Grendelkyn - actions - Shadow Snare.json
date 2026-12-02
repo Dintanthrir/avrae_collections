@@ -1,0 +1,78 @@
+{
+  "_v": 2,
+  "name": "Shadow Snare",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 [Cold]",
+              "overheal": false
+            },
+            {
+              "dc": "14",
+              "adv": 0,
+              "fail": [
+                {
+                  "desc": "Blinded and Restrained",
+                  "name": "Shadow Snare",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "verb": "attempts to Escape Shadow Snare",
+                      "label": "Escape Shadow Snare",
+                      "style": "3",
+                      "automation": [
+                        {
+                          "type": "target",
+                          "target": "self",
+                          "effects": [
+                            {
+                              "dc": "14",
+                              "adv": 0,
+                              "fail": [],
+                              "stat": "dex",
+                              "type": "save",
+                              "success": [
+                                {
+                                  "type": "remove_ieffect"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "save_dis": [
+                      "dex"
+                    ],
+                    "attack_advantage": "-1"
+                  },
+                  "duration": "10"
+                }
+              ],
+              "stat": "dex",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 10 ft., one target. *Hit:* 9 (2d8) Cold damage, and the target is wrapped in shadowy tendrils extending from the grendelkyn's body, and the target is subjected to the following effect. *Dexterity Saving Throw:* DC 14. *Failure:* The target has the Blinded and Restrained conditions. A creature can make a new Dexterity Saving Throw at the end of each of its turns to free itself. Otherwise, it remains ensnared by the tendrils for 1 minute. The Shadow Snare also vanishes if it is exposed to sunlight, the grendelkyn dies or has the Incapacitated condition, or it chooses to use Shadow Snare against a new target.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Grendelkyn"
+}

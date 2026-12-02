@@ -1,0 +1,45 @@
+{
+  "_v": 2,
+  "name": "Wing Attack (Costs 2 Actions)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "18",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "2d6+8[bludgeoning]"
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Succulent Dragon"
+}

@@ -1,0 +1,32 @@
+{
+  "_v": 2,
+  "name": "Sun Rune",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "17",
+          "adv": 0,
+          "fail": [
+            {
+              "end": true,
+              "name": "Blinded",
+              "type": "ieffect2",
+              "effects": {
+                "attack_advantage": "-1"
+              },
+              "duration": "1"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Runewright"
+}

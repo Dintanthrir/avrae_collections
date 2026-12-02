@@ -1,0 +1,62 @@
+{
+  "_v": 2,
+  "name": "Toxic Aura",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Poisoned.",
+              "name": "Toxic Aura",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Toxic Aura",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "19",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Ornithogalum Dragon"
+}

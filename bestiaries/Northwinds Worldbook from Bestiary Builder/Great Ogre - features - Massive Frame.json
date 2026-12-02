@@ -1,0 +1,32 @@
+{
+  "_v": 2,
+  "name": "Massive Frame",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Massive Frame",
+          "type": "ieffect2",
+          "hidden": true,
+          "effects": {
+            "save_adv": [
+              "str"
+            ],
+            "check_adv": [
+              "athletics"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "text": "The great ogre has Advantage on Strength saving throws and Strength (Athletics) checks.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Great Ogre"
+}

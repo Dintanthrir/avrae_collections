@@ -1,0 +1,31 @@
+{
+  "_v": 2,
+  "name": "Best Bargain",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Charmed by {{caster.name}}.",
+              "name": "Charmed",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "cha",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Merchant"
+}

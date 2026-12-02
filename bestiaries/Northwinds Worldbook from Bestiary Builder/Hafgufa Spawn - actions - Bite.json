@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d10 + 4 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 15 (2d10 + 4) Piercing damage. The hafgufa spawn has Advantage on this attack roll against a creature Grappled by one of its tentacles.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Hafgufa Spawn"
+}

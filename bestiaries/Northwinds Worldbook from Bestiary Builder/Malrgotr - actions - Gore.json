@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Gore",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 4 [Piercing] + 1d6 [Radiant]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +6 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) Piercing damage plus 3 (1d6) Radiant damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Malrgotr"
+}

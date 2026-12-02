@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Quip",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "3d6 + 3 [Psychic]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +5 to hit, range 60 ft., one target. *Hit:* 13 (3d6 + 3) Psychic damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Merchant"
+}

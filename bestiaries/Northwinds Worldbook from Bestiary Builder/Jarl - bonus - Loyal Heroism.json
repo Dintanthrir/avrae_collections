@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Loyal Heroism",
+  "automation": [
+    {
+      "text": "The jarl inspires up to two Friendly creatures it can see within 30 feet of it. Each target has Advantage on the next attack roll or save it makes before the start of the jarl's next turn.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Jarl"
+}

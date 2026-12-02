@@ -1,0 +1,70 @@
+{
+  "_v": 2,
+  "name": "Vengeful Floral Presence",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "21",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Vulnerable to all damage from the {caster.name}\u2019s attacks, and makes attack rolls against the dragon with advantage.",
+              "name": "Vengeful Floral Presence",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Vengeful Floral Presence",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "21",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            },
+                            {
+                              "name": "Immune to Vengeful Floral Presence",
+                              "type": "ieffect2",
+                              "effects": {},
+                              "duration": "14400"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Vengeful Floral Presence",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Manchineel Dragon"
+}

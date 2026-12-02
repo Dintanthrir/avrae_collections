@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 5 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 9 (1d8 + 5) Piercing damage, and the target is pushed 5 feet.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Skeljaskra"
+}

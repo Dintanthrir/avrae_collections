@@ -1,0 +1,97 @@
+{
+  "_v": 2,
+  "name": "Negative Wave",
+  "automation": [
+    {
+      "dice": "15d6 [Psychic]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "end": true,
+                  "desc": "Frightened of {caster.name}.",
+                  "name": "Frightened",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "1"
+                }
+              ],
+              "onFalse": [],
+              "condition": "lastSaveRollTotal <= lastSaveDC - 5"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        },
+        {
+          "name": "Emotion Wave Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Emotion Wave",
+              "label": "Recharge Emotion Wave",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Emotion Wave!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Emotion Wave!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "The dragon releases a blast of violent psychic energy. *Wisdom Saving Throw:* DC 19, each creature in a 60-foot Cone. *Failure:* 52 (15d6) Psychic damage. A creature that fails its saving throw by 5 or more is frightened of the dragon until the end of its next turn. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lamium Dragon"
+}

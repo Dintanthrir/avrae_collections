@@ -1,0 +1,14 @@
+{
+  "_v": 2,
+  "name": "Parry",
+  "phrase": "Trigger: The buried lord vaettir is hit by a melee attack roll while holding a weapon or shield. Response: The buried lord vaettir adds 2 to its AC against that attack, possibly causing it to miss.",
+  "automation": [
+    {
+      "text": "Trigger: The buried lord vaettir is hit by a melee attack roll while holding a weapon or shield. Response: The buried lord vaettir adds 2 to its AC against that attack, possibly causing it to miss.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Buried Lord Vaettir"
+}

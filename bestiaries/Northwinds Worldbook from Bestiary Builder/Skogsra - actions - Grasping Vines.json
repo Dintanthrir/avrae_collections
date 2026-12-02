@@ -1,0 +1,60 @@
+{
+  "_v": 2,
+  "name": "Grasping Vines",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Escape DC 13",
+              "name": "Grappled by {{caster.name}}",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "tries to escape from {{caster.name}}'s grapple",
+                  "label": "Escape {{caster.name}}'s grapple",
+                  "style": "1",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "15",
+                          "fail": [],
+                          "type": "check",
+                          "ability": [
+                            "athletics",
+                            "acrobatics"
+                          ],
+                          "success": [
+                            {
+                              "type": "remove_ieffect",
+                              "removeParent": "if_no_children"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "save_as": "grapple"
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Skogsra"
+}

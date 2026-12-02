@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Interpose Shield",
+  "automation": [
+    {
+      "text": "*Trigger:* A creature within 5 feet of the shield-maiden is hit by a melee attack roll. *Response:* The target adds 2 to its AC against that attack, possibly causing it to miss. If the attack misses, the shield-maiden can make one weapon attack against the attacker.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Shield-Maiden"
+}

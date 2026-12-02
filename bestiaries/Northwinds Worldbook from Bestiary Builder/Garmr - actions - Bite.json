@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 4 [Piercing] + 2d6 [Necrotic]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +6 to hit, reach 5 ft., one target. *Hit:* 11 (2d6 + 4) Piercing damage plus 7 (2d6) Necrotic damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Garmr"
+}

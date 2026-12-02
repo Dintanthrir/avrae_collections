@@ -1,0 +1,41 @@
+{
+  "_v": 2,
+  "name": "Spit",
+  "automation": [
+    {
+      "dice": "2d6 [poison]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "15",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Paralyzed",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 15, each creature in a 30 foot cone. *Failure:* 7 (2d6) poison damage and the target has the Paralyzed condition until the start of its next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Greater Aconite Dragon"
+}

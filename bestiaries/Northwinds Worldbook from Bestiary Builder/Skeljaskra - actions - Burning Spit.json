@@ -1,0 +1,45 @@
+{
+  "_v": 2,
+  "name": "Burning Spit",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d6 + 4 [Poison]",
+              "overheal": false
+            },
+            {
+              "end": true,
+              "desc": "Blinded and Poisoned",
+              "name": "Burning Spit",
+              "type": "ieffect2",
+              "buttons": [],
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +7 to hit, range 30 ft., one target. *Hit:* 7 (1d6 + 4) Poison damage, and the target has the Blinded and Poisoned conditions until the start of the skeljaskra's next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Skeljaskra"
+}

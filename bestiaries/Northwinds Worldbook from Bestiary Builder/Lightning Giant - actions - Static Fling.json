@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Static Fling",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d6 + 4 [Lightning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +7 to hit, range 120 ft., one target. *Hit:* 18 (4d6 + 4) Lightning damage, and the target is pushed up to 15 feet.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lightning Giant"
+}

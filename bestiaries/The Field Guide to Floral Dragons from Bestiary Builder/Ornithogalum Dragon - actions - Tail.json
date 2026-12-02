@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 6 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "12"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +12, reach 15 ft. *Hit:* 15 (2d8 + 6) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Ornithogalum Dragon"
+}

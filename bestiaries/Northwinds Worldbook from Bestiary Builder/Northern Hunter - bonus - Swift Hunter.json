@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Swift Hunter",
+  "automation": [
+    {
+      "text": "The Northern hunter moves up to its Speed toward a Hostile creature it can see.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Northern Hunter"
+}

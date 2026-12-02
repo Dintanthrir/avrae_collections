@@ -1,0 +1,53 @@
+{
+  "_v": 2,
+  "name": "Shield Bash",
+  "automation": [
+    {
+      "dice": "1d4 + 3 [Bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "12",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Strength Saving Throw:* DC 12 One creature within 5 feet that the shield-maiden can see. *Failure:* 5 (1d4 + 3) Bludgeoning damage. If the target is a Medium or smaller creature, it has the Prone condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Shield-Maiden"
+}

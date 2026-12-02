@@ -1,0 +1,71 @@
+{
+  "_v": 2,
+  "name": "Befouled Spittle",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d4 + 2 [Poison]",
+              "overheal": false
+            },
+            {
+              "dc": "11",
+              "adv": 0,
+              "fail": [
+                {
+                  "name": "Poisoned",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "verb": "attempts to",
+                      "label": "Resist Poison",
+                      "style": "3",
+                      "automation": [
+                        {
+                          "type": "target",
+                          "target": "self",
+                          "effects": [
+                            {
+                              "dc": "11",
+                              "adv": 0,
+                              "fail": [],
+                              "stat": "con",
+                              "type": "save",
+                              "success": [
+                                {
+                                  "type": "remove_ieffect"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {}
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +4 to hit, range 30 ft., one target. *Hit:* 4 (1d4 + 2) Poison damage, and the target is subjected to the following effect. *Constitution Saving Throw:* DC 11. *Failure:* The target has the Poisoned condition. The target can make a save whenever it completes a Long Rest to end this condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Brunnmigi"
+}

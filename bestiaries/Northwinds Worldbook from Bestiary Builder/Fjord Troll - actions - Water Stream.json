@@ -1,0 +1,41 @@
+{
+  "_v": 2,
+  "name": "Water Stream",
+  "automation": [
+    {
+      "dice": "4d10 [Cold]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "14",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 14 Each creature in a 30-foot-long, 5-foot-wide Line. *Failure:* 22 (4d10) Cold damage. If the target is a Huge or smaller creature, it is pushed up to 10 feet away from the fjord troll. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fjord Troll"
+}

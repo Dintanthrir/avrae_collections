@@ -1,0 +1,48 @@
+{
+  "_v": 2,
+  "name": "Storm Strike",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 4 [Lightning] + 1d8 [Thunder]",
+              "overheal": false
+            },
+            {
+              "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+              "name": "Prone",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "Stand Up",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "attack_advantage": "-1"
+              }
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +7 to hit, range 60 feet, one target. *Hit:* 8 (1d8 + 4) Lightning damage plus 4 (1d8) Thunder damage. If the target is a Medium or smaller creature, it has the Prone condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wind Troll"
+}

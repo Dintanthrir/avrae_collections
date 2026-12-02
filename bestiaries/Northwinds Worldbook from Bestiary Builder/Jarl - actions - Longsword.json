@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Longsword",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 4 [Slashing] + 2d6 [Force]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 8 (1d8 + 4) Slashing damage plus 7 (2d6) Force damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Jarl"
+}

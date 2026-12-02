@@ -1,0 +1,97 @@
+{
+  "_v": 2,
+  "name": "Sunlight Breath (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "12d10 [radiant]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "24",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "Blinded.",
+              "name": "Sunlight Breath",
+              "type": "ieffect2",
+              "effects": {
+                "attack_advantage": "-1"
+              },
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The dragon exhales brilliant sunlight. *Constitution Saving Throw:* DC 24, each creature in a 90-foot Cone. Each creature in that area must make a DC 24 Constitution saving throw. *Failure:* 66 (12d10) radiant damage and is blinded for 1 minute. *Success:* Half damage only.",
+      "type": "text"
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Sunlight Breath Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Sunlight Breath",
+              "label": "Recharge Sunlight Breath",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Sunlight Breath!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Sunlight Breath!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Apple Tree Dragon"
+}

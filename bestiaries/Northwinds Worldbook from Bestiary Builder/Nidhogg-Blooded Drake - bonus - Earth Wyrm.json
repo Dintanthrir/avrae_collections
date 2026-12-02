@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Earth Wyrm",
+  "automation": [
+    {
+      "text": "The drake burrows 20 feet.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Nidhogg-Blooded Drake"
+}

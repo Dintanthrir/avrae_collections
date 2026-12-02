@@ -1,0 +1,34 @@
+{
+  "_v": 2,
+  "name": "Armor of Greed (3/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "end": true,
+          "desc": "Advantage on incoming attacks.",
+          "name": "Armor of Greed",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "1"
+        },
+        {
+          "name": "Armor of Greed Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "When Fafnir is hit by attack, he can choose for the attack to miss instead. If the attack is a Critical Hit, he must spend two uses of this trait to cause it to miss. Each time Fafnir uses this ability, creatures have Advantage on attack rolls against him until the end of his next turn.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Fafnir"
+}

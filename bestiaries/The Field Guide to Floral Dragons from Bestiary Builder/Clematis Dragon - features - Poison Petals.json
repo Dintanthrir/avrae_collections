@@ -1,0 +1,48 @@
+{
+  "_v": 2,
+  "name": "Poison Petals",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "1d4[piercing]"
+        },
+        {
+          "dice": "2d8[poison]",
+          "name": "damage",
+          "type": "roll"
+        },
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "end": true,
+              "name": "Paralyzed",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage})/2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Clematis Dragon"
+}

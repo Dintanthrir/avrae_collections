@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Flipper",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d6 + 6 [Bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "8"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +8, reach 10 ft. *Hit:* 9 (1d6 + 6) Bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Water Lily Dragon"
+}

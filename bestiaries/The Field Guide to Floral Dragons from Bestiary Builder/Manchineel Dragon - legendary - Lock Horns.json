@@ -1,0 +1,51 @@
+{
+  "_v": 2,
+  "name": "Lock Horns",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "fail": [
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "onFalse": [],
+              "condition": "lastCheckRollTotal <= lastCheckDC - 10"
+            }
+          ],
+          "type": "check",
+          "ability": [
+            "athletics"
+          ],
+          "success": [],
+          "contestAbility": [
+            "athletics"
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Manchineel Dragon"
+}

@@ -1,0 +1,49 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d4 + 2 [piercing]",
+              "overheal": false
+            },
+            {
+              "dice": "1d4 * 60",
+              "name": "duration",
+              "type": "roll"
+            },
+            {
+              "desc": "A successful DC 11 Wisdom check with an herbalism kit ends the effect.",
+              "name": "Itchy Rash",
+              "type": "ieffect2",
+              "effects": {
+                "save_dis": [
+                  "dex"
+                ],
+                "check_dis": [
+                  "dexterity"
+                ]
+              },
+              "duration": "duration"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "Melee Weapon Attack: +4, reach 5 ft. Hit: 4 (1d4 + 2) piercing damage, and the target suffers an itchy rash for the next 1d4 hours. While afflicted in this way, the target has disadvantage on Dexterity checks and saving throws. A successful DC 11 Wisdom check with an herbalism kit ends the effect.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Dandelion Dragon"
+}

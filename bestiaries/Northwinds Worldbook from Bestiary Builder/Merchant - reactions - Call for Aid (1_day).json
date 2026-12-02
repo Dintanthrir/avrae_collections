@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Call for Aid (1/day)",
+  "automation": [
+    {
+      "text": "*Trigger:* A creature hits the merchant with an attack while in a populated area. *Response:* On Initiative count 20 of the following round, 1d4 bandits or 1d4 guards (the merchant's choice) arrive, acting as allies of the merchant and defending it to the best of their abilities. The called allies remain for 1 hour, until the merchant dies, or until the merchant dismisses them as a Bonus Action.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Merchant"
+}

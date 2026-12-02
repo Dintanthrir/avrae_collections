@@ -1,0 +1,77 @@
+{
+  "_v": 2,
+  "name": "Constrict",
+  "automation": [
+    {
+      "dice": "4d6 + 7 [Bludgeoning] + 2d6 [Poison]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "Escape DC 13",
+              "name": "Grappled and Restrained by {{caster.name}}",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "tries to escape from {{caster.name}}'s grapple",
+                  "label": "Escape {{caster.name}}'s grapple",
+                  "style": "1",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "19",
+                          "fail": [],
+                          "type": "check",
+                          "ability": [
+                            "athletics",
+                            "acrobatics"
+                          ],
+                          "success": [
+                            {
+                              "type": "remove_ieffect",
+                              "removeParent": "if_no_children"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "save_dis": [
+                  "dex"
+                ],
+                "attack_advantage": "-1"
+              },
+              "save_as": "grapple"
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Strength Saving Throw:* DC 19 One Huge or smaller creature the jorumungkyn can see within 15 feet. *Failure:* 21 (4d6 + 7) Bludgeoning damage plus 7 (2d6) Poison damage. The target has the Grappled condition (escape DC 19) and has the Restrained condition until the Grapple ends.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Jorumungkyn"
+}

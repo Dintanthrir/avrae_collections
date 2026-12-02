@@ -1,0 +1,28 @@
+{
+  "_v": 2,
+  "name": "Toxic Spores",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "22",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Corruption",
+              "type": "ieffect2",
+              "effects": {}
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Mushroom Dragon"
+}

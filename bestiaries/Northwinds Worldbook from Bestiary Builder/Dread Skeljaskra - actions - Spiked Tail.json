@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Spiked Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "5d10 + 6 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "10"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +10 to hit, reach 15 ft., one target. *Hit:* 33 (5d10 + 6) Piercing damage, and the target is pushed 20 feet.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Dread Skeljaskra"
+}

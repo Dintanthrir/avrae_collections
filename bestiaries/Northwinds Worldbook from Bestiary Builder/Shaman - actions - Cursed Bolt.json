@@ -1,0 +1,42 @@
+{
+  "_v": 2,
+  "name": "Cursed Bolt",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Necrotic]",
+              "overheal": false
+            },
+            {
+              "end": true,
+              "name": "Poisoned",
+              "type": "ieffect2",
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "1"
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Spell Attack Roll:* +5 to hit, range 60 ft., one target. *Hit:* 10 (2d6 + 3) Necrotic damage, and the target has the Poisoned condition until the end of its next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Shaman"
+}

@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Icy Carapace",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "1d8[Cold]",
+          "overheal": false
+        }
+      ]
+    },
+    {
+      "text": "A creature within 5 feet of the troll that hits it with a melee attack takes 4 (1d8) Cold damage.",
+      "type": "text",
+      "title": "Effect"
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Glacial Troll"
+}

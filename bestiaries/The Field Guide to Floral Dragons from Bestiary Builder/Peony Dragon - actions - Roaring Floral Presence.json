@@ -1,0 +1,73 @@
+{
+  "_v": 2,
+  "name": "Roaring Floral Presence",
+  "automation": [
+    {
+      "dice": "2d6 [Thunder]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Deafened",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Deafened",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "13",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The dragon emits a mighty roar. *Constitution Saving Throw:* DC 13, each creature within 60 feet that can hear it. *Failure:* 7 (2d6) Thunder damage and has the Deafened condition for 1 minute. *Success:* Half damage only. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature\u2019s saving throw is successful or the effect ends for it, the creature is immune to the dragon\u2019s Floral Presence for the next 24 hours.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Peony Dragon"
+}

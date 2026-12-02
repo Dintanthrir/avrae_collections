@@ -1,0 +1,25 @@
+{
+  "_v": 2,
+  "name": "Protective Floral Presence (2/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "desc": "Maximize hit points regained from spells or potions.",
+          "name": "Protective Floral Presence",
+          "type": "ieffect2",
+          "effects": {
+            "resistances": [
+              "{choice or 'fire'}"
+            ]
+          },
+          "duration": "10"
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Apple Tree Dragon"
+}

@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Agile",
+  "automation": [
+    {
+      "text": "The reindeer doesn't provoke an Opportunity Attack when it moves out of an enemy's reach.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Reindeer"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d10 + 6 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "10"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +10 to hit, reach 10 ft., one target. *Hit:* 28 (4d10 + 6) Piercing damage. The hafgufa has Advantage on this attack roll against a creature grappled by one of its tentacles.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Hafgufa"
+}

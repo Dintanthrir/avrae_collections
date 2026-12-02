@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Rampage (2/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Rampage Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "Immediately after dealing damage to a Bloodied creature, the tundra gnoll moves up to half its Speed and makes one Bone Axe attack.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Tundra Gnoll"
+}

@@ -1,0 +1,31 @@
+{
+  "_v": 2,
+  "name": "Distract (2/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Distracted",
+              "type": "ieffect2",
+              "effects": {
+                "attack_advantage": "-1"
+              },
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Magnolia Dragon"
+}

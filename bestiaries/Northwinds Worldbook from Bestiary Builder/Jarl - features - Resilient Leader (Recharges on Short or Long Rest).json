@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Resilient Leader (Recharges on Short or Long Rest)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Resilient Leader Used",
+          "type": "ieffect2",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "text": "If the jarl fails a save, it can reroll the die and must use the new roll.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Jarl"
+}

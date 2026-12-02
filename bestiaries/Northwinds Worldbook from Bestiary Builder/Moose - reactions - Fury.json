@@ -1,0 +1,14 @@
+{
+  "_v": 2,
+  "name": "Fury",
+  "phrase": "*Trigger:* The moose takes 5 or more damage. *Response:* The moose has Advantage on the next attack roll it makes before the end of its next turn.",
+  "automation": [
+    {
+      "text": "",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Moose"
+}

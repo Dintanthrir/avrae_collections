@@ -1,0 +1,127 @@
+{
+  "_v": 2,
+  "name": "Breath of the North Wind (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "8d6 [Cold]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "14",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "end": true,
+                  "name": "Petrified",
+                  "type": "ieffect2",
+                  "effects": {
+                    "resistances": [
+                      "bludgeoning",
+                      "piercing",
+                      "slashing",
+                      "acid",
+                      "cold",
+                      "fire",
+                      "force",
+                      "lightning",
+                      "necrotic",
+                      "poison",
+                      "psychic",
+                      "radiant",
+                      "thunder"
+                    ]
+                  },
+                  "duration": "1"
+                }
+              ],
+              "onFalse": [
+                {
+                  "end": true,
+                  "desc": "Speed -10.",
+                  "name": "Slowed",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "1"
+                }
+              ],
+              "condition": "lastSaveRollTotal <= lastSaveDC - 5"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Breath of the North Wind Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "uses",
+              "label": "Recharge Breath of the North Wind",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "fixedValue": true
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{target.name} recharges their Breath of the North Wind!",
+                      "type": "text",
+                      "title": ""
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "Breath of the North Wind does not recharge.",
+                      "type": "text",
+                      "title": ""
+                    }
+                  ],
+                  "condition": "recharge >= 5"
+                }
+              ]
+            }
+          ],
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 14 Each creature in a 15-foot Cone. *Failure:* 28 (8d6) Cold damage, and the target's Speed is reduced by 10 feet until the end of its next turn. A creature failing the saving throw by 5 or more has the Petrified condition, as it is entombed in ice until the end of its next turn instead. *Success:* Half damage only.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Boreas's Chosen"
+}

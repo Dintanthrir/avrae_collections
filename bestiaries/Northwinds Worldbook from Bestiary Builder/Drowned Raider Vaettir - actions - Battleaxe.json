@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Battleaxe",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d12 + 4 [Slashing] + 1d6 [Necrotic]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +6 to hit, reach 5 ft., one target. *Hit:* 10 (1d12 + 4) Slashing damage plus 3 (1d6) Necrotic damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Drowned Raider Vaettir"
+}

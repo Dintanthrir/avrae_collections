@@ -1,0 +1,58 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "type": "damage",
+                  "damage": "4d4[piercing]"
+                }
+              ],
+              "onFalse": [
+                {
+                  "type": "damage",
+                  "damage": "2d4[piercing]"
+                }
+              ],
+              "condition": "caster.hp > caster.max_hp / 2"
+            },
+            {
+              "dc": "12",
+              "adv": 0,
+              "fail": [
+                {
+                  "end": true,
+                  "desc": "Disadvantage on first attack roll.",
+                  "name": "Swarmed",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "1"
+                }
+              ],
+              "stat": "dex",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "3"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +3, reach 0 ft., one target in the swarm\u2019s space. *Hit:* 10 (4d4) Piercing damage, or 5 (2d4) Piercing damage if the swarm has half of its hit points or fewer. Additionally, on a hit the target must succeed on a DC 12 Dexterity saving throw or have disadvantage on the first attack roll it makes before the end of its next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Swarm of Vespons"
+}

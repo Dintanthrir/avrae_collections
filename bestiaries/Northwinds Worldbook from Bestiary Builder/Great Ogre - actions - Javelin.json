@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Javelin",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 5 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +7 to hit, reach 10 ft. or range 50/200 ft., one target. *Hit:* 14 (2d8 + 5) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Great Ogre"
+}

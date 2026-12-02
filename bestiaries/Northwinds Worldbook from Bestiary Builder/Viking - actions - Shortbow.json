@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Shortbow",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d6 + 1 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "3"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +3 to hit, range 80/320 feet., one target. *Hit:* 5 (1d6 + 1) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Viking"
+}

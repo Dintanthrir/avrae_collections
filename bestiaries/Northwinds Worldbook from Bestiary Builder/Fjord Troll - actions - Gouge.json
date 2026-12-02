@@ -1,0 +1,46 @@
+{
+  "_v": 2,
+  "name": "Gouge",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 3 [Slashing] + 2d6 [Poison]",
+              "overheal": false
+            },
+            {
+              "dc": "15",
+              "adv": 0,
+              "fail": [
+                {
+                  "end": true,
+                  "name": "Paralyzed",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "duration": "1"
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +6 to hit, reach 10 ft., one target. *Hit:* 7 (1d8 + 3) Slashing damage plus 7 (2d6) Poison damage. If the target is a creature, it is subjected to the following effect. *Constitution Saving Throw:* DC 15. *Failure:* The target has the Paralyzed condition until the end of its next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fjord Troll"
+}

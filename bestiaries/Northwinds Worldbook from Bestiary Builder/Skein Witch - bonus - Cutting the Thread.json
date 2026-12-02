@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Cutting the Thread",
+  "automation": [
+    {
+      "text": "The skein witch chooses a creature within 30 feet of it that it can see and that is at 0 Hit Points. If the creature was Stable, it is no longer Stable. In addition, it must make an immediate Death Saving Throw.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Skein Witch"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Hand",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 3 [{choice or 'Bludgeoning'}]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +5 to hit, reach 5 ft., one target. *Hit:* 7 (1d8 + 3) Bludgeoning or Piercing damage (the vedaja's choice).\r\n\r\nUse `-choice` to set the damage type.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Vedaja"
+}

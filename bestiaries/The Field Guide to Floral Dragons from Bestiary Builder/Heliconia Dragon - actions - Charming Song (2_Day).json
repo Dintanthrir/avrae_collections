@@ -1,0 +1,57 @@
+{
+  "_v": 2,
+  "name": "Charming Song (2/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Charmed by {caster.name}.",
+              "name": "Charmed",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Charm",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "13",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Heliconia Dragon"
+}

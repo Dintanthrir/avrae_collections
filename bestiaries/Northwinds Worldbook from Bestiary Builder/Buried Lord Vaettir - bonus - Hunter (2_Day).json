@@ -1,0 +1,12 @@
+{
+  "_v": 2,
+  "name": "Hunter (2/Day)",
+  "automation": [
+    {
+      "id": 2149,
+      "type": "spell"
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Buried Lord Vaettir"
+}

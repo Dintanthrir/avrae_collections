@@ -1,0 +1,19 @@
+{
+  "_v": 2,
+  "name": "Reflexive Hex",
+  "automation": [
+    {
+      "dice": "1d4",
+      "name": "hex",
+      "type": "roll",
+      "displayName": "Hex"
+    },
+    {
+      "text": "*Trigger:* A creature the witch can see within 60 feet makes an ability check, attack roll or saving throw. *Response:* The target must roll a d4 and subtract the number rolled from the triggering roll.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Apprentice Witch"
+}

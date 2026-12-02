@@ -1,0 +1,31 @@
+{
+  "_v": 2,
+  "name": "Shot of Luck (3/day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Shot of Luck Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "dice": "1d6",
+      "name": "luck",
+      "type": "roll"
+    },
+    {
+      "text": "*Trigger:* A creature the hamingja is bonded to fails an attack roll, ability check, or saving throw. *Response:* The creature adds 1d6 to its die roll, potentially turning the failure into a success.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Hamingja"
+}

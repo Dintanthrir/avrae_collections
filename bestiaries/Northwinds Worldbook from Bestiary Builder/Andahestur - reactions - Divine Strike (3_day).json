@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Divine Strike (3/day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "2d6[Radiant]",
+          "overheal": false
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* The andahestur hits with a Hoof attack. *Response:* The Andahestur adds 7 (2d6) Radiant damage to the triggering attack.",
+      "type": "text",
+      "title": "Effect"
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Andahestur"
+}

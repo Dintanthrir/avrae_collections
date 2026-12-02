@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Banter (4/day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Banter Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* A creature within 30 feet of the merchant captain fails an attack roll, ability check or saving throw. *Response:* The creature rerolls the triggering roll and must use the new result.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Merchant Captain"
+}

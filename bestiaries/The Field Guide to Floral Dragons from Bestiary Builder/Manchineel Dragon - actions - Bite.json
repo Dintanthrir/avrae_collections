@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d10 + 10 [piercing] + 4d6 [acid]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "18"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +18 to hit, reach 15 ft., one target. *Hit:* 32 (4d10 + 10) piercing damage plus 14 (4d6) acid damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Manchineel Dragon"
+}

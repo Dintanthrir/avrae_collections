@@ -1,0 +1,57 @@
+{
+  "_v": 2,
+  "name": "Tail",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d6 + 8 [Bludgeoning]",
+              "overheal": false
+            },
+            {
+              "dc": "23",
+              "adv": 0,
+              "fail": [
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "stat": "str",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "15"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +15, reach 10 ft. *Hit:* 22 (4d6 + 8) Bludgeoning damage. If the target is a creature, it must succeed on a DC 23 Strength saving throw or be knocked prone.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Mushroom Dragon"
+}

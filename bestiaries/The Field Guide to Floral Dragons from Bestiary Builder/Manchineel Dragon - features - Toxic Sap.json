@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Toxic Sap",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "3d6[acid]",
+          "overheal": false
+        }
+      ]
+    },
+    {
+      "text": "A creature that touches the dragon or hits it with a melee attack while within 5 feet of it takes 10 (3d6) acid damage.",
+      "type": "text",
+      "title": "Effect"
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Manchineel Dragon"
+}

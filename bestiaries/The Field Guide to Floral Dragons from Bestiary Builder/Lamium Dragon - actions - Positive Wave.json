@@ -1,0 +1,100 @@
+{
+  "_v": 2,
+  "name": "Positive Wave",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Incapacitated",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Positive Wave",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "19",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "name": "",
+                              "type": "ieffect2",
+                              "effects": {}
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "100"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        },
+        {
+          "name": "Emotion Wave Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Emotion Wave",
+              "label": "Recharge Emotion Wave",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Emotion Wave!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Emotion Wave!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Lamium Dragon"
+}

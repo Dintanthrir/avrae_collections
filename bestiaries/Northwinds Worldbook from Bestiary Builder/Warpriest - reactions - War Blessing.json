@@ -1,0 +1,23 @@
+{
+  "_v": 2,
+  "name": "War Blessing",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "2d8[{ choice or 'Radiant' }]"
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* A creature the warpriest can see within 30 feet hits with a melee weapon attack. *Response:* The triggering weapon deals an extra 9 (2d8) Radiant or Necrotic damage (warpriest's choice).\r\n\r\nUse `-choice` to pick the damage type.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Warpriest"
+}

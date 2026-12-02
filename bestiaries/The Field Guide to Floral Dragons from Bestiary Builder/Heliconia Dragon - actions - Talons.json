@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Talons",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 2 [slashing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +4, reach 5 ft. *Hit:* 9 (2d6 + 2) slashing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Heliconia Dragon"
+}

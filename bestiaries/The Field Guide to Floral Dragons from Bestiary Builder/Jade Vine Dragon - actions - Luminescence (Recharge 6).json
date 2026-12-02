@@ -1,0 +1,89 @@
+{
+  "_v": 2,
+  "name": "Luminescence (Recharge 6)",
+  "automation": [
+    {
+      "dice": "1d4 [Radiant]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Blinded",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        },
+        {
+          "name": "Luminescence Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Luminescence",
+              "label": "Recharge Luminescence",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Luminescence!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Luminescence!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 6",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "The dragon emits a bright glow. *Constitution Saving Throw:* DC 13, each creature within 60 feet that can see the dragon. *Failure:* Target takes 2 (1d4) Radiant damage and has the Blinded condition until the start of the dragon\u2019s next turn. *Success:* Half damage only. *Failure or Success:* The dragon moves up to half its speed.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Jade Vine Dragon"
+}

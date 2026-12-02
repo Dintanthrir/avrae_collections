@@ -1,0 +1,92 @@
+{
+  "_v": 2,
+  "name": "Frigid Flare (Recharge 5\u20136)",
+  "automation": [
+    {
+      "dice": "1d8 [Cold]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "12",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "end": true,
+              "desc": "Speed -10.",
+              "name": "Slowed",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "2",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Frigid Flare Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge Frigid Flare",
+              "label": "Recharge Frigid Flare",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Frigid Flare!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Frigid Flare!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 12 Each creature within 5 feet of the frost-afflicted. *Failure:* The target takes 4 (1d8) Cold damage, and its speed is reduced by 10 until the end of the frost-afflicted's next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Frost-Afflicted"
+}

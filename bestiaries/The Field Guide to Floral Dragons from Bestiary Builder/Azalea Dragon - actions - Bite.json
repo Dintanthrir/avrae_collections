@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d10 + 2 [piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +4, reach 5 ft. *Hit:* 7 (1d10 + 2) piercing damage and if the target is a creature, it must succeed on a DC 13 Constitution saving throw or have the Poisoned condition until the end of its next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Azalea Dragon"
+}

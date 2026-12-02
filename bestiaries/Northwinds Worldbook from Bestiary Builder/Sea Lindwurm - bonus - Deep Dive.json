@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Deep Dive",
+  "automation": [
+    {
+      "text": "The sea lindwurm moves up to half its Speed without drawing Opportunity Attacks.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Sea Lindwurm"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 6 [Piercing] + 2d10 [Poison]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "10"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +10 to hit, reach 10 ft., one target. *Hit:* 15 (2d8 + 6) Piercing damage plus 11 (2d10) Poison damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fafnir"
+}

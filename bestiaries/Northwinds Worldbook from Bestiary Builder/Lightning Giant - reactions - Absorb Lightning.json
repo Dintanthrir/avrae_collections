@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Absorb Lightning",
+  "automation": [
+    {
+      "text": "*Trigger:* A creature the lightning giant can see within 60 feet (other than itself) deals Lightning damage to a creature other than the lightning giant. *Response:* The lightning giant absorbs the Lightning damage into its staff, negating that damage against its original target. This also recharges its Static Discharge ability.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Lightning Giant"
+}

@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Spear",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 3 [Piercing] + 2d6 [Cold]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +7 to hit, reach 5 ft., or range 20/60 ft., one target. *Hit:* 12 (2d8 + 3) Piercing damage plus 7 (2d6) Cold damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Boreas's Chosen"
+}

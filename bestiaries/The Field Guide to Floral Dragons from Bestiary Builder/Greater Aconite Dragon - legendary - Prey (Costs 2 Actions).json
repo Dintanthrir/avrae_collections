@@ -1,0 +1,18 @@
+{
+  "_v": 2,
+  "name": "Prey (Costs 2 Actions)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-(2d6+2)[healing]"
+        }
+      ]
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Greater Aconite Dragon"
+}

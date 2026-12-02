@@ -1,0 +1,79 @@
+{
+  "_v": 2,
+  "name": "Heroic Oration (Recharge 5\u20136)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "name": "Heroic Oration",
+          "type": "ieffect2",
+          "effects": {
+            "check_adv": [
+              "all"
+            ],
+            "attack_advantage": "1"
+          },
+          "duration": "1",
+          "tick_on_caster": true
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Heroic Oration Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Heroic Oration",
+              "label": "Recharge Heroic Oration",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Heroic Oration!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Heroic Oration!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 5",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "One creature of the skald's choice within 30 feet of it that can hear it has Advantage on attack rolls and ability checks until the start of the skald's next turn.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Skald"
+}

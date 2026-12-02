@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Legendary Resistance Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400",
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "If Fafnir fails a saving throw, he can choose to succeed instead.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Fafnir"
+}

@@ -1,0 +1,26 @@
+{
+  "_v": 2,
+  "name": "Reroot (Costs 2 Actions)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "-(6d8)[healing]"
+        },
+        {
+          "end": true,
+          "desc": "Speed = 0.",
+          "name": "Rooted",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "1"
+        }
+      ]
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Apple Tree Dragon"
+}

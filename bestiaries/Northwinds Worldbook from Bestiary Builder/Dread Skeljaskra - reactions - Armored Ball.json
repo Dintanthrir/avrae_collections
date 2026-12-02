@@ -1,0 +1,27 @@
+{
+  "_v": 2,
+  "name": "Armored Ball",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "desc": "Incapacitated.",
+          "name": "Armored Ball",
+          "type": "ieffect2",
+          "effects": {
+            "immunities": [
+              "bludgeoning",
+              "piercing",
+              "slashing"
+            ]
+          },
+          "duration": "1"
+        }
+      ]
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Dread Skeljaskra"
+}

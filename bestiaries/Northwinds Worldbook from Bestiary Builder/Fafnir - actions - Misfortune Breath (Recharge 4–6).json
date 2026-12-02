@@ -1,0 +1,104 @@
+{
+  "_v": 2,
+  "name": "Misfortune Breath (Recharge 4\u20136)",
+  "automation": [
+    {
+      "dice": "7d8 [Poison]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "17",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "end": true,
+              "name": "Misfortune Breath",
+              "type": "ieffect2",
+              "effects": {
+                "save_dis": [
+                  "all"
+                ],
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "2",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 17 Each creature in a 60-foot Line. *Failure:* 31 (7d8) Poison damage, and the creature has Disadvantage on D20 Tests until the end of Fafnir's next turn. *Success:* Half damage only.",
+      "type": "text"
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Misfortune Breath Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge",
+              "label": "Recharge Misfortune Breath",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Misfortune Breath!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Misfortune Breath!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 4",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Fafnir"
+}

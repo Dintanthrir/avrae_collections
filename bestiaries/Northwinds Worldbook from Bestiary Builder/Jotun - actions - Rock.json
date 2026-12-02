@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Rock",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d10 + 10 [Bludgeoning] + 6d8 [Cold]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "17"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +17 to hit, range 60/240 ft., one target. *Hit:* 32 (4d10 + 10) Bludgeoning damage plus 27 (6d8) Cold damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Jotun"
+}

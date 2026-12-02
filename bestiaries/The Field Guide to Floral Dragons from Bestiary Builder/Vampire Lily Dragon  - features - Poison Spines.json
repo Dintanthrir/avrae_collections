@@ -1,0 +1,38 @@
+{
+  "_v": 2,
+  "name": "Poison Spines",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "18",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "3d10 [poison]"
+            },
+            {
+              "end": true,
+              "name": "Poisoned",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "2"
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "A creature that touches the dragon or hits it with a melee attack while within 5 feet of it must succeed on a DC 18 Dexterity saving throw or take 16 (3d10) poison damage and become poisoned until the end of its next turn.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Vampire Lily Dragon "
+}

@@ -1,0 +1,58 @@
+{
+  "_v": 2,
+  "name": "Reflexive Strike",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d8 + 4 [Slashing]",
+              "overheal": false
+            },
+            {
+              "dc": "15",
+              "fail": [
+                {
+                  "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
+                  "name": "Prone",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "label": "Stand Up",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {
+                    "attack_advantage": "-1"
+                  }
+                }
+              ],
+              "type": "check",
+              "ability": [
+                "athletics"
+              ],
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "7"
+        }
+      ]
+    },
+    {
+      "text": "*Trigger:* The warlord is hit by an attack roll. *Response:* The warlord can make one Battle Axe attack against the attacker. On a hit, the attacker must succeed on a DC 15 Strength (Athletics) check or have the Prone condition.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Warlord"
+}

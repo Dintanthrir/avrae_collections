@@ -1,0 +1,13 @@
+{
+  "_v": 2,
+  "name": "Command",
+  "automation": [
+    {
+      "text": "The warlord orders one ally within 60 feet that can see and hear the warlord. The ally can immediately use its Reaction to make a melee or ranged weapon attack against a target the warlord chooses.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Warlord"
+}

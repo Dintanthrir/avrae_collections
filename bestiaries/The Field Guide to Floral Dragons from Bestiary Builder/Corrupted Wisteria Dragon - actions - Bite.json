@@ -1,0 +1,45 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d10 + 7 [Piercing]",
+              "overheal": false
+            },
+            {
+              "dc": "21",
+              "adv": 0,
+              "fail": [
+                {
+                  "name": "Corruption",
+                  "type": "ieffect2",
+                  "effects": {},
+                  "stacking": true
+                }
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "13"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +13, reach 10 ft. *Hit:* 18 (2d10 + 7) Piercing damage and the target must succeed on a DC 21 Constitution saving throw or gain one level of corruption. Floral dragons have disadvantage on the save.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Corrupted Wisteria Dragon"
+}

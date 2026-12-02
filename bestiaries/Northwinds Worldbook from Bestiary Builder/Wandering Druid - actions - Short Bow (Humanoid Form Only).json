@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Short Bow (Humanoid Form Only)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 3 [Piercing]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "6"
+        }
+      ]
+    },
+    {
+      "text": "*Ranged Attack Roll:* +6 to hit, range 80/320 ft., one target. *Hit:* 10 (2d6 + 3) Piercing damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wandering Druid"
+}

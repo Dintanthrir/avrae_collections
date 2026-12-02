@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Bite",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "4d8 + 7 [Piercing] + 2d6 [Poison]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "11"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +11 to hit, reach 15 ft., one target. *Hit:* 25 (4d8 + 7) Piercing damage plus 7 (2d6) Poison damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Jorumungkyn"
+}

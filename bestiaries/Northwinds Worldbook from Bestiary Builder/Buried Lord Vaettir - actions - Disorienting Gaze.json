@@ -1,0 +1,69 @@
+{
+  "_v": 2,
+  "name": "Disorienting Gaze",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Incapacitated. Moves in a random direction.",
+              "name": "Disoriented",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "label": "esist Disoriented",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "13",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "cha",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            },
+                            {
+                              "name": "Immune to Disorienting Gaze",
+                              "type": "ieffect2",
+                              "effects": {},
+                              "duration": "14400"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "cha",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Disorienting Gaze",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Buried Lord Vaettir"
+}

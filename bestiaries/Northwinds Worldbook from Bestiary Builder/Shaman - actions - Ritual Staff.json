@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Ritual Staff",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "1d8 + 2 [Bludgeoning] + 2d6 [Poison]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "4"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Attack Roll:* +4 to hit, reach 5 ft., one target. *Hit:* 6 (1d8 + 2) Bludgeoning damage plus 7 (2d6) Poison damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Shaman"
+}

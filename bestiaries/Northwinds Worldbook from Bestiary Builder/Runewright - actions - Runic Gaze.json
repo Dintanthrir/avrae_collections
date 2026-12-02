@@ -1,0 +1,49 @@
+{
+  "_v": 2,
+  "name": "Runic Gaze",
+  "automation": [
+    {
+      "dice": "2d8 + 5 [Psychic]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "17",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "{choice or 'Charmed'} by {caster.name}",
+              "name": "Runic Gaze",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "1",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 17 One creature the runewright can see with 60 feet. *Failure:* 14 (2d8 + 5) Psychic damage, and the target has the Charmed or Frightened condition (the runewright's choice) until the start of the runewright's next turn. *Success:* Half damage only.\r\n\r\nUse `-choice` to choose the condition",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Runewright"
+}

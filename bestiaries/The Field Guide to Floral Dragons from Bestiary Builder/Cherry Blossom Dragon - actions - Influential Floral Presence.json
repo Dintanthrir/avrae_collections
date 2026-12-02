@@ -1,0 +1,116 @@
+{
+  "_v": 2,
+  "name": "Influential Floral Presence",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "20",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "condition",
+              "onTrue": [
+                {
+                  "desc": "Charmed by {caster.name}.",
+                  "name": "Floral Presence",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "verb": "attempts to",
+                      "label": "esist Floral Presence",
+                      "style": "3",
+                      "automation": [
+                        {
+                          "type": "target",
+                          "target": "self",
+                          "effects": [
+                            {
+                              "dc": "20",
+                              "adv": 0,
+                              "fail": [],
+                              "stat": "wis",
+                              "type": "save",
+                              "success": [
+                                {
+                                  "type": "remove_ieffect"
+                                },
+                                {
+                                  "name": "Immune to Floral Presence",
+                                  "type": "ieffect2",
+                                  "effects": {},
+                                  "duration": "14400"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {}
+                }
+              ],
+              "onFalse": [
+                {
+                  "desc": "Frightened of {caster.name}.",
+                  "name": "Floral Presence",
+                  "type": "ieffect2",
+                  "buttons": [
+                    {
+                      "verb": "attempts to",
+                      "label": "Resist Floral Presence",
+                      "style": "3",
+                      "automation": [
+                        {
+                          "type": "target",
+                          "target": "self",
+                          "effects": [
+                            {
+                              "dc": "20",
+                              "adv": 0,
+                              "fail": [],
+                              "stat": "wis",
+                              "type": "save",
+                              "success": [
+                                {
+                                  "type": "remove_ieffect"
+                                },
+                                {
+                                  "name": "Immune to Floral Presence",
+                                  "type": "ieffect2",
+                                  "effects": {},
+                                  "duration": "14400"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "effects": {}
+                }
+              ],
+              "condition": "choice and 'charm' in choice"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Floral Presence",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Cherry Blossom Dragon"
+}

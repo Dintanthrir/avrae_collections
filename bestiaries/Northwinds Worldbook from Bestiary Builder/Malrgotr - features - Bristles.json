@@ -1,0 +1,24 @@
+{
+  "_v": 2,
+  "name": "Bristles",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "1d8[Piercing]",
+          "overheal": false
+        }
+      ]
+    },
+    {
+      "text": "A creature that hits the malrgotr with a melee attack while within 5 feet of it takes 4 (1d8) Piercing damage.",
+      "type": "text",
+      "title": "Effect"
+    }
+  ],
+  "activation_type": 2,
+  "monster": "Malrgotr"
+}

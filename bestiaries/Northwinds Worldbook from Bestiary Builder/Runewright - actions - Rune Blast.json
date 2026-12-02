@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Rune Blast",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "3d10 + 5[{choice or 'cold'}]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "9"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +9 to hit, reach 5 ft. or range 120 ft., one target. *Hit:* 21 (3d10 + 5) Cold, Fire, Lightning, or Radiant damage (the runewright's choice based on the rune being used).\r\n\r\nUse `-choice` to set the damage type.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Runewright"
+}

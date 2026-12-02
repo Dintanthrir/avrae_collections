@@ -1,0 +1,52 @@
+{
+  "_v": 2,
+  "name": "Fungal Presence",
+  "automation": [
+    {
+      "dice": "d10[poison] + 3d10[necrotic]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Corruption",
+              "type": "ieffect2",
+              "effects": {},
+              "stacking": true
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            },
+            {
+              "name": "Immune to Fungal Presence",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "text": "*Dexterity Saving Throw:* DC 19, all creatures in a 60-foot Cone. *Failure:* 16 (3d10) poison and 16 (3d10) necrotic damage and gains a level of corruption. *Success:* Half damage only. If a target\u2019s saving throw is successful, the target is immune to this dragon\u2019s Fungal Floral Presence for the next 24 hours.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Corrupted Wisteria Dragon"
+}

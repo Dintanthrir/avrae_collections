@@ -1,0 +1,68 @@
+{
+  "_v": 2,
+  "name": "Reeking Mist (1/Day)",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "name": "Incapacitated",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to Resist Incapacitated",
+                  "label": "Resist Incapacitated",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "13",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "100"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Reeking Mist Used",
+          "type": "ieffect2",
+          "effects": {},
+          "duration": "14400"
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Hafgufa Spawn"
+}

@@ -1,0 +1,72 @@
+{
+  "_v": 2,
+  "name": "Constrict",
+  "automation": [
+    {
+      "dice": "4d4 [Bludgeoning]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "14",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "desc": "Escape DC 13",
+              "name": "Grappled by {{caster.name}}",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "tries to escape from {{caster.name}}'s grapple",
+                  "label": "Escape {{caster.name}}'s grapple",
+                  "style": "1",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "16",
+                          "fail": [],
+                          "type": "check",
+                          "ability": [
+                            "athletics",
+                            "acrobatics"
+                          ],
+                          "success": [
+                            {
+                              "type": "remove_ieffect",
+                              "removeParent": "if_no_children"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "save_as": "grapple"
+            }
+          ],
+          "stat": "str",
+          "type": "save",
+          "success": []
+        }
+      ]
+    },
+    {
+      "text": "*Strength Saving Throw:* DC 14 One Huge or smaller creature the serpent can see within 10 feet. *Failure:* 10 (4d4) Bludgeoning damage, and the target has the Grappled condition (escape DC 16).",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Sea Serpent"
+}

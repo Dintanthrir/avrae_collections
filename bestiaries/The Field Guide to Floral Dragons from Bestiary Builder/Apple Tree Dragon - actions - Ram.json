@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Ram",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "7d8 + 10 [bludgeoning]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "18"
+        }
+      ]
+    },
+    {
+      "text": "*Melee Weapon Attack:* +18, reach 10 ft. *Hit:* 41 (7d8 + 10) bludgeoning damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Apple Tree Dragon"
+}

@@ -1,0 +1,57 @@
+{
+  "_v": 2,
+  "name": "Frenzied Shriek",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "12",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Frightened of {caster.name}",
+              "name": "Frightened",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to Resist Frightened",
+                  "label": "Resist Frightened",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "12",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 4,
+  "monster": "Grendelkyn"
+}

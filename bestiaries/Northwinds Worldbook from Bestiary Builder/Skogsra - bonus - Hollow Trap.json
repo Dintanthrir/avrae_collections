@@ -1,0 +1,88 @@
+{
+  "_v": 2,
+  "name": "Hollow Trap",
+  "automation": [
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Hollow Trap",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "may have to Regurgitate",
+              "label": "Regurgitate",
+              "style": "4",
+              "automation": [
+                {
+                  "type": "target",
+                  "target": "self",
+                  "effects": [
+                    {
+                      "dc": "13",
+                      "adv": 0,
+                      "fail": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ],
+                      "stat": "con",
+                      "type": "save",
+                      "success": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "save_as": "hollow_trap"
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "desc": "Blinded and Restrained",
+          "name": "Hollow Trap",
+          "type": "ieffect2",
+          "parent": "hollow_trap",
+          "buttons": [
+            {
+              "label": "Hollow Trap",
+              "style": "4",
+              "automation": [
+                {
+                  "type": "target",
+                  "target": "self",
+                  "effects": [
+                    {
+                      "type": "damage",
+                      "damage": "2d6[slashing] + 2d6[poison]"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "effects": {
+            "save_dis": [
+              "dex"
+            ],
+            "attack_advantage": "-1"
+          }
+        }
+      ]
+    },
+    {
+      "text": "The skogsra pulls a creature with the Grappled condition into its hollow body. While held in this way, the target isn't Grappled but has the Blinded and Restrained conditions, and it takes 7 (2d6) Slashing damage and 7 (2d6) Poison damage at the start of each of its turns. If this damage reduces a Humanoid creature to 0 Hit Points, that creature is considered Stable and has the Paralyzed condition. This condition lasts for 12 hours or until the Paralyzed creature regains Hit Points.\r\n\r\nThe held creature has Total Cover against attacks and other effects outside the skogsra. While holding a creature within its body, the skogsra can't pull another creature into its hollow.\r\n\r\nIf the skogsra takes 15 damage or more on a single turn from a creature inside it, it must succeed on a DC 13 Constitution saving throw at the end of that turn or regurgitate that creature, which falls in a space within 5 feet of the skogsra and has the Prone condition.\r\n\r\nIf the skogsra dies, a held creature no longer has the Restrained or Paralyzed condition and can escape from the corpse using 5 feet of movement, exiting with the Prone condition.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Skogsra"
+}

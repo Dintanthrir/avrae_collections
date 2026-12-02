@@ -1,0 +1,30 @@
+{
+  "_v": 2,
+  "name": "Eldritch Burst",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "hit": [
+            {
+              "type": "damage",
+              "damage": "2d6 + 4 [Force]",
+              "overheal": false
+            }
+          ],
+          "miss": [],
+          "type": "attack",
+          "attackBonus": "5"
+        }
+      ]
+    },
+    {
+      "text": "*Melee or Ranged Attack Roll:* +5 to hit, reach 5 ft., or range 120 ft., one target. *Hit:* 11 (2d6 + 4) Force damage.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Apprentice Witch"
+}

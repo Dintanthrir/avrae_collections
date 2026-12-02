@@ -1,0 +1,127 @@
+{
+  "_v": 2,
+  "name": "Hideous Belch (Recharge 6)",
+  "automation": [
+    {
+      "dice": "4d6 [Poison]",
+      "name": "damage",
+      "type": "roll"
+    },
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "{damage}"
+            },
+            {
+              "name": "Poisoned",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to Resist Poison",
+                  "label": "Resist Poison",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "13",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "con",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "type": "damage",
+              "damage": "({damage}) / 2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "name": "Hideous Belch Used",
+          "type": "ieffect2",
+          "buttons": [
+            {
+              "verb": "attempts to recharge their Ability",
+              "label": "Recharge Ability",
+              "style": "3",
+              "automation": [
+                {
+                  "dice": "1d6",
+                  "name": "recharge",
+                  "type": "roll",
+                  "hidden": false,
+                  "cantripScale": false
+                },
+                {
+                  "type": "condition",
+                  "onTrue": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "text": "{{caster.name}} recharges their Hideous Belch!",
+                      "type": "text"
+                    }
+                  ],
+                  "onFalse": [
+                    {
+                      "text": "{{caster.name}} doesn't recharge their Hideous Belch!",
+                      "type": "text"
+                    }
+                  ],
+                  "condition": "int(recharge) >= 6",
+                  "errorBehaviour": "false"
+                }
+              ]
+            }
+          ],
+          "effects": {},
+          "stacking": true
+        }
+      ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 13 All creatures in a 15-foot Cone. *Failure:* 14 (4d6) Poison damage, and the creature has the Poisoned condition for 1 minute. *Success:* Half damage only. A creature with the Poisoned condition can repeat the saving throw at the end of each of its turns to end the effect upon itself.",
+      "type": "text"
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Great Ogre"
+}

@@ -1,0 +1,32 @@
+{
+  "_v": 2,
+  "name": "Charming Escape",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "end": true,
+              "desc": "Charmed by {caster.name}.",
+              "name": "Charmed",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "2",
+              "tick_on_caster": true
+            }
+          ],
+          "stat": "wis",
+          "type": "save",
+          "success": []
+        }
+      ]
+    }
+  ],
+  "activation_type": 3,
+  "monster": "Selkie"
+}

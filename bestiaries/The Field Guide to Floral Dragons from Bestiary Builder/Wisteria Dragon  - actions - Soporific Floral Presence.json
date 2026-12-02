@@ -1,0 +1,61 @@
+{
+  "_v": 2,
+  "name": "Soporific Floral Presence",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "19",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "Unconcious.",
+              "name": "Floral Presence",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "will",
+                  "label": "Wake",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    },
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "name": "Immune to Floral Presence",
+                          "type": "ieffect2",
+                          "effects": {},
+                          "duration": "14400"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {},
+              "duration": "10"
+            }
+          ],
+          "stat": "con",
+          "type": "save",
+          "success": [
+            {
+              "name": "Immune to Floral Presence",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activation_type": 1,
+  "monster": "Wisteria Dragon "
+}
