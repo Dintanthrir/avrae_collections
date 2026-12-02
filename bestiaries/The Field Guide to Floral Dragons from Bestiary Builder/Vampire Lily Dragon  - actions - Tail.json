@@ -47,7 +47,9 @@
                   ]
                 }
               ],
-              "effects": {},
+              "effects": {
+                "attack_advantage": "-1"
+              },
               "save_as": "grapple"
             }
           ],

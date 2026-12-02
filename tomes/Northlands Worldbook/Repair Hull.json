@@ -9,14 +9,14 @@
       "effects": [
         {
           "type": "damage",
-          "damage": "-4d12+{spell}[healing]",
+          "damage": "-4d12+{spell}[heal]",
           "higher": {
-            "4": "-1d12[healing]",
-            "5": "-2d12[healing]",
-            "6": "-3d12[healing]",
-            "7": "-4d12[healing]",
-            "8": "-5d12[healing]",
-            "9": "-6d12[healing]"
+            "4": "-1d12[heal]",
+            "5": "-2d12[heal]",
+            "6": "-3d12[heal]",
+            "7": "-4d12[heal]",
+            "8": "-5d12[heal]",
+            "9": "-6d12[heal]"
           }
         }
       ]

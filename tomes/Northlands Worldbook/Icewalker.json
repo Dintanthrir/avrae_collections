@@ -4,6 +4,52 @@
   "school": "T",
   "automation": [
     {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "ieffect2",
+          "name": "Icewalker Actions",
+          "attacks": [
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Spread Icewalker Aura",
+                "automation": [
+                  {
+                    "type": "target",
+                    "target": "all",
+                    "effects": [
+                      {
+                        "type": "ieffect2",
+                        "name": "Icewalker Aura",
+                        "buttons": [
+                          {
+                            "automation": [
+                              {
+                                "type": "remove_ieffect"
+                              }
+                            ],
+                            "label": "Leave Icewalker Aura",
+                            "style": "2"
+                          }
+                        ],
+                        "parent": "ieffect"
+                      }
+                    ]
+                  }
+                ],
+                "verb": "uses",
+                "proper": true,
+                "activation_type": 2
+              }
+            }
+          ],
+          "parent": "ieffect"
+        }
+      ]
+    },
+    {
       "type": "text",
       "text": "For the duration, you radiate an aura in a 30-foot Emanation. While in the aura, you and creatures of your choice gain the following benefits:\n\n- Treat slippery ice as normal terrain\n- Treat your weight as one-tenth normal for the purpose of breaking through thin ice"
     }

@@ -4,37 +4,9 @@
   "school": "N",
   "automation": [
     {
-      "type": "target",
-      "target": "self",
-      "effects": [
-        {
-          "type": "ieffect2",
-          "name": "Fenris's Howl",
-          "attacks": [
-            {
-              "attack": {
-                "_v": 2,
-                "name": "Fenris's Bite",
-                "automation": [
-                  {
-                    "type": "target",
-                    "target": "all",
-                    "effects": [
-                      {
-                        "type": "damage",
-                        "damage": "3d6[necrotic]"
-                      }
-                    ]
-                  }
-                ]
-              }
-            }
-          ],
-          "desc": "Speed doubled.",
-          "save_as": "fenris_howl",
-          "parent": "ieffect"
-        }
-      ]
+      "type": "variable",
+      "name": "frightened",
+      "value": "0"
     },
     {
       "type": "target",
@@ -48,13 +20,67 @@
               "type": "ieffect2",
               "name": "Frightened",
               "duration": "10",
-              "desc": "Frightened of {caster.name}.",
-              "parent": "fenris_howl"
+              "desc": "Frightened of {caster.name}."
+            },
+            {
+              "type": "variable",
+              "name": "frightened",
+              "value": "frightened + 1"
             }
           ],
           "success": []
         }
       ]
+    },
+    {
+      "type": "condition",
+      "condition": "frightened > 0",
+      "onTrue": [
+        {
+          "type": "target",
+          "target": "self",
+          "effects": [
+            {
+              "type": "ieffect2",
+              "name": "Fenris's Howl",
+              "attacks": [
+                {
+                  "attack": {
+                    "_v": 2,
+                    "name": "Fenris' Bite",
+                    "automation": [
+                      {
+                        "type": "target",
+                        "target": "all",
+                        "effects": [
+                          {
+                            "type": "damage",
+                            "damage": "3d6[necrotic]"
+                          }
+                        ]
+                      }
+                    ],
+                    "activation_type": 2
+                  }
+                }
+              ],
+              "buttons": [
+                {
+                  "automation": [
+                    {
+                      "type": "remove_ieffect"
+                    }
+                  ],
+                  "label": "End Fenris' Howl",
+                  "style": "2"
+                }
+              ],
+              "desc": "While at least one creature affected by the spell remains Frightened, your Speed is doubled, and you deal an extra 3d6 Necrotic damage to a Frightened enemy with each of your attacks."
+            }
+          ]
+        }
+      ],
+      "onFalse": []
     },
     {
       "type": "text",

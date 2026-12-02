@@ -9,7 +9,7 @@
       "effects": [
         {
           "type": "ieffect2",
-          "name": "Freezing Fog",
+          "name": "Freezing Fog Actions",
           "attacks": [
             {
               "attack": {
@@ -61,6 +61,7 @@
               }
             }
           ],
+          "desc": "Each creature that starts its turn in the Sphere, or moves into its area, must succeed on a Constitution saving throw. On a failed save, a target's Speed is halved until the end of its next turn.\nWhen a creature moves into or within the area, it takes 2d4 Cold damage for every 5 feet it travels.\nYou have Immunity to all of the effects of this spell.",
           "parent": "ieffect"
         }
       ]

@@ -91,7 +91,7 @@
                     "effects": [
                       {
                         "type": "damage",
-                        "damage": "-3*{spell_level} + {spell}[healing]"
+                        "damage": "-3*{spell_level} + {spell}[heal]"
                       }
                     ]
                   }

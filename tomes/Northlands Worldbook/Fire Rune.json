@@ -10,7 +10,29 @@
         {
           "type": "ieffect2",
           "name": "Fire Rune",
-          "duration": "10"
+          "duration": "10",
+          "attacks": [
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Fire Rune",
+                "automation": [
+                  {
+                    "type": "target",
+                    "target": "all",
+                    "effects": [
+                      {
+                        "type": "damage",
+                        "damage": "1d8[fire]"
+                      }
+                    ]
+                  }
+                ],
+                "activation_type": 2
+              }
+            }
+          ],
+          "desc": "The invoked weapon deals an extra 1d8 Fire damage."
         }
       ]
     },
@@ -30,7 +52,7 @@
   },
   "duration": "1 minute",
   "ritual": false,
-  "description": "You touch a melee weapon and place a magical effect into it, creating a visible rune etched into the weapon. Attacks made by the invoked weapon deal an extra 1d8 Fire damage on a hit.\n\nUse `-d 1d8[fire]` to add extra damage to an attack.",
+  "description": "You touch a melee weapon and place a magical effect into it, creating a visible rune etched into the weapon. Attacks made by the invoked weapon deal an extra 1d8 Fire damage on a hit.",
   "higherlevels": "",
   "concentration": false
 }

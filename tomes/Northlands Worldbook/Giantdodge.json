@@ -4,6 +4,18 @@
   "school": "A",
   "automation": [
     {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "ieffect2",
+          "name": "Giantdodge",
+          "duration": "10",
+          "desc": "Speed + 20 feet. +2 AC against Large or larger creatures, and you do not provoke Opportunity Attacks from them."
+        }
+      ]
+    },
+    {
       "type": "text",
       "text": "Increase your Speed by 20 feet. You gain a +2 Bonus to your AC against attacks made by Large or larger creatures, and you do not provoke Opportunity Attacks from them."
     }

@@ -74,7 +74,7 @@
               "style": "4"
             }
           ],
-          "desc": "Grappled.",
+          "desc": "Grappled. At the beginning of each of its turns while it has the Grappled condition, the creature takes 2d10 Bludgeoning damage. If the target escapes, the spell ends.",
           "parent": "ieffect"
         }
       ]

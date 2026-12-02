@@ -19,7 +19,7 @@
                   "effects": [
                     {
                       "type": "damage",
-                      "damage": "-{spell}[healing]"
+                      "damage": "-{2 * spell}[heal]"
                     }
                   ]
                 }
@@ -29,6 +29,7 @@
               "defaultCastingMod": "spell"
             }
           ],
+          "desc": "At the start of each of {caster.name}'s turns, the vehicle regains a number of Hit Points equal to twice their spellcasting modifier. A vehicle must have 1 HP or more to be affected.",
           "parent": "ieffect"
         }
       ]

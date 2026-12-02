@@ -13,7 +13,7 @@
           "effects": [
             {
               "type": "damage",
-              "damage": "-1*(1 - ({target.hp if target else 0}))[healing]"
+              "damage": "-1*(1 - ({target.hp if target else 0}))[heal]"
             }
           ]
         }

@@ -68,6 +68,7 @@
                   "defaultDC": "spell_dc"
                 }
               ],
+              "desc": "Disadvantage on attack rolls and can't willingly move farther away from {caster.name}.\nAt the end of each of its turns, the creature can make another Charisma saving throw. The target has Disadvantage on the save if it can see {caster.name} and you are within 30 feet of it.",
               "parent": "ieffect"
             }
           ],

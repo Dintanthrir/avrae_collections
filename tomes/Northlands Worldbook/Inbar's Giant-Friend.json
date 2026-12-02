@@ -10,8 +10,18 @@
         {
           "type": "save",
           "stat": "wis",
-          "fail": [],
-          "success": []
+          "fail": [
+            {
+              "type": "text",
+              "text": "The giant's attitude toward you improves 1 step."
+            }
+          ],
+          "success": [
+            {
+              "type": "text",
+              "text": "The giant's attitude toward you does not change."
+            }
+          ]
         }
       ]
     },

@@ -16,9 +16,15 @@
             },
             {
               "end": true,
+              "desc": "Poisoned until the end of next turn.",
               "name": "Poisoned",
               "type": "ieffect2",
-              "effects": {},
+              "effects": {
+                "check_dis": [
+                  "all"
+                ],
+                "attack_advantage": "-1"
+              },
               "duration": "2"
             }
           ],

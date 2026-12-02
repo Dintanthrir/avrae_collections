@@ -9,7 +9,7 @@
       "effects": [
         {
           "type": "ieffect2",
-          "name": "Murmurs of Doom",
+          "name": "Murmurs of Doom Actions",
           "attacks": [
             {
               "attack": {
@@ -39,7 +39,25 @@
               "defaultDC": "spell_dc"
             }
           ],
+          "desc": "30-foot Emanation. At the start of each of your turns, you can choose one creature in the aura to make a Constitution saving throw. On a failure, the creature takes 3d8 Necrotic damage.",
           "parent": "ieffect"
+        }
+      ]
+    },
+    {
+      "type": "target",
+      "target": "all",
+      "effects": [
+        {
+          "type": "save",
+          "stat": "con",
+          "fail": [
+            {
+              "type": "damage",
+              "damage": "3d8[necrotic]"
+            }
+          ],
+          "success": []
         }
       ]
     },

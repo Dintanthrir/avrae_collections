@@ -25,7 +25,7 @@
         },
         {
           "type": "damage",
-          "damage": "-{spell-caster.hp}[healing]"
+          "damage": "-{spell - caster.hp}[heal]"
         }
       ]
     },

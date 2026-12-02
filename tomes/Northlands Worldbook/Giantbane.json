@@ -4,8 +4,41 @@
   "school": "T",
   "automation": [
     {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "ieffect2",
+          "name": "Giantbane Actions",
+          "attacks": [
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Giantbane",
+                "automation": [
+                  {
+                    "type": "target",
+                    "target": "all",
+                    "effects": [
+                      {
+                        "type": "damage",
+                        "damage": "2d6[force]"
+                      }
+                    ]
+                  }
+                ],
+                "activation_type": 2
+              }
+            }
+          ],
+          "desc": "Advantage on attack rolls and extra 2d6 Force damage against Large or larger creatures.",
+          "parent": "ieffect"
+        }
+      ]
+    },
+    {
       "type": "text",
-      "text": "You have Advantage on attack rolls against Large or larger creatures, and your attacks deal an extra 2d6 Force damage against such creatures.\n\nAdd `-d 2d6[force] adv` to attacks against Large or larger creatures."
+      "text": "You have Advantage on attack rolls against Large or larger creatures, and your attacks deal an extra 2d6 Force damage against such creatures.\n\nAdd `adv` to attacks against Large or larger creatures."
     }
   ],
   "classes": "Ranger",

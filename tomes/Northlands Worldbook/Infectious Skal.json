@@ -42,6 +42,7 @@
               "defaultDC": "spell_dc"
             }
           ],
+          "desc": "For the duration of the song, you may use a Bonus Action to target a new creature that is within 30 feet of you or of another creature singing the song. You can affect a total number of creatures equal to your Spellcasting ability modifier ({spell}) at any one time, adding them progressively. If any of the singers other than you is attacked during the song, the song stops with a loud discordant note",
           "save_as": "skal",
           "parent": "ieffect"
         }

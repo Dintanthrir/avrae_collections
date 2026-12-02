@@ -34,7 +34,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -53,7 +52,8 @@
                 "vulnerabilities": [
                   "acid"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -65,7 +65,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "piercing",
@@ -84,7 +83,8 @@
                 "vulnerabilities": [
                   "bludgeoning"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -96,7 +96,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -115,7 +114,8 @@
                 "vulnerabilities": [
                   "fire"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -127,7 +127,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -146,7 +145,8 @@
                 "vulnerabilities": [
                   "force"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -158,7 +158,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -177,7 +176,8 @@
                 "vulnerabilities": [
                   "lightning"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -189,7 +189,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -208,7 +207,8 @@
                 "vulnerabilities": [
                   "necrotic"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -220,7 +220,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -239,7 +238,8 @@
                 "vulnerabilities": [
                   "piercing"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -251,7 +251,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -270,7 +269,8 @@
                 "vulnerabilities": [
                   "poison"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -282,7 +282,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -301,7 +300,8 @@
                 "vulnerabilities": [
                   "psychic"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -313,7 +313,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -332,7 +331,8 @@
                 "vulnerabilities": [
                   "radiant"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -344,7 +344,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -363,7 +362,8 @@
                 "vulnerabilities": [
                   "slashing"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []
@@ -375,7 +375,6 @@
             {
               "type": "ieffect2",
               "name": "Beast of Ragnarok Immunities",
-              "parent": "beast",
               "effects": {
                 "immunities": [
                   "bludgeoning",
@@ -394,7 +393,8 @@
                 "vulnerabilities": [
                   "thunder"
                 ]
-              }
+              },
+              "parent": "beast"
             }
           ],
           "onFalse": []

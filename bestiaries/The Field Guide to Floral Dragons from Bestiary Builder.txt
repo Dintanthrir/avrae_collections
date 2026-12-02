@@ -2342,7 +2342,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-1d4[heal]"
+                    "damage": "-1d4[healing]"
                   }
                 ]
               }
@@ -5692,7 +5692,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-(2d6+2)[heal]"
+                    "damage": "-(2d6+2)[healing]"
                   }
                 ]
               }
@@ -6125,7 +6125,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-(2d6+2)[heal]"
+                    "damage": "-(2d6+2)[healing]"
                   }
                 ]
               }
@@ -6693,7 +6693,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-10[heal]"
+                    "damage": "-10[healing]"
                   }
                 ]
               }
@@ -7069,7 +7069,9 @@
                             ]
                           }
                         ],
-                        "effects": {},
+                        "effects": {
+                          "attack_advantage": "-1"
+                        },
                         "save_as": "grapple"
                       }
                     ],
@@ -7174,9 +7176,15 @@
                       },
                       {
                         "end": true,
+                        "desc": "Poisoned until the end of next turn.",
                         "name": "Poisoned",
                         "type": "ieffect2",
-                        "effects": {},
+                        "effects": {
+                          "check_dis": [
+                            "all"
+                          ],
+                          "attack_advantage": "-1"
+                        },
                         "duration": "2"
                       }
                     ],
@@ -9260,7 +9268,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-10[heal]"
+                    "damage": "-10[healing]"
                   }
                 ]
               }
@@ -9822,7 +9830,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-10[heal]"
+                    "damage": "-10[healing]"
                   }
                 ]
               }
@@ -11398,7 +11406,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-{healing}[heal]"
+                    "damage": "-{healing}[healing]"
                   }
                 ]
               }
@@ -11588,7 +11596,7 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-(6d8)[heal]"
+                    "damage": "-(6d8)[healing]"
                   },
                   {
                     "end": true,

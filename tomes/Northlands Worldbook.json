@@ -1,0 +1,5167 @@
+{
+	"success": true,
+	"data": {
+		"_id": "6b05d2e923d7729d0b98b730",
+		"name": "Northlands Worldbook",
+		"public": true,
+		"desc": "Spell automations for the spells from Kobold Press' _Northlands Worldbook_.\n\nImage CCA-NC-ND-3.0 by https://www.deviantart.com/fredrickruntu/art/Vikings-%3A-Lagherta-the-shield-maiden-426150632",
+		"image": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/51d43297-baf6-4fa7-8cba-a0128de5ade0/d71pvxk-f3b09d28-d9eb-4735-b678-622882c2d482.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81MWQ0MzI5Ny1iYWY2LTRmYTctOGNiYS1hMDEyOGRlNWFkZTAvZDcxcHZ4ay1mM2IwOWQyOC1kOWViLTQ3MzUtYjY3OC02MjI4ODJjMmQ0ODIuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.nh-7OzFPfwDWldEXtpKgW-BG979Hw2j3WTHP3ljEZgw",
+		"owner": "308324091675279360",
+		"spells": [
+			{
+				"name": "Aegir's Breath",
+				"level": 0,
+				"school": "V",
+				"automation": [
+					{
+						"type": "target",
+						"target": "each",
+						"effects": [
+							{
+								"type": "attack",
+								"hit": [
+									{
+										"type": "damage",
+										"damage": "1d10[cold]"
+									}
+								],
+								"miss": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You blow a cloud of frigid air at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Cold damage, or 1d12 if the target is at least partially submerged in water.\n\n**Cantrip Upgrade.** The spell creates two clouds at level 5, three clouds at level 11, and four clouds at level 17. You can direct the clouds at the same target or at different ones. Make a separate attack roll for each cloud."
+					}
+				],
+				"classes": "Druid, Sorcerer, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "120 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You blow a cloud of frigid air at a creature or object within range. Make a ranged spell attack against the target. On a hit, the target takes 1d10 Cold damage, or 1d12 if the target is at least partially submerged in water.\n\nCantrip Upgrade. The spell creates two clouds at level 5, three clouds at level 11, and four clouds at level 17. You can direct the clouds at the same target or at different ones. Make a separate attack roll for each cloud.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Angrboda's Fury",
+				"level": 4,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Angrboda's Fury",
+										"duration": "10",
+										"effects": {
+											"vulnerabilities": [
+												"{choice or 'Fire'}"
+											]
+										},
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "save",
+																"stat": "wis",
+																"fail": [],
+																"success": [
+																	{
+																		"type": "remove_ieffect",
+																		"removeParent": "if_no_children"
+																	}
+																]
+															}
+														]
+													}
+												],
+												"label": "Resist Angrboda's Fury",
+												"style": "3",
+												"defaultDC": "spell_dc"
+											}
+										],
+										"parent": "ieffect"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "When you cast this spell, you open yourself up to become a conduit of the rage of the giant goddess Angrboda. One creature within range makes a Wisdom saving throw. On a failed save, the target becomes Vulnerable to one type of damage of your choice. If the creature has Immunity to the damage type you selected, it loses its Immunity and takes damage as normal, but it does not have Vulnerability to the damage type you chose.\n\nThe creature can repeat the Wisdom saving throw at the end of each of its turns, ending this spell on a success."
+					}
+				],
+				"classes": "Cleric, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "When you cast this spell, you open yourself up to become a conduit of the rage of the giant goddess Angrboda. One creature within range makes a Wisdom saving throw. On a failed save, the target becomes Vulnerable to one type of damage of your choice. If the creature has Immunity to the damage type you selected, it loses its Immunity and takes damage as normal, but it does not have Vulnerability to the damage type you chose.\n\nThe creature can repeat the Wisdom saving throw at the end of each of its turns, ending this spell on a success.\n\nUse `-choice` to specify the damage type.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Aspect of the Narwhal",
+				"level": 2,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Narwhal Form",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Gore",
+											"automation": [
+												{
+													"type": "target",
+													"target": "each",
+													"effects": [
+														{
+															"type": "attack",
+															"hit": [
+																{
+																	"type": "damage",
+																	"damage": "2d6 + {caster.stats.get_mod(\"Strength\")}[piercing]"
+																}
+															],
+															"miss": [],
+															"attackBonus": "caster.stats.get_mod(\"Strength\") + caster.stats.prof_bonus"
+														}
+													]
+												}
+											],
+											"activation_type": 3
+										},
+										"defaultAttackBonus": "spell_attack_bonus"
+									}
+								],
+								"desc": "Resist cold while submerged. Speed = 5 feet, swim speed = 50 feet.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "A willing creature that you touch takes on the aspects of a narwhal. It grows flippers and a long horn-like tusk. The target gains Resistance to Cold damage while submerged in water, its Speed becomes 5 feet, and it gains a Swim Speed of 50 feet. The target can take a Bonus Action on any turn in which it moves at least 15 feet directly toward an enemy to make a gore attack that deals Piercing damage equal to 2d6 plus its Strength modifier."
+					}
+				],
+				"classes": "Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "A willing creature that you touch takes on the aspects of a narwhal. It grows flippers and a long horn-like tusk. The target gains Resistance to Cold damage while submerged in water, its Speed becomes 5 feet, and it gains a Swim Speed of 50 feet. The target can take a Bonus Action on any turn in which it moves at least 15 feet directly toward an enemy to make a gore attack that deals Piercing damage equal to 2d6 plus its Strength modifier.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Awaken Ship Guardian",
+				"level": 8,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Ship Guardian",
+								"duration": "14400",
+								"effects": {
+									"immunities": [
+										"fire"
+									]
+								},
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Retaliate",
+											"automation": [
+												{
+													"type": "roll",
+													"dice": "5d6[psychic]",
+													"name": "damage"
+												},
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "dex",
+															"fail": [
+																{
+																	"type": "damage",
+																	"damage": "{damage}"
+																}
+															],
+															"success": [
+																{
+																	"type": "damage",
+																	"damage": "({damage})/2"
+																}
+															]
+														}
+													]
+												},
+												{
+													"type": "text",
+													"text": "Each time the ship takes damage from a Large or larger creature, the attacking creature makes a Wisdom saving throw, taking 5d6 Psychic damage on a failed save or half as much damage on a successful one."
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									}
+								],
+								"save_as": "ship_guardian"
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Awaken Ship Guardian",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Repair Ship",
+											"automation": [
+												{
+													"type": "counter",
+													"counter": {
+														"slot": 1
+													},
+													"amount": "1",
+													"errorBehaviour": "raise",
+													"fixedValue": true
+												},
+												{
+													"type": "target",
+													"target": "parent",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "-3*{spell_level} + {spell}[heal]"
+														}
+													]
+												}
+											],
+											"activation_type": 3
+										},
+										"defaultCastingMod": "spell"
+									}
+								],
+								"parent": "ship_guardian"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You summon a protective spirit to live within the hull of a Large or larger ship. While the spell lasts, the ship has the following benefits:\n\n- Immunity to Fire damage.\n- Each time the ship takes damage from a Large or larger creature, the attacking creature makes a Wisdom saving throw, taking 5d6 Psychic damage on a failed save or half as much damage on a successful one.\n- As a Bonus Action while you are on the ship, you can expend a spell slot, and the ship regains Hit Points equal to three times the slot level plus your spellcasting modifier."
+					}
+				],
+				"classes": "Cleric, Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "24 hours",
+				"ritual": false,
+				"description": "You summon a protective spirit to live within the hull of a Large or larger ship. While the spell lasts, the ship has the following benefits:\n\n- Immunity to Fire damage.\n- Each time the ship takes damage from a Large or larger creature, the attacking creature makes a Wisdom saving throw, taking 5d6 Psychic damage on a failed save or half as much damage on a successful one.\n- As a Bonus Action while you are on the ship, you can expend a spell slot, and the ship regains Hit Points equal to three times the slot level plus your spellcasting modifier.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Bearstormer",
+				"level": 5,
+				"school": "I",
+				"automation": [
+					{
+						"type": "roll",
+						"dice": "4d8[psychic]",
+						"name": "damage",
+						"higher": {
+							"6": "2d8[psychic]",
+							"7": "4d8[psychic]",
+							"8": "6d8[psychic]",
+							"9": "8d8[psychic]"
+						}
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "dex",
+								"fail": [
+									{
+										"type": "damage",
+										"damage": "{damage}",
+										"higher": {}
+									},
+									{
+										"type": "ieffect2",
+										"name": "Frightened",
+										"duration": "1",
+										"end": true
+									}
+								],
+								"success": [
+									{
+										"type": "damage",
+										"damage": "({damage})/2"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Bearstormer Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Bearstormer",
+											"automation": [
+												{
+													"type": "roll",
+													"dice": "4d8[psychic]",
+													"name": "damage",
+													"higher": {
+														"6": "6d8[psychic]",
+														"7": "8d8[psychic]",
+														"8": "10d8[psychic]",
+														"9": "12d8[psychic]"
+													}
+												},
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "dex",
+															"fail": [
+																{
+																	"type": "damage",
+																	"damage": "{damage}"
+																}
+															],
+															"success": [
+																{
+																	"type": "damage",
+																	"damage": "({damage})/2"
+																}
+															]
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You create three phantasmal grizzly bears in a 20-foot Cube within range. Until the spell ends, you can use a Bonus Action to move the Cube up to 40 feet.\n\nWhen the Cube appears, each enemy in it makes an Intelligence saving throw. On a failed save, a creature takes 4d8 Psychic damage and has the Frightened condition until the end of its next turn. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell's area moves into its space and when a creature enters the spell's area or ends its turn there. A creature makes this save only once per turn."
+					}
+				],
+				"classes": "Bard, Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "120 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a pinch of bear fur"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You create three phantasmal grizzly bears in a 20-foot Cube within range. Until the spell ends, you can use a Bonus Action to move the Cube up to 40 feet.\n\nWhen the Cube appears, each enemy in it makes an Intelligence saving throw. On a failed save, a creature takes 4d8 Psychic damage and has the Frightened condition until the end of its next turn. On a successful save, a creature takes half as much damage only. A creature also makes this save when the spell's area moves into its space and when a creature enters the spell's area or ends its turn there. A creature makes this save only once per turn.",
+				"higherlevels": "You increase the size of the Cube by 20-feet, the number of phantasmal bears by two, and the damage by 2d8 for each spell slot level above 5th.",
+				"concentration": true
+			},
+			{
+				"name": "Beast of Ragnarok",
+				"level": 9,
+				"school": "C",
+				"automation": [
+					{
+						"type": "roll",
+						"dice": "1d12",
+						"name": "vulnerability"
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Beast of Ragnarok",
+								"duration": "10",
+								"effects": {
+									"attack_advantage": "1",
+									"save_adv": [
+										"all"
+									],
+									"check_adv": [
+										"all"
+									]
+								},
+								"save_as": "beast"
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 1",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"acid"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 2",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"bludgeoning"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 3",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"fire"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 4",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"force"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 5",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"lightning"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 6",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"necrotic"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 7",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"piercing"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 8",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"poison"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 9",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"psychic"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 10",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"radiant"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 11",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant",
+												"thunder"
+											],
+											"vulnerabilities": [
+												"slashing"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							},
+							{
+								"type": "condition",
+								"condition": "vulnerability == 12",
+								"onTrue": [
+									{
+										"type": "ieffect2",
+										"name": "Beast of Ragnarok Immunities",
+										"effects": {
+											"immunities": [
+												"bludgeoning",
+												"piercing",
+												"slashing",
+												"acid",
+												"cold",
+												"fire",
+												"force",
+												"lightning",
+												"necrotic",
+												"poison",
+												"psychic",
+												"radiant"
+											],
+											"vulnerabilities": [
+												"thunder"
+											]
+										},
+										"parent": "beast"
+									}
+								],
+								"onFalse": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "The spectral aura of Fenris surrounds you as you draw Ragnarok to the world for a moment. Until the spell ends, the sky grows dark, casting the world in Dim Light in a 1-mile Sphere centered on you. Thick snows fall inside the Sphere, causing the ground to become Difficult Terrain and vision to be Heavily Obscured.\n\nYou gain the following benefits for the Duration:\n\n- You see clearly within the Sphere and are unaffected by the Difficult Terrain caused by the spell.\n- You have Advantage on all d20 Tests.\n- All creatures have Disadvantage on attack rolls against you.\n- You have Immunity to all types of damage except for one. Roll a d12 to randomly determine a damage type (1. Acid, 2. Bludgeoning, 3. Fire, 4. Force, 5. Lightning, 6. Necrotic, 7. Piercing, 8. Poison, 9. Psychic, 10. Radiant, 11. Slashing, or 12. Thunder.) You have Vulnerability to the damage type you roll.\n- You have Advantage on saving throws to resist or end all conditions."
+					}
+				],
+				"classes": "Cleric, Druid, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a bezoar formed in a wolf's stomach"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "The spectral aura of Fenris surrounds you as you draw Ragnarok to the world for a moment. Until the spell ends, the sky grows dark, casting the world in Dim Light in a 1-mile Sphere centered on you. Thick snows fall inside the Sphere, causing the ground to become Difficult Terrain and vision to be Heavily Obscured.\n\nYou gain the following benefits for the Duration:\n\n- You see clearly within the Sphere and are unaffected by the Difficult Terrain caused by the spell.\n- You have Advantage on all d20 Tests.\n- All creatures have Disadvantage on attack rolls against you.\n- You have Immunity to all types of damage except for one. Roll a d12 to randomly determine a damage type (1. Acid, 2. Bludgeoning, 3. Fire, 4. Force, 5. Lightning, 6. Necrotic, 7. Piercing, 8. Poison, 9. Psychic, 10. Radiant, 11. Slashing, or 12. Thunder.) You have Vulnerability to the damage type you roll.\n- You have Advantage on saving throws to resist or end all conditions.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Bergelmir's Provocation",
+				"level": 3,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "The creature making the attack must make a Wisdom saving throw. On a failure, the creature makes the attack against a different eligible target of your choice, which cannot include the creature itself. If there is no other eligible target, the creature's attack is wasted."
+					}
+				],
+				"classes": "Bard, Sorcerer, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Reaction, which you take when you see a creature make an attack or spell attack",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "The creature making the attack must make a Wisdom saving throw. On a failure, the creature makes the attack against a different eligible target of your choice, which cannot include the creature itself. If there is no other eligible target, the creature's attack is wasted.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Beseech the Norns",
+				"level": 4,
+				"school": "D",
+				"automation": [
+					{
+						"type": "condition",
+						"condition": "choice and 'past' in choice",
+						"onTrue": [
+							{
+								"type": "target",
+								"target": "all",
+								"effects": [
+									{
+										"type": "damage",
+										"damage": "-1*(1 - ({target.hp if target else 0}))[heal]"
+									}
+								]
+							}
+						],
+						"onFalse": []
+					},
+					{
+						"type": "condition",
+						"condition": "choice and 'present' in choice",
+						"onTrue": [
+							{
+								"type": "target",
+								"target": "self",
+								"effects": [
+									{
+										"type": "ieffect2",
+										"name": "Beseech the Norns",
+										"duration": "1",
+										"end": true,
+										"desc": "First attack roll or ability check is a natural 20."
+									}
+								]
+							}
+						],
+						"onFalse": []
+					},
+					{
+						"type": "condition",
+						"condition": "choice and 'future' in choice",
+						"onTrue": [
+							{
+								"type": "target",
+								"target": "self",
+								"effects": [
+									{
+										"type": "ieffect2",
+										"name": "Beseech the Norns",
+										"duration": "10",
+										"effects": {
+											"save_adv": [
+												"all"
+											],
+											"check_adv": [
+												"all"
+											]
+										}
+									}
+								]
+							}
+						],
+						"onFalse": []
+					},
+					{
+						"type": "condition",
+						"condition": "not choice",
+						"onTrue": [
+							{
+								"type": "text",
+								"text": "Use `-choice [past|present|future]` to pick an effect."
+							}
+						],
+						"onFalse": []
+					},
+					{
+						"type": "text",
+						"text": "You contact one of the three Norns, the weavers of fate, to intercede on your behalf by altering the past, present, or future. Choose one of the following effects:\n\n- **Change the Past (Uror).** Choose a creature you can see that died since the start of your last turn. That creature is returned to life with 1 Hit Point. This spell can't revive any creature that has died of old age, nor does it restore any missing body parts.\n- **Guide the Present (Verthandi).** Treat the first attack roll or ability check you roll before the end of your turn as a natural 20.\n    Use `-attackroll 20` or `-mc 20` to force a roll of 20.\n- **Shape the Future (Skuld).** Beginning at the start of your next turn and lasting for 1 minute, you have Advantage on all ability checks and saving throws. (Takes effect immediately. `!cast` it at the beginning of your next turn.)\n\nIf you cast the spell more than once before finishing a Long Rest, there is a cumulative 25 percent chance for each casting after the first that the spell has no effect (other than to consume the material component).\n\nUse `-choice [past|present|future]` to pick an effect."
+					}
+				],
+				"classes": "Cleric",
+				"subclasses": "",
+				"casttime": "Bonus action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a silver spindle worth 100+ GP, which the spell consumes"
+				},
+				"duration": "Special",
+				"ritual": false,
+				"description": "You contact one of the three Norns, the weavers of fate, to intercede on your behalf by altering the past, present, or future. Choose one of the following effects:\n\n- **Change the Past (Uror).** Choose a creature you can see that died since the start of your last turn. That creature is returned to life with 1 Hit Point. This spell can't revive any creature that has died of old age, nor does it restore any missing body parts.\n- **Guide the Present (Verthandi).** Treat the first attack roll or ability check you roll before the end of your turn as a natural 20.\n    Use `-attackroll 20` or `-mc 20` to force a roll of 20.\n- **Shape the Future (Skuld).** Beginning at the start of your next turn and lasting for 1 minute, you have Advantage on all ability checks and saving throws. (Takes effect immediately. `!cast` it at the beginning of your next turn.)\n\nIf you cast the spell more than once before finishing a Long Rest, there is a cumulative 25 percent chance for each casting after the first that the spell has no effect (other than to consume the material component).\n\nUse `-choice [past|present|future]` to pick an effect.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Billowing Sails",
+				"level": 2,
+				"school": "V",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You touch a ship or other wind-powered vehicle and fill its sails with a strong breeze. Whenever the ship travels by sail, its Speed increases by 10 ft. or by 1 mph."
+					}
+				],
+				"classes": "Druid, Ranger, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "1 minute",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "8 hours",
+				"ritual": true,
+				"description": "You touch a ship or other wind-powered vehicle and fill its sails with a strong breeze. Whenever the ship travels by sail, its Speed increases by 10 ft. or by 1 mph.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Bone-Chilling Smite",
+				"level": 3,
+				"school": "N",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "damage",
+								"damage": "3d8[necrotic]",
+								"higher": {
+									"4": "1d8[necrotic]",
+									"5": "2d8[necrotic]",
+									"6": "3d8[necrotic]",
+									"7": "4d8[necrotic]",
+									"8": "5d8[necrotic]",
+									"9": "6d8[necrotic]"
+								}
+							},
+							{
+								"type": "save",
+								"stat": "con",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Exhaustion",
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "save",
+																"stat": "con",
+																"fail": [
+																	{
+																		"type": "ieffect2",
+																		"name": "Exhaustion",
+																		"stacking": true,
+																		"parent": "ieffect"
+																	}
+																],
+																"success": [
+																	{
+																		"type": "remove_ieffect",
+																		"removeParent": "always"
+																	}
+																]
+															}
+														]
+													}
+												],
+												"label": "Bone-Chilling Smite",
+												"style": "1",
+												"defaultDC": "spell_dc"
+											}
+										],
+										"stacking": true,
+										"parent": "ieffect"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "The target takes an extra 3d8 Necrotic damage from the attack, and it must succeed on a Constitution saving throw or gain one level of Exhaustion until the spell ends.\n\nAt the end of each of its turns, the Exhausted target repeats the save. On a success, it removes all Exhaustion caused by this spell. On a failure, it receives one level of Exhaustion."
+					}
+				],
+				"classes": "Paladin",
+				"subclasses": "",
+				"casttime": "Bonus action, which you take immediately after hitting a creature with a melee weapon or an Unarmed Strike",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "The target takes an extra 3d8 Necrotic damage from the attack, and it must succeed on a Constitution saving throw or gain one level of Exhaustion until the spell ends.\n\nAt the end of each of its turns, the Exhausted target repeats the save. On a success, it removes all Exhaustion caused by this spell. On a failure, it receives one level of Exhaustion.",
+				"higherlevels": "The damage increases by 1d8 for each spell slot level above 3rd.",
+				"concentration": false
+			},
+			{
+				"name": "Bound Fortunes",
+				"level": 5,
+				"school": "N",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You touch another willing creature and bind your fates together until the spell ends. For the duration, if the target is within 60 feet of you and makes an ability check, attack roll, or saving throw, you may use your Reaction to allow the target to reroll and use the new result. The target can do the same to you. Each time you do this, your, and only your Hit Point maximum is reduced by 1d4, and the same is true of the target. If this reduces your Hit Point maximum to 0, you die. This reduction is removed when the spell ends."
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Bound Fortunes",
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "roll",
+												"dice": "1d4",
+												"name": "hp_reduction",
+												"displayName": "HP Reduction"
+											},
+											{
+												"type": "target",
+												"target": "self",
+												"effects": [
+													{
+														"type": "ieffect2",
+														"name": "HP Reduction",
+														"effects": {
+															"max_hp_bonus": "-hp_reduction"
+														},
+														"stacking": true,
+														"parent": "bound_fortunes"
+													}
+												]
+											}
+										],
+										"label": "Grant Reroll",
+										"style": "1"
+									}
+								],
+								"save_as": "bound_fortunes",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Bound Fortunes",
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "roll",
+												"dice": "1d4",
+												"name": "hp_reduction",
+												"displayName": "HP Reduction"
+											},
+											{
+												"type": "target",
+												"target": "self",
+												"effects": [
+													{
+														"type": "ieffect2",
+														"name": "HP Reduction",
+														"effects": {
+															"max_hp_bonus": "-hp_reduction"
+														},
+														"stacking": true,
+														"parent": "bound_fortunes_target"
+													}
+												]
+											}
+										],
+										"label": "Grant Reroll",
+										"style": "1"
+									}
+								],
+								"save_as": "bound_fortunes_target",
+								"parent": "bound_fortunes"
+							}
+						]
+					}
+				],
+				"classes": "Cleric",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "two small spindles bound together with thread"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You touch another willing creature and bind your fates together until the spell ends. For the duration, if the target is within 60 feet of you and makes an ability check, attack roll, or saving throw, you may use your Reaction to allow the target to reroll and use the new result. The target can do the same to you. Each time you do this, your, and only your Hit Point maximum is reduced by 1d4, and the same is true of the target. If this reduces your Hit Point maximum to 0, you die. This reduction is removed when the spell ends.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Bragi's Theatrical Fall",
+				"level": 5,
+				"school": "I",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Invisible",
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "remove_ieffect"
+											}
+										],
+										"label": "End Invisibility",
+										"style": "3"
+									}
+								],
+								"parent": "ieffect"
+							},
+							{
+								"type": "damage",
+								"damage": "-{spell - caster.hp}[heal]"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "With a gasp and loud proclamation, you seem to fall dead to the ground. Instead of being reduced to 0 Hit Points, you are reduced to a number of Hit Points equal to your spellcasting ability modifier. At the same time, you have the Invisible condition, and an illusion of your dead body appears, lying in the space where your body would have fallen.\n\nIf a creature takes the Study action to examine your illusory body, the creature can determine it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.\n\nThe Invisible condition ends if you take the Attack action, use the Magic action to cast a spell that lets a creature regain Hit Points, or use any action to cause harm to a creature."
+					}
+				],
+				"classes": "Bard, Cleric, Sorcerer, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Reaction, which you take when an attack would reduce you to 0 Hit Points but not kill you outright",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a drop of your blood"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "With a gasp and loud proclamation, you seem to fall dead to the ground. Instead of being reduced to 0 Hit Points, you are reduced to a number of Hit Points equal to your spellcasting ability modifier. At the same time, you have the Invisible condition, and an illusion of your dead body appears, lying in the space where your body would have fallen.\n\nIf a creature takes the Study action to examine your illusory body, the creature can determine it is an illusion with a successful Intelligence (Investigation) check against your spell save DC. If a creature discerns the illusion for what it is, the illusion becomes faint to the creature.\n\nThe Invisible condition ends if you take the Attack action, use the Magic action to cast a spell that lets a creature regain Hit Points, or use any action to cause harm to a creature.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Branch and Root of Yggdrasil",
+				"level": 5,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "roll",
+								"dice": "1d8",
+								"name": "hp_reduction",
+								"displayName": "HP Reduction"
+							},
+							{
+								"type": "ieffect2",
+								"name": "Branch and Root of Yggdrasil",
+								"duration": "14400",
+								"effects": {
+									"max_hp_bonus": "-{hp_reduction}"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "All trees are intrinsically linked to Yggdrasil. When you cast this spell and touch a tree, you and up to eight willing creatures in contact with that tree are transported to a random location on Yggdrasil. If you are touching a World Tree found on the mortal plane (such as those found in the Northlands) when you cast the spell, you can specify a target destination on Yggdrasil in general terms, and you appear in or near that destination, as determined by the GM.\n\nUsing this magic requires a sacrifice from the caster. After casting this spell, your Hit Point maximum is reduced by an amount equal to a roll of one of your Hit Dice until you complete a Long Rest."
+					}
+				],
+				"classes": "Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "branch, leaf, or bark from a World Tree"
+				},
+				"duration": "Instantaneous",
+				"ritual": true,
+				"description": "All trees are intrinsically linked to Yggdrasil. When you cast this spell and touch a tree, you and up to eight willing creatures in contact with that tree are transported to a random location on Yggdrasil. If you are touching a World Tree found on the mortal plane (such as those found in the Northlands) when you cast the spell, you can specify a target destination on Yggdrasil in general terms, and you appear in or near that destination, as determined by the GM.\n\nUsing this magic requires a sacrifice from the caster. After casting this spell, your Hit Point maximum is reduced by an amount equal to a roll of one of your Hit Dice until you complete a Long Rest.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Call to Action",
+				"level": 2,
+				"school": "E",
+				"automation": [
+					{
+						"type": "text",
+						"text": "The creature starting its turn may immediately use its Reaction to take the Dash, Disengage, Dodge, or Help action."
+					}
+				],
+				"classes": "Bard, Paladin",
+				"subclasses": "",
+				"casttime": "Reaction, which you take in response to another creature's turn starting",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "The creature starting its turn may immediately use its Reaction to take the Dash, Disengage, Dodge, or Help action.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Claws of the Bear",
+				"level": 4,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Claws of the Bear Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Claws of the Bear",
+											"automation": [
+												{
+													"type": "target",
+													"target": "each",
+													"effects": [
+														{
+															"type": "attack",
+															"hit": [
+																{
+																	"type": "damage",
+																	"damage": "3d10+{spell}[slashing]",
+																	"higher": {
+																		"5": "1d10[slashing]",
+																		"6": "1d10[slashing]",
+																		"7": "2d10[slashing]",
+																		"8": "2d10[slashing]",
+																		"9": "3d10[slashing]"
+																	}
+																},
+																{
+																	"type": "ieffect2",
+																	"name": "Prone",
+																	"effects": {
+																		"attack_advantage": "-1"
+																	},
+																	"buttons": [
+																		{
+																			"automation": [
+																				{
+																					"type": "remove_ieffect"
+																				}
+																			],
+																			"label": "Stand Up",
+																			"verb": "stands up"
+																		}
+																	],
+																	"desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition"
+																}
+															],
+															"miss": []
+														}
+													]
+												}
+											]
+										}
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "attack",
+								"hit": [
+									{
+										"type": "damage",
+										"damage": "3d10+{spell}[slashing]",
+										"higher": {
+											"5": "1d10[slashing]",
+											"6": "1d10[slashing]",
+											"7": "2d10[slashing]",
+											"8": "2d10[slashing]",
+											"9": "3d10[slashing]"
+										}
+									},
+									{
+										"type": "ieffect2",
+										"name": "Prone",
+										"effects": {
+											"attack_advantage": "-1"
+										},
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "remove_ieffect"
+													}
+												],
+												"label": "Stand Up",
+												"verb": "stands up"
+											}
+										],
+										"desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition"
+									}
+								],
+								"miss": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You imbue yourself with the claws of a bear. You transform your arms into a pair of muscular, furred paws and make a melee spell attack against a target. On a hit, the target takes Slashing damage equal to 3d10 plus your spellcasting ability modifier and, if the target is no more than one size category larger than you, it has the Prone condition. For the duration of the spell, you can make attacks with the claws."
+					}
+				],
+				"classes": "Cleric, Druid, Ranger",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a tuft of bear fur"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You imbue yourself with the claws of a bear. You transform your arms into a pair of muscular, furred paws and make a melee spell attack against a target. On a hit, the target takes Slashing damage equal to 3d10 plus your spellcasting ability modifier and, if the target is no more than one size category larger than you, it has the Prone condition. For the duration of the spell, you can make attacks with the claws.",
+				"higherlevels": "When you cast this spell using a 5th- or 6th-level spell slot, the damage increases to 4d10. When you cast it using a 7th- or 8th-level spell slot, the damage increases to 5d10. When you cast it using a spell slot of 9th level, the damage increases to 6d8.",
+				"concentration": true
+			},
+			{
+				"name": "Coldheart",
+				"level": 1,
+				"school": "N",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "con",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Exhaustion",
+										"stacking": true
+									},
+									{
+										"type": "ieffect2",
+										"name": "Coldheart",
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "save",
+																"stat": "con",
+																"fail": [
+																	{
+																		"type": "ieffect2",
+																		"name": "Exhaustion",
+																		"stacking": true
+																	},
+																	{
+																		"type": "remove_ieffect"
+																	}
+																],
+																"success": [
+																	{
+																		"type": "remove_ieffect"
+																	}
+																]
+															}
+														]
+													}
+												],
+												"label": "Remove Coldheart",
+												"style": "1",
+												"defaultDC": "spell_dc"
+											}
+										]
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You cause a supernatural chill to fall upon one Beast or Humanoid that you can see within range. The target must make a Constitution saving throw. On a failed save, it receives 1 Exhaustion level.\n\nAt the end of its next turn, the target must make another Constitution saving throw. On a failed save, the creature receives 1 Exhaustion level. Then the spell ends. Exhaustion applied by this spell is not removed by the end of the spell."
+					}
+				],
+				"classes": "Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You cause a supernatural chill to fall upon one Beast or Humanoid that you can see within range. The target must make a Constitution saving throw. On a failed save, it receives 1 Exhaustion level.\n\nAt the end of its next turn, the target must make another Constitution saving throw. On a failed save, the creature receives 1 Exhaustion level. Then the spell ends. Exhaustion applied by this spell is not removed by the end of the spell.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Compel Avarice",
+				"level": 3,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Compel Avarice",
+										"parent": "ieffect"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "This spell twists the target creature's perceptions, inflaming its greed. You choose an object you can see when you cast this spell. The target must succeed on a Wisdom saving throw or be compelled to try to take that item for itself for the duration of the spell. It will try to steal the item if possible, and if it is unable to, it will fight the item's current holder. If the target is able to claim the object, it will flee from all other creatures to jealously guard it until the spell ends. Creatures that have Immunity to the Charmed condition automatically succeed on their saving throws against this spell."
+					}
+				],
+				"classes": "Cleric, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a gold coin"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "This spell twists the target creature's perceptions, inflaming its greed. You choose an object you can see when you cast this spell. The target must succeed on a Wisdom saving throw or be compelled to try to take that item for itself for the duration of the spell. It will try to steal the item if possible, and if it is unable to, it will fight the item's current holder. If the target is able to claim the object, it will flee from all other creatures to jealously guard it until the spell ends. Creatures that have Immunity to the Charmed condition automatically succeed on their saving throws against this spell.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Disrupt the Wyrd",
+				"level": 2,
+				"school": "A",
+				"automation": [
+					{
+						"type": "text",
+						"text": "The creature rerolls the saving throw, either adding your spellcasting modifier (`{spell}`) to or subtracting it from the new roll. It must use the new result."
+					}
+				],
+				"classes": "Cleric",
+				"subclasses": "",
+				"casttime": "Reaction, which you take in response to a saving throw being rolled by a creature that you can see within 30 feet of yourself",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a tangle of thread"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "The creature rerolls the saving throw, either adding your spellcasting modifier to or subtracting it from the new roll. It must use the new result.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Drummer's Cadence",
+				"level": 1,
+				"school": "E",
+				"automation": [
+					{
+						"type": "text",
+						"text": "For the duration, you radiate an aura in a 60-foot Emanation. Whenever an allied ship in this area moves by oar, its Speed increases by 10 ft. The vessel must be sufficiently crewed for this spell to have any effect."
+					}
+				],
+				"classes": "Bard",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "8 hours",
+				"ritual": false,
+				"description": "For the duration, you radiate an aura in a 60-foot Emanation. Whenever an allied ship in this area moves by oar, its Speed increases by 10 ft. The vessel must be sufficiently crewed for this spell to have any effect.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Earthsail",
+				"level": 4,
+				"school": "T",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You touch a sailing vessel with a crew of up to 10 throughout the spell's casting, imbuing it with the ability to treat earth as though it were sea. For the duration, the vessel treats soil, mud, and packed dirt as though it were water, pushing through it and leaving a rippling wake of re-solidified terrain. Snow, ice, plants (including trees), and small stones are temporarily swept aside in the ship's wake, but boulders and mountains must be sailed around."
+					}
+				],
+				"classes": "Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "1 minute",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a handful of mud and a handful of sea water"
+				},
+				"duration": "8 hours",
+				"ritual": true,
+				"description": "You touch a sailing vessel with a crew of up to 10 throughout the spell's casting, imbuing it with the ability to treat earth as though it were sea. For the duration, the vessel treats soil, mud, and packed dirt as though it were water, pushing through it and leaving a rippling wake of re-solidified terrain. Snow, ice, plants (including trees), and small stones are temporarily swept aside in the ship's wake, but boulders and mountains must be sailed around.",
+				"higherlevels": "If you cast this spell with a 7th-level spell slot, it can affect a vessel with a crew of up to 30, and it lasts for 24 hours. If you cast this spell with a 9th-level spell slot, it can affect a vessel with a crew of any size, and it lasts for 1 week.",
+				"concentration": false
+			},
+			{
+				"name": "Encase in Ice",
+				"level": 2,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "dex",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Restrained",
+										"effects": {
+											"attack_advantage": "-1"
+										},
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "check",
+																"ability": "athletics",
+																"dc": "spell_dc",
+																"success": [
+																	{
+																		"type": "remove_ieffect"
+																	}
+																],
+																"fail": []
+															},
+															{
+																"type": "condition",
+																"condition": "spell_level >= 5",
+																"onTrue": [
+																	{
+																		"type": "damage",
+																		"damage": "2d6[cold]"
+																	}
+																],
+																"onFalse": []
+															}
+														]
+													}
+												],
+												"label": "Escape Ice",
+												"style": "3",
+												"defaultDC": "spell_dc"
+											}
+										],
+										"parent": "ieffect"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Encase in Ice Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Slippery Ice",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "dex",
+															"fail": [
+																{
+																	"type": "ieffect2",
+																	"name": "Prone",
+																	"effects": {
+																		"attack_advantage": "-1"
+																	},
+																	"buttons": [
+																		{
+																			"automation": [
+																				{
+																					"type": "remove_ieffect"
+																				}
+																			],
+																			"label": "Stand Up",
+																			"verb": "stands up"
+																		}
+																	],
+																	"desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition"
+																}
+															],
+															"success": []
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "A crashing wave of water fills a 20-foot square on ground that you can see within range. The water instantly freezes in place. Each creature in the area makes a Dexterity saving throw. On a failed save, a creature's legs are trapped in the ice, and the creature has the Restrained condition until the spell ends. A creature with the Restrained condition can use an action to make a Strength (Athletics) check against your spell save DC, ending the condition on itself on a success. Another creature can take the Help action to attempt to free the trapped creature, making the same check.\n\nCreatures that were not in the spell's area when you cast it treat the area as Difficult Terrain. If a creature that is not Restrained by the ice enters the area or ends its turn there, it must succeed on a Dexterity saving throw or have the Prone condition."
+					}
+				],
+				"classes": "Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a handful of water"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "A crashing wave of water fills a 20-foot square on ground that you can see within range. The water instantly freezes in place. Each creature in the area makes a Dexterity saving throw. On a failed save, a creature's legs are trapped in the ice, and the creature has the Restrained condition until the spell ends. A creature with the Restrained condition can use an action to make a Strength (Athletics) check against your spell save DC, ending the condition on itself on a success. Another creature can take the Help action to attempt to free the trapped creature, making the same check.\n\nCreatures that were not in the spell's area when you cast it treat the area as Difficult Terrain. If a creature that is not Restrained by the ice enters the area or ends its turn there, it must succeed on a Dexterity saving throw or have the Prone condition.",
+				"higherlevels": "If you cast this spell with a 3rd-level spell slot, the ice entraps the target's arms as well as its legs. The target cannot take the Attack action or cast spells with somatic components until the Restrained condition ends.\n\nIf you cast this spell using a 5th-level spell slot, the ice completely entombs creatures in the area when you cast the spell. Creatures that fail their initial save are Restrained and have Total Cover for the spell's duration. An affected creature can make a Strength save at the end of each of its turns to break out, but whether it succeeds or fails, it takes 2d6 Cold damage as its flesh, which was stuck to the ice, tears.",
+				"concentration": true
+			},
+			{
+				"name": "Ensnared Threads",
+				"level": 6,
+				"school": "D",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Ensnared Threads",
+										"duration": "10",
+										"desc": "Fate tied to {caster.name}."
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "The Norns allow you to briefly force a connection between the threads of your fate and those of another creature. A creature you can see within range must make a Wisdom saving throw. On a failed save, you form a connection between yourself and the target.\n\nOnce per turn, until the spell ends, the first attack that hits you hits the target creature instead, if it can be targeted by the attack. If that creature cannot be the target of the attack, the attack hits you normally."
+					}
+				],
+				"classes": "Cleric, Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a knotted string of wool"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "The Norns allow you to briefly force a connection between the threads of your fate and those of another creature. A creature you can see within range must make a Wisdom saving throw. On a failed save, you form a connection between yourself and the target.\n\nOnce per turn, until the spell ends, the first attack that hits you hits the target creature instead, if it can be targeted by the attack. If that creature cannot be the target of the attack, the attack hits you normally.",
+				"higherlevels": "If you cast this spell with an 8th- or 9th- level spell slot, all attacks that hit you instead hit the target. Any of the attacks the creature cannot be the target of still hit you normally.",
+				"concentration": false
+			},
+			{
+				"name": "Extinguish",
+				"level": 1,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "damage",
+								"damage": "1d12[force]",
+								"higher": {
+									"2": "1d12[force]",
+									"3": "2d12[force]",
+									"4": "3d12[force]",
+									"5": "4d12[force]",
+									"6": "5d12[force]",
+									"7": "6d12[force]",
+									"8": "7d12[force]",
+									"9": "8d12[force]"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You extinguish all magical and nonmagical flames of your choice in a 60-foot Cube originating from you. Creatures made partially or completely of fire take 1d12 Force damage."
+					}
+				],
+				"classes": "Druid, Ranger, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You extinguish all magical and nonmagical flames of your choice in a 60-foot Cube originating from you. Creatures made partially or completely of fire take 1d12 Force damage.",
+				"higherlevels": "For each spell slot above 1st that you use to cast this spell, the cube increases by 10 feet and affected creatures take an additional 1d12 Force damage.",
+				"concentration": false
+			},
+			{
+				"name": "Eyes of the Raven",
+				"level": 2,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Eyes of the Raven Actions",
+								"effects": {
+									"save_adv": [
+										"int"
+									],
+									"check_adv": [
+										"intelligence"
+									]
+								},
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Raven's Truesight",
+											"automation": [
+												{
+													"type": "target",
+													"target": "self",
+													"effects": [
+														{
+															"type": "remove_ieffect"
+														},
+														{
+															"type": "ieffect2",
+															"name": "Raven's Truesight",
+															"duration": "1",
+															"effects": {
+																"save_adv": [
+																	"int"
+																],
+																"check_adv": [
+																	"intelligence"
+																]
+															},
+															"conc": true,
+															"desc": "Truesight (30 feet).",
+															"tick_on_caster": false
+														}
+													]
+												}
+											],
+											"verb": "uses",
+											"activation_type": 1
+										}
+									}
+								],
+								"save_as": "eyes_of_the_raven"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You call upon the power of Wotan's all-knowing ravens, Huginn and Muninn. While the spell lasts, you have Advantage on Intelligence checks and Intelligence saves.\n\nAs a Magic action, you can gain Truesight with a range of 30 feet. This lasts until the start of your next turn. Then the spell ends."
+					}
+				],
+				"classes": "Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a raven feather"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You call upon the power of Wotan's all-knowing ravens, Huginn and Muninn. While the spell lasts, you have Advantage on Intelligence checks and Intelligence saves.\n\nAs a Magic action, you can gain Truesight with a range of 30 feet. This lasts until the start of your next turn. Then the spell ends.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Fenris's Howl",
+				"level": 5,
+				"school": "N",
+				"automation": [
+					{
+						"type": "variable",
+						"name": "frightened",
+						"value": "0"
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Frightened",
+										"duration": "10",
+										"desc": "Frightened of {caster.name}."
+									},
+									{
+										"type": "variable",
+										"name": "frightened",
+										"value": "frightened + 1"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "condition",
+						"condition": "frightened > 0",
+						"onTrue": [
+							{
+								"type": "target",
+								"target": "self",
+								"effects": [
+									{
+										"type": "ieffect2",
+										"name": "Fenris's Howl",
+										"attacks": [
+											{
+												"attack": {
+													"_v": 2,
+													"name": "Fenris' Bite",
+													"automation": [
+														{
+															"type": "target",
+															"target": "all",
+															"effects": [
+																{
+																	"type": "damage",
+																	"damage": "3d6[necrotic]"
+																}
+															]
+														}
+													],
+													"activation_type": 2
+												}
+											}
+										],
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "remove_ieffect"
+													}
+												],
+												"label": "End Fenris' Howl",
+												"style": "2"
+											}
+										],
+										"desc": "While at least one creature affected by the spell remains Frightened, your Speed is doubled, and you deal an extra 3d6 Necrotic damage to a Frightened enemy with each of your attacks."
+									}
+								]
+							}
+						],
+						"onFalse": []
+					},
+					{
+						"type": "text",
+						"text": "You channel the piercing, death-dirge howl of the Fenris wolf at a point that you can see within range and gain strength from others' fear. Creatures that you choose within 60 feet of that point that can hear you must succeed on a Wisdom saving throw or have the Frightened condition (with you as the source) for the duration of the spell. While at least one creature affected by the spell remains Frightened, your Speed is doubled, and you deal an extra 3d6 Necrotic damage to a Frightened enemy with each of your attacks."
+					}
+				],
+				"classes": "Ranger",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "120 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You channel the piercing, death-dirge howl of the Fenris wolf at a point that you can see within range and gain strength from others' fear. Creatures that you choose within 60 feet of that point that can hear you must succeed on a Wisdom saving throw or have the Frightened condition (with you as the source) for the duration of the spell. While at least one creature affected by the spell remains Frightened, your Speed is doubled, and you deal an extra 3d6 Necrotic damage to a Frightened enemy with each of your attacks.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Fiery Siege",
+				"level": 4,
+				"school": "T",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You touch a siege weapon, imbuing it with pyroclastic power. For the duration, the siege weapon deals an extra 1d10 Fire damage when it hits. As a Bonus Action, you can touch a different siege engine, transferring the effect to it."
+					}
+				],
+				"classes": "Druid, Paladin, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Bonus Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a bit of pitch"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You touch a siege weapon, imbuing it with pyroclastic power. For the duration, the siege weapon deals an extra 1d10 Fire damage when it hits. As a Bonus Action, you can touch a different siege engine, transferring the effect to it.\n\nUse `-d 1d10[fire]` to add extra damage to an attack.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Fire Rune",
+				"level": 2,
+				"school": "V",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Fire Rune",
+								"duration": "10",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Fire Rune",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "1d8[fire]"
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										}
+									}
+								],
+								"desc": "The invoked weapon deals an extra 1d8 Fire damage."
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch a melee weapon and place a magical effect into it, creating a visible rune etched into the weapon. Attacks made by the invoked weapon deal an extra 1d8 Fire damage on a hit.\n\nUse `-d 1d8[fire]` to add extra damage to an attack."
+					}
+				],
+				"classes": "Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Bonus action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You touch a melee weapon and place a magical effect into it, creating a visible rune etched into the weapon. Attacks made by the invoked weapon deal an extra 1d8 Fire damage on a hit.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Fist of the Frost Jarl",
+				"level": 4,
+				"school": "V",
+				"automation": [
+					{
+						"type": "roll",
+						"dice": "4d8[cold]",
+						"name": "damage",
+						"higher": {
+							"5": "1d8[cold]",
+							"6": "2d8[cold]",
+							"7": "3d8[cold]",
+							"8": "4d8[cold]",
+							"9": "5d8[cold]"
+						}
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "dex",
+								"fail": [
+									{
+										"type": "damage",
+										"damage": "{damage}"
+									}
+								],
+								"success": [
+									{
+										"type": "damage",
+										"damage": "({damage})/2"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Fist of the Frost Jarl",
+								"duration": "1",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Frost Grapple",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "ieffect2",
+															"name": "Grappled",
+															"effects": {
+																"attack_advantage": "-1"
+															},
+															"buttons": [
+																{
+																	"automation": [
+																		{
+																			"type": "target",
+																			"target": "self",
+																			"effects": [
+																				{
+																					"type": "damage",
+																					"damage": "2d8[cold]",
+																					"higher": {}
+																				}
+																			]
+																		}
+																	],
+																	"label": "Crushing Fist",
+																	"style": "4"
+																},
+																{
+																	"automation": [
+																		{
+																			"type": "target",
+																			"target": "self",
+																			"effects": [
+																				{
+																					"type": "check",
+																					"ability": [
+																						"athletics",
+																						"acrobatics"
+																					],
+																					"dc": "spell_dc",
+																					"success": [
+																						{
+																							"type": "remove_ieffect"
+																						}
+																					],
+																					"fail": []
+																				}
+																			]
+																		}
+																	],
+																	"label": "Escape Grapple",
+																	"style": "3",
+																	"defaultDC": "spell_dc"
+																}
+															],
+															"desc": "Speed = 0."
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									}
+								],
+								"end": true
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "A fist of solid ice filling a 5-foot Cube hurtles from you in a direction you choose in a 120-foot Line. Each creature in the Line makes a Dexterity saving throw. On a failed save, a creature takes 4d8 Cold damage. On a successful save, a creature takes half damage.\n\nYou may choose for one creature of Huge size or smaller that fails its save to have the Grappled condition, which has an escape DC equal to your spell save DC. A creature that ends its turn Grappled by the fist takes 2d8 Cold damage. When a creature escapes the grapple, the fist shatters."
+					}
+				],
+				"classes": "Sorcerer, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a drop of water melted from an icicle"
+				},
+				"duration": "Special",
+				"ritual": false,
+				"description": "A fist of solid ice filling a 5-foot Cube hurtles from you in a direction you choose in a 120-foot Line. Each creature in the Line makes a Dexterity saving throw. On a failed save, a creature takes 4d8 Cold damage. On a successful save, a creature takes half damage.\n\nYou may choose for one creature of Huge size or smaller that fails its save to have the Grappled condition, which has an escape DC equal to your spell save DC. A creature that ends its turn Grappled by the fist takes 2d8 Cold damage. When a creature escapes the grapple, the fist shatters.",
+				"higherlevels": "The damage increases by 1d8 for each spell slot level above 4th. If cast using a spell slot of 7th level or higher, the spell ignores Resistance to Cold damage.",
+				"concentration": false
+			},
+			{
+				"name": "Freezing Fog",
+				"level": 3,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Freezing Fog Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Freezing Fog - Slow",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "con",
+															"fail": [
+																{
+																	"type": "ieffect2",
+																	"name": "Freezing Fog",
+																	"duration": "2",
+																	"end": true,
+																	"desc": "Speed halved."
+																}
+															],
+															"success": []
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									},
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Freezing Fog - Damage",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "2d4[cold]"
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										}
+									}
+								],
+								"desc": "Each creature that starts its turn in the Sphere, or moves into its area, must succeed on a Constitution saving throw. On a failed save, a target's Speed is halved until the end of its next turn.\nWhen a creature moves into or within the area, it takes 2d4 Cold damage for every 5 feet it travels.\nYou have Immunity to all of the effects of this spell.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You create a 20-foot-radius Sphere of bone-chilling fog centered on a point within range. The Sphere is Heavily Obscured and considered Difficult Terrain. The fog lingers in the air for the duration or until a strong wind (such as one created by Gust of Wind) disperses it.\n\nEach creature that starts its turn in the Sphere, or moves into its area, must succeed on a Constitution saving throw. On a failed save, a target's Speed is halved until the end of its next turn.\n\nWhen a creature moves into or within the area, it takes 2d4 Cold damage for every 5 feet it travels.\n\nYou have Immunity to all of the effects of this spell."
+					}
+				],
+				"classes": "Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "120 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You create a 20-foot-radius Sphere of bone-chilling fog centered on a point within range. The Sphere is Heavily Obscured and considered Difficult Terrain. The fog lingers in the air for the duration or until a strong wind (such as one created by Gust of Wind) disperses it.\n\nEach creature that starts its turn in the Sphere, or moves into its area, must succeed on a Constitution saving throw. On a failed save, a target's Speed is halved until the end of its next turn.\n\nWhen a creature moves into or within the area, it takes 2d4 Cold damage for every 5 feet it travels.\n\nYou have Immunity to all of the effects of this spell.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Freyja's Allure",
+				"level": 1,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "cha",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Freyja's Allure",
+										"effects": {
+											"attack_advantage": "-1"
+										},
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "save",
+																"stat": "cha",
+																"fail": [],
+																"success": [
+																	{
+																		"type": "remove_ieffect",
+																		"removeParent": "if_no_children"
+																	}
+																]
+															}
+														]
+													}
+												],
+												"label": "Resist Freyja's Allure",
+												"style": "3",
+												"defaultDC": "spell_dc"
+											},
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "save",
+																"stat": "cha",
+																"fail": [],
+																"success": [
+																	{
+																		"type": "remove_ieffect",
+																		"removeParent": "if_no_children"
+																	}
+																],
+																"adv": -1
+															}
+														]
+													}
+												],
+												"label": "Resist Freyja's Allure (Disadvantage)",
+												"style": "3",
+												"defaultDC": "spell_dc"
+											}
+										],
+										"desc": "Disadvantage on attack rolls and can't willingly move farther away from {caster.name}.\nAt the end of each of its turns, the creature can make another Charisma saving throw. The target has Disadvantage on the save if it can see {caster.name} and you are within 30 feet of it.",
+										"parent": "ieffect"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "One creature of your choice that you can see within range makes a Charisma saving throw. On a failed save, the target has Disadvantage on attack rolls and can't willingly move farther away from you for the duration.\n\nAt the end of each of its turns, the creature can make another Charisma saving throw. The target has Disadvantage on the save if it can see you and you are within 30 feet of it. On a successful save, the spell ends on it."
+					}
+				],
+				"classes": "Bard, Cleric, Sorcerer, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "One creature of your choice that you can see within range makes a Charisma saving throw. On a failed save, the target has Disadvantage on attack rolls and can't willingly move farther away from you for the duration.\n\nAt the end of each of its turns, the creature can make another Charisma saving throw. The target has Disadvantage on the save if it can see you and you are within 30 feet of it. On a successful save, the spell ends on it.",
+				"higherlevels": "You can target one additional creature for each spell slot level above 1st.",
+				"concentration": true
+			},
+			{
+				"name": "Freyja's Grace",
+				"level": 1,
+				"school": "A",
+				"automation": [
+					{
+						"type": "text",
+						"text": "Reroll the saving throw as a Charisma save, regardless of the original save type."
+					}
+				],
+				"classes": "Bard, Paladin, Sorcerer, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Reaction, which you take after failing a saving throw.",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "Reroll the saving throw as a Charisma save, regardless of the original save type.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Ghostly Crew",
+				"level": 4,
+				"school": "N",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You summon intangible spirits to crew a touched vessel. For the duration of the spell, as long as you are within 30 feet of the vessel, it is considered to have a sufficient number of sailors to take a full complement of normal ship actions (including movement and using siege weapons). The spirits can't take other actions or engage in any other activities, such as fighting independently or repairing the vessel."
+					}
+				],
+				"classes": "Cleric, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "8 hours",
+				"ritual": false,
+				"description": "You summon intangible spirits to crew a touched vessel. For the duration of the spell, as long as you are within 30 feet of the vessel, it is considered to have a sufficient number of sailors to take a full complement of normal ship actions (including movement and using siege weapons). The spirits can't take other actions or engage in any other activities, such as fighting independently or repairing the vessel.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Giant's Teeth",
+				"level": 3,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Giant's Teeth",
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "target",
+												"target": "self",
+												"effects": [
+													{
+														"type": "check",
+														"ability": [
+															"athletics",
+															"acrobatics"
+														],
+														"dc": "spell_dc",
+														"success": [
+															{
+																"type": "remove_ieffect",
+																"removeParent": "always"
+															}
+														],
+														"fail": []
+													}
+												]
+											}
+										],
+										"label": "Escape Grapple",
+										"style": "3",
+										"defaultDC": "spell_dc"
+									},
+									{
+										"automation": [
+											{
+												"type": "target",
+												"target": "self",
+												"effects": [
+													{
+														"type": "condition",
+														"condition": "spell_level < 7",
+														"onTrue": [
+															{
+																"type": "damage",
+																"damage": "2d10[bludgeoning]",
+																"higher": {
+																	"5": "1d10[bludgeoning]"
+																}
+															}
+														],
+														"onFalse": [
+															{
+																"type": "damage",
+																"damage": "5d8[bludgeoning]",
+																"higher": {
+																	"9": "1d8[bludgeoning]"
+																}
+															}
+														]
+													}
+												]
+											}
+										],
+										"label": "Giant's Teeth",
+										"style": "4"
+									}
+								],
+								"desc": "Grappled. At the beginning of each of its turns while it has the Grappled condition, the creature takes 2d10 Bludgeoning damage. If the target escapes, the spell ends.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Two half-circles of enormous teeth erupt from the ground and slam together to crush a creature of your choice within 90 feet.\n\nThe target has the Grappled condition. The escape DC is equal to your spell save DC. At the beginning of each of its turns while it has the Grappled condition, the creature takes 2d10 Bludgeoning damage. If the target escapes, the spell ends."
+					}
+				],
+				"classes": "",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "90 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a handful of molars"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "Two half-circles of enormous teeth erupt from the ground and slam together to crush a creature of your choice within 90 feet.\n\nThe target has the Grappled condition. The escape DC is equal to your spell save DC. At the beginning of each of its turns while it has the Grappled condition, the creature takes 2d10 Bludgeoning damage. If the target escapes, the spell ends.",
+				"higherlevels": "When you cast this spell using a 5th-level spell slot, the damage increases to 3d10. When you cast it using a 7th-level spell slot, the damage increases to 5d8. When you cast it using a spell slot of 9th level, the damage increases to 6d8.",
+				"concentration": true
+			},
+			{
+				"name": "Giantbane",
+				"level": 2,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Giantbane Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Giantbane",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "2d6[force]"
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										}
+									}
+								],
+								"desc": "Advantage on attack rolls and extra 2d6 Force damage against Large or larger creatures.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You have Advantage on attack rolls against Large or larger creatures, and your attacks deal an extra 2d6 Force damage against such creatures.\n\nAdd `adv` to attacks against Large or larger creatures."
+					}
+				],
+				"classes": "Ranger",
+				"subclasses": "",
+				"casttime": "Bonus action",
+				"range": "Self",
+				"components": {
+					"verbal": false,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You have Advantage on attack rolls against Large or larger creatures, and your attacks deal an extra 2d6 Force damage against such creatures.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Giantdodge",
+				"level": 2,
+				"school": "A",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Giantdodge",
+								"duration": "10",
+								"desc": "Speed + 20 feet. +2 AC against Large or larger creatures, and you do not provoke Opportunity Attacks from them."
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Increase your Speed by 20 feet. You gain a +2 Bonus to your AC against attacks made by Large or larger creatures, and you do not provoke Opportunity Attacks from them."
+					}
+				],
+				"classes": "Ranger",
+				"subclasses": "",
+				"casttime": "Bonus action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "Increase your Speed by 20 feet. You gain a +2 Bonus to your AC against attacks made by Large or larger creatures, and you do not provoke Opportunity Attacks from them.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Glimpse the Wyrd",
+				"level": 2,
+				"school": "D",
+				"automation": [
+					{
+						"type": "roll",
+						"dice": "1d6",
+						"name": "modifier"
+					},
+					{
+						"type": "text",
+						"text": "You add or subtract 1d6 from the D20 Test."
+					}
+				],
+				"classes": "Cleric, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Reaction, which you take when a creature succeeds or fails on a D20 Test",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a small spindle"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You add or subtract 1d6 from the D20 Test.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Hearthfire",
+				"level": 4,
+				"school": "A",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You touch one Large or smaller object that isn't being worn or carried by someone else. Until the spell ends, the object sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. Within the spell's area of Bright Light, you and each creature you choose have Immunity to the harmful effects of Extreme Cold."
+					}
+				],
+				"classes": "Cleric, Ranger, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": "a bit of charcoal"
+				},
+				"duration": "8 hours",
+				"ritual": true,
+				"description": "You touch one Large or smaller object that isn't being worn or carried by someone else. Until the spell ends, the object sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet. Within the spell's area of Bright Light, you and each creature you choose have Immunity to the harmful effects of Extreme Cold.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Hungry Jaws of Fenris",
+				"level": 6,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Hungry Jaws of Fenris Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Fenris' Bite",
+											"automation": [
+												{
+													"type": "target",
+													"target": "each",
+													"effects": [
+														{
+															"type": "attack",
+															"hit": [
+																{
+																	"type": "damage",
+																	"damage": "4d10 + {spell}[force]",
+																	"higher": {
+																		"7": "1d12[force]",
+																		"8": "2d12[force]",
+																		"9": "3d12[force]"
+																	}
+																},
+																{
+																	"type": "ieffect2",
+																	"name": "Hungry Jaws of Fenris",
+																	"buttons": [
+																		{
+																			"automation": [
+																				{
+																					"type": "target",
+																					"target": "self",
+																					"effects": [
+																						{
+																							"type": "check",
+																							"ability": [
+																								"athletics",
+																								"acrobatics"
+																							],
+																							"dc": "spell_dc",
+																							"success": [
+																								{
+																									"type": "remove_ieffect"
+																								}
+																							],
+																							"fail": []
+																						}
+																					]
+																				}
+																			],
+																			"label": "Escape Grapple",
+																			"style": "3",
+																			"defaultDC": "spell_dc"
+																		}
+																	],
+																	"desc": "Grappled"
+																}
+															],
+															"miss": []
+														}
+													]
+												}
+											]
+										},
+										"defaultDC": "spell_dc",
+										"defaultAttackBonus": "spell_attack_bonus",
+										"defaultCastingMod": "spell"
+									},
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Bite and Swallow Grappled Target",
+											"automation": [
+												{
+													"type": "target",
+													"target": "each",
+													"effects": [
+														{
+															"type": "attack",
+															"hit": [
+																{
+																	"type": "damage",
+																	"damage": "4d10 + {spell}[force]",
+																	"higher": {
+																		"7": "1d12[force]",
+																		"8": "2d12[force]",
+																		"9": "3d12[force]"
+																	}
+																},
+																{
+																	"type": "ieffect2",
+																	"name": "Hungry Jaws of Fenris",
+																	"buttons": [
+																		{
+																			"automation": [
+																				{
+																					"type": "target",
+																					"target": "self",
+																					"effects": [
+																						{
+																							"type": "damage",
+																							"damage": "3d12[force]"
+																						}
+																					]
+																				}
+																			],
+																			"label": "Swallowed",
+																			"style": "4"
+																		},
+																		{
+																			"automation": [
+																				{
+																					"type": "target",
+																					"target": "self",
+																					"effects": [
+																						{
+																							"type": "check",
+																							"ability": [
+																								"athletics",
+																								"acrobatics"
+																							],
+																							"dc": "spell_dc",
+																							"success": [
+																								{
+																									"type": "remove_ieffect"
+																								}
+																							],
+																							"fail": []
+																						}
+																					]
+																				}
+																			],
+																			"label": "Escape",
+																			"style": "3",
+																			"defaultDC": "spell_dc"
+																		}
+																	],
+																	"desc": "Swallowed into a pocket dimension. Blinded. Restrained.",
+																	"parent": "ieffect"
+																}
+															],
+															"miss": []
+														}
+													]
+												}
+											]
+										},
+										"defaultDC": "spell_dc",
+										"defaultAttackBonus": "spell_attack_bonus",
+										"defaultCastingMod": "spell"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "As a Magic action, you channel the power of Fenris, the Great Wolf, transforming your mouth into a gaping maw. This doesn't impede your movement or actions, but you can't speak or cast spells with verbal components for the duration.\n\nWhile the spell is active, you can use your jaws to make a bite attack. On a hit, the target takes Piercing damage equal to 4d10 plus your spellcasting ability modifier, and it has the Grappled condition (escape DC equals your spell save DC).\n\nIf you bite a target already Grappled by you, you can choose to swallow it, and the Grappled condition ends. A swallowed creature is shunted into a pocket dimension. While there, it has the Blinded and Restrained conditions, has Total Cover against attacks and other effects outside the dimension, and takes 3d12 Force damage at the start of each of your turns. You can't swallow a creature if you have already swallowed a creature using this spell.\n\nA swallowed creature can make a save at the end of each of its turns. On a success, you vomit the creature to the nearest unoccupied space of your choice. The same thing occurs if the spell's duration elapses."
+					}
+				],
+				"classes": "Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "As a Magic action, you channel the power of Fenris, the Great Wolf, transforming your mouth into a gaping maw. This doesn't impede your movement or actions, but you can't speak or cast spells with verbal components for the duration.\n\nWhile the spell is active, you can use your jaws to make a bite attack. On a hit, the target takes Piercing damage equal to 4d10 plus your spellcasting ability modifier, and it has the Grappled condition (escape DC equals your spell save DC).\n\nIf you bite a target already Grappled by you, you can choose to swallow it, and the Grappled condition ends. A swallowed creature is shunted into a pocket dimension. While there, it has the Blinded and Restrained conditions, has Total Cover against attacks and other effects outside the dimension, and takes 3d12 Force damage at the start of each of your turns. You can't swallow a creature if you have already swallowed a creature using this spell.\n\nA swallowed creature can make a save at the end of each of its turns. On a success, you vomit the creature to the nearest unoccupied space of your choice. The same thing occurs if the spell's duration elapses.",
+				"higherlevels": "The damage dealt by the bite attack increases by 1d12 for each spell slot level above 6th.",
+				"concentration": true
+			},
+			{
+				"name": "Ice Shape",
+				"level": 1,
+				"school": "C",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You touch a section of ice no more than 5 feet in any dimension and form it into any shape you like. For example, you could shape the ice into a weapon, statue, or coffer, or you could make a small passage through the ice that is 5 feet thick. You could also shape ice to seal a narrow cavern opening shut. Any object you create is crude but functional, but finer mechanical detail isn't possible."
+					}
+				],
+				"classes": "Cleric, Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a thread"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You touch a section of ice no more than 5 feet in any dimension and form it into any shape you like. For example, you could shape the ice into a weapon, statue, or coffer, or you could make a small passage through the ice that is 5 feet thick. You could also shape ice to seal a narrow cavern opening shut. Any object you create is crude but functional, but finer mechanical detail isn't possible.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Icewalker",
+				"level": 1,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Icewalker Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Spread Icewalker Aura",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "ieffect2",
+															"name": "Icewalker Aura",
+															"buttons": [
+																{
+																	"automation": [
+																		{
+																			"type": "remove_ieffect"
+																		}
+																	],
+																	"label": "Leave Icewalker Aura",
+																	"style": "2"
+																}
+															],
+															"parent": "ieffect"
+														}
+													]
+												}
+											],
+											"verb": "uses",
+											"proper": true,
+											"activation_type": 2
+										}
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "For the duration, you radiate an aura in a 30-foot Emanation. While in the aura, you and creatures of your choice gain the following benefits:\n\n- Treat slippery ice as normal terrain\n- Treat your weight as one-tenth normal for the purpose of breaking through thin ice"
+					}
+				],
+				"classes": "Druid, Ranger",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a shard of ice"
+				},
+				"duration": "4 hours",
+				"ritual": true,
+				"description": "For the duration, you radiate an aura in a 30-foot Emanation. While in the aura, you and creatures of your choice gain the following benefits:\n\n- Treat slippery ice as normal terrain\n- Treat your weight as one-tenth normal for the purpose of breaking through thin ice",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Inbar's Giant-Friend",
+				"level": 1,
+				"school": "I",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "text",
+										"text": "The giant's attitude toward you improves 1 step."
+									}
+								],
+								"success": [
+									{
+										"type": "text",
+										"text": "The giant's attitude toward you does not change."
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "Your eyes flash with golden light. The Giant must make a Wisdom saving throw. On a failed save, its attitude toward you improves 1 step, such as from Hostile to Indifferent or Indifferent to Friendly. A creature's attitude is dynamic, so how you behave toward the giant from this point on can further affect its attitude. A Giant with Immunity to the Charmed condition has Immunity to this spell. Once you have cast this spell on any given Giant, you cannot cast it again on that Giant."
+					}
+				],
+				"classes": "Bard, Sorcerer, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Reaction, which you take when a Giant sees you",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a hair or nail clipping from a goblinoid"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "Your eyes flash with golden light. The Giant must make a Wisdom saving throw. On a failed save, its attitude toward you improves 1 step, such as from Hostile to Indifferent or Indifferent to Friendly. A creature's attitude is dynamic, so how you behave toward the giant from this point on can further affect its attitude. A Giant with Immunity to the Charmed condition has Immunity to this spell. Once you have cast this spell on any given Giant, you cannot cast it again on that Giant.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Infectious Skal",
+				"level": 2,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Infectious Skal",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Spread Skal",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "wis",
+															"fail": [
+																{
+																	"type": "ieffect2",
+																	"name": "Infectious Skal",
+																	"desc": "Charmed by {caster.name}.",
+																	"parent": "skal"
+																}
+															],
+															"success": []
+														}
+													]
+												}
+											],
+											"verb": "uses",
+											"activation_type": 3
+										},
+										"defaultDC": "spell_dc"
+									}
+								],
+								"desc": "For the duration of the song, you may use a Bonus Action to target a new creature that is within 30 feet of you or of another creature singing the song. You can affect a total number of creatures equal to your Spellcasting ability modifier ({spell}) at any one time, adding them progressively. If any of the singers other than you is attacked during the song, the song stops with a loud discordant note",
+								"save_as": "skal",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Infectious Skal",
+										"desc": "Charmed by {caster.name}.",
+										"parent": "skal"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You sing a boisterous drinking song that compels others to stop what they are doing and sing along. A creature that can hear you within the spell's range must succeed on a Wisdom saving throw or have the Charmed condition until the spell ends. While the creature is Charmed, it is Friendly toward you, and it takes no actions other than to sing along with the song. For the duration of the song, you may use a Bonus Action to target a new creature that is within 30 feet of you or of another creature singing the song. You can affect a total number of creatures equal to your Spellcasting ability modifier at any one time, adding them progressively. A targeted creature must succeed on a Wisdom saving throw or become Charmed by you and begin singing along. If any of the singers other than you is attacked during the song, the song stops with a loud discordant note, and the spell ends for everyone affected."
+					}
+				],
+				"classes": "Bard",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You sing a boisterous drinking song that compels others to stop what they are doing and sing along. A creature that can hear you within the spell's range must succeed on a Wisdom saving throw or have the Charmed condition until the spell ends. While the creature is Charmed, it is Friendly toward you, and it takes no actions other than to sing along with the song. For the duration of the song, you may use a Bonus Action to target a new creature that is within 30 feet of you or of another creature singing the song. You can affect a total number of creatures equal to your Spellcasting ability modifier at any one time, adding them progressively. A targeted creature must succeed on a Wisdom saving throw or become Charmed by you and begin singing along. If any of the singers other than you is attacked during the song, the song stops with a loud discordant note, and the spell ends for everyone affected.",
+				"higherlevels": "If you cast this spell with a 3rd or higher-level spell slot, you can affect 2 creatures each time you take a Bonus Action to spread the song.",
+				"concentration": true
+			},
+			{
+				"name": "Jotun Form",
+				"level": 8,
+				"school": "T",
+				"automation": [
+					{
+						"type": "counter",
+						"counter": "Jotun Form Placeholder Counter",
+						"amount": "0",
+						"errorBehaviour": "ignore"
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "temphp",
+								"amount": "{lastCounterRequestedAmount}"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You shape-shift into a Giant for the duration or until you take a Magic action to shape-shift into a different eligible form. The new form must be of a creature of the Giant type that has a Challenge Rating no higher than your level or Challenge Rating. You must have seen that sort of creature before.\n\nWhen you cast the spell, you gain a number of Temporary Hit Points equal to the Hit Points of the first form into which you shape-shift. These Temporary Hit Points vanish if any remain when the spell ends.\n\nYour game statistics are replaced by the stat block of the chosen form, but you retain your creature type; alignment; personality; Intelligence, Wisdom, and Charisma scores; Hit Points; Hit Point Dice; proficiencies; and ability to communicate. If you have the Spellcasting feature, you retain it too.\n\nUpon shapeshifting, you determine whether your equipment drops to the ground or changes in size and shape to fit the new form while you're in it."
+					}
+				],
+				"classes": "Cleric, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a shard of a giant animal's bone"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You shape-shift into a Giant for the duration or until you take a Magic action to shape-shift into a different eligible form. The new form must be of a creature of the Giant type that has a Challenge Rating no higher than your level or Challenge Rating. You must have seen that sort of creature before.\n\nWhen you cast the spell, you gain a number of Temporary Hit Points equal to the Hit Points of the first form into which you shape-shift. These Temporary Hit Points vanish if any remain when the spell ends.\n\nYour game statistics are replaced by the stat block of the chosen form, but you retain your creature type; alignment; personality; Intelligence, Wisdom, and Charisma scores; Hit Points; Hit Point Dice; proficiencies; and ability to communicate. If you have the Spellcasting feature, you retain it too.\n\nUpon shapeshifting, you determine whether your equipment drops to the ground or changes in size and shape to fit the new form while you're in it.\n\nUse `-amt` to specify the number of temporary hit points to gain.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Loki's Escape",
+				"level": 1,
+				"school": "I",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Invisible",
+								"duration": "1",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Loki's Escape",
+											"automation": [
+												{
+													"type": "text",
+													"text": "You may use your Bonus Action to move your Speed without provoking Opportunity Attacks."
+												}
+											],
+											"verb": "uses",
+											"proper": true,
+											"activation_type": 3
+										}
+									}
+								],
+								"end": true,
+								"desc": "You have the Invisible condition until the end of your next turn. The spell ends early immediately after you make an attack roll, deal damage, or cast a spell."
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You have the Invisible condition until the end of your next turn. While the spell lasts, you may use your Bonus Action to move your Speed without provoking Opportunity Attacks. The spell ends early immediately after you make an attack roll, deal damage, or cast a spell."
+					}
+				],
+				"classes": "Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Reaction, which you take after taking damage",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 round",
+				"ritual": false,
+				"description": "You have the Invisible condition until the end of your next turn. While the spell lasts, you may use your Bonus Action to move your Speed without provoking Opportunity Attacks. The spell ends early immediately after you make an attack roll, deal damage, or cast a spell.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Luckfingers",
+				"level": 3,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Luckfingers",
+								"effects": {
+									"check_adv": [
+										"all"
+									]
+								},
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "remove_ieffect"
+											}
+										],
+										"label": "Force Success",
+										"style": "3"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch one Medium or smaller creature, suffusing it with confidence and skill. Until the spell ends, the creature has Advantage on all ability checks. If such a check results in failure, the creature can choose to end the spell and automatically succeed on the ability check."
+					}
+				],
+				"classes": "Bard, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You touch one Medium or smaller creature, suffusing it with confidence and skill. Until the spell ends, the creature has Advantage on all ability checks. If such a check results in failure, the creature can choose to end the spell and automatically succeed on the ability check.",
+				"higherlevels": "You can target one additional creature for each spell slot level above 3rd. If a creature chooses to end the spell to automatically succeed on an ability check, the spell ends only for them.",
+				"concentration": true
+			},
+			{
+				"name": "Melody of Sheltered Rest",
+				"level": 2,
+				"school": "A",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Melody of Sheltered Rest Actions",
+								"effects": {
+									"check_adv": [
+										"perception"
+									]
+								},
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Spread Melody of Sheltered Rest",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "ieffect2",
+															"name": "Melody of Sheltered Rest",
+															"effects": {
+																"check_adv": [
+																	"perception"
+																]
+															},
+															"buttons": [
+																{
+																	"automation": [
+																		{
+																			"type": "remove_ieffect"
+																		}
+																	],
+																	"label": "Leave Melody of Sheltered Rest",
+																	"style": "2"
+																}
+															],
+															"parent": "ieffect"
+														}
+													]
+												}
+											],
+											"verb": "uses",
+											"activation_type": 2
+										}
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You sing or hum an upbeat melody. For the duration, an aura radiates from you in a 30-foot Emanation. A creature within the aura (including you) can extend the duration for another 2 hours, as long as it continues singing. This can repeat for as long as a creature within the aura continues singing. While in the aura, creatures have Advantage on Perception checks and cannot be Surprised."
+					}
+				],
+				"classes": "Bard, Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a musical instrument"
+				},
+				"duration": "2 hours",
+				"ritual": false,
+				"description": "You sing or hum an upbeat melody. For the duration, an aura radiates from you in a 30-foot Emanation. A creature within the aura (including you) can extend the duration for another 2 hours, as long as it continues singing. This can repeat for as long as a creature within the aura continues singing. While in the aura, creatures have Advantage on Perception checks and cannot be Surprised.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Murmurs of Doom",
+				"level": 3,
+				"school": "N",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Murmurs of Doom Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Murmurs of Doom",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "con",
+															"fail": [
+																{
+																	"type": "damage",
+																	"damage": "3d8[necrotic]"
+																}
+															],
+															"success": []
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									}
+								],
+								"desc": "30-foot Emanation. At the start of each of your turns, you can choose one creature in the aura to make a Constitution saving throw. On a failure, the creature takes 3d8 Necrotic damage.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "con",
+								"fail": [
+									{
+										"type": "damage",
+										"damage": "3d8[necrotic]"
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You begin a whispered dirge that is magically accompanied by the howling of spirits and other grim portents. For the duration, an aura radiates from you in a 30-foot Emanation. When you create the aura and at the start of each of your turns while it persists, you can choose one creature in it to make a Constitution saving throw. On a failure, the creature takes 3d8 Necrotic damage."
+					}
+				],
+				"classes": "Bard, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You begin a whispered dirge that is magically accompanied by the howling of spirits and other grim portents. For the duration, an aura radiates from you in a 30-foot Emanation. When you create the aura and at the start of each of your turns while it persists, you can choose one creature in it to make a Constitution saving throw. On a failure, the creature takes 3d8 Necrotic damage.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Noble Sacrifice",
+				"level": 4,
+				"school": "A",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "damage",
+								"damage": "{caster.hp / 2}[sacrifice]"
+							}
+						]
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "damage",
+								"damage": "-{1-target.hp}[sacrifice]"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "The creature is restored to 1 Hit Point, and you lose half of your current Hit Points."
+					}
+				],
+				"classes": "Cleric, Paladin",
+				"subclasses": "",
+				"casttime": "Reaction, which you take when a creature you can see drops to 0 Hit Points or fails its third Death Saving Throw",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "The creature is restored to 1 Hit Point, and you lose half of your current Hit Points.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Ode to Wrath",
+				"level": 4,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Ode to Wrath Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Spread Ode to Wrath",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "ieffect2",
+															"name": "Ode to Wrath",
+															"attacks": [
+																{
+																	"attack": {
+																		"_v": 2,
+																		"name": "Ode to Wrath",
+																		"automation": [
+																			{
+																				"type": "target",
+																				"target": "all",
+																				"effects": [
+																					{
+																						"type": "damage",
+																						"damage": "{spell}[weapon]"
+																					}
+																				]
+																			}
+																		],
+																		"activation_type": 2
+																	},
+																	"defaultCastingMod": "spell"
+																}
+															],
+															"buttons": [
+																{
+																	"automation": [
+																		{
+																			"type": "remove_ieffect"
+																		}
+																	],
+																	"label": "Leave Ode to Wrath Aura",
+																	"style": "2"
+																}
+															],
+															"parent": "ieffect"
+														}
+													]
+												}
+											],
+											"verb": "uses",
+											"activation_type": 2
+										}
+									},
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Ode to Wrath",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "{spell}[weapon]"
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultCastingMod": "spell"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You begin a poetic chant that is magically accompanied by a trio of pounding drums beating an angry rhythm. For the duration, an aura radiates from you in a 30-foot Emanation. While in the aura, you and your allies each add your spellcasting ability modifier to damage rolls made with melee weapons."
+					}
+				],
+				"classes": "Bard",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You begin a poetic chant that is magically accompanied by a trio of pounding drums beating an angry rhythm. For the duration, an aura radiates from you in a 30-foot Emanation. While in the aura, you and your allies each add your spellcasting ability modifier to damage rolls made with melee weapons.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Pawn of the Wyrd",
+				"level": 4,
+				"school": "D",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You cast your fate to the winds and accept the guidance of the Norns. The creature does not take that Reaction and cannot take a different Reaction. If the Reaction would have expended a spell slot or other ability, nothing is expended. You lose your next Reaction."
+					}
+				],
+				"classes": "Bard, Cleric, Druid, Paladin, Ranger, Sorcerer, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Reaction, which you take when another creature takes a Reaction",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a bone die"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You cast your fate to the winds and accept the guidance of the Norns. The creature does not take that Reaction and cannot take a different Reaction. If the Reaction would have expended a spell slot or other ability, nothing is expended. You lose your next Reaction.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Protection Rune",
+				"level": 3,
+				"school": "V",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Protection Rune",
+								"duration": "10",
+								"effects": {
+									"resistances": [
+										"{choice or \"Fire\"}"
+									]
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch a creature, creating a visible rune etched into its skin. The creature has Resistance to a damage type of your choice.\n\nUse `-choice <damage type>` to specify a resistance."
+					}
+				],
+				"classes": "Cleric, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Bonus action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You touch a creature, creating a visible rune etched into its skin. The creature has Resistance to a damage type of your choice.\n\nUse `-choice <damage type>` to specify a resistance.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Reaver's Rune",
+				"level": 2,
+				"school": "V",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Reaver's Rune",
+								"duration": "10"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch a melee weapon and place a magical effect into it, creating a visible rune etched into the weapon. No more than once per turn, a creature wielding the weapon can make an attack roll with the weapon with Advantage when it would not otherwise have Advantage. If the weapon leaves the creature's possession, the spell ends."
+					}
+				],
+				"classes": "Cleric, Paladin, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Bonus action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You touch a melee weapon and place a magical effect into it, creating a visible rune etched into the weapon. No more than once per turn, a creature wielding the weapon can make an attack roll with the weapon with Advantage when it would not otherwise have Advantage. If the weapon leaves the creature's possession, the spell ends.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Regenerative Hull",
+				"level": 5,
+				"school": "A",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Regenerative Hull",
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "target",
+												"target": "self",
+												"effects": [
+													{
+														"type": "damage",
+														"damage": "-{2 * spell}[heal]"
+													}
+												]
+											}
+										],
+										"label": "Regenerate",
+										"style": "3",
+										"defaultCastingMod": "spell"
+									}
+								],
+								"desc": "At the start of each of {caster.name}'s turns, the vehicle regains a number of Hit Points equal to twice their spellcasting modifier. A vehicle must have 1 HP or more to be affected.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch a vehicle. At the start of each of your turns, the vehicle regains a number of Hit Points equal to twice your spellcasting modifier. A vehicle must have 1 HP or more to be affected."
+					}
+				],
+				"classes": "Bard, Cleric, Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You touch a vehicle. At the start of each of your turns, the vehicle regains a number of Hit Points equal to twice your spellcasting modifier. A vehicle must have 1 HP or more to be affected.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Reinforce Hull",
+				"level": 2,
+				"school": "A",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Reinforce Hull",
+								"desc": "Damage threshold +{spell}",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "A vehicle you touch has its damage threshold increased by your spellcasting ability modifier ({spell}) for the duration. A vehicle with no damage threshold can't be targeted by this spell."
+					}
+				],
+				"classes": "Cleric, Druid, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "an iron nail"
+				},
+				"duration": "1 hour",
+				"ritual": true,
+				"description": "A vehicle you touch has its damage threshold increased by your spellcasting ability modifier for the duration. A vehicle with no damage threshold can't be targeted by this spell.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Repair Hull",
+				"level": 3,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "damage",
+								"damage": "-4d12+{spell}[heal]",
+								"higher": {
+									"4": "-1d12[heal]",
+									"5": "-2d12[heal]",
+									"6": "-3d12[heal]",
+									"7": "-4d12[heal]",
+									"8": "-5d12[heal]",
+									"9": "-6d12[heal]"
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "A vehicle you touch regains a number of Hit Points equal to 4d12 plus your spellcasting ability modifier. The target vehicle must have 1 HP or more to be affected."
+					}
+				],
+				"classes": "Druid, Ranger, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "iron nails"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "A vehicle you touch regains a number of Hit Points equal to 4d12 plus your spellcasting ability modifier. The target vehicle must have 1 HP or more to be affected.",
+				"higherlevels": "The damage increases by 1d12 for each spell level above 3rd.",
+				"concentration": false
+			},
+			{
+				"name": "Sailor's Shanty",
+				"level": 2,
+				"school": "E",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Sailor's Shanty",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch a vehicle. The crew of the vehicle has Advantage on d20 Tests to control or operate the vehicle."
+					}
+				],
+				"classes": "Bard",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "4 hours",
+				"ritual": false,
+				"description": "You touch a vehicle. The crew of the vehicle has Advantage on d20 Tests to control or operate the vehicle.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Shared Expertise",
+				"level": 3,
+				"school": "T",
+				"automation": [
+					{
+						"type": "text",
+						"text": "For the duration, you radiate an aura in a 30-foot Emanation. Choose up to 2 skills that you have Expertise in. If you have no Expertise in a skill, this spell has no effect.\n\nWhile in the area, allied creatures are treated as having Proficiency in the chosen skills. If an ally already has Proficiency or Expertise in the skill, they gain no benefit."
+					}
+				],
+				"classes": "Bard, Ranger",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a piece of boot leather"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "For the duration, you radiate an aura in a 30-foot Emanation. Choose up to 2 skills that you have Expertise in. If you have no Expertise in a skill, this spell has no effect.\n\nWhile in the area, allied creatures are treated as having Proficiency in the chosen skills. If an ally already has Proficiency or Expertise in the skill, they gain no benefit.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Shield-Maiden's Favor",
+				"level": 1,
+				"school": "A",
+				"automation": [
+					{
+						"type": "roll",
+						"dice": "1d10 + {spell}",
+						"name": "reduction",
+						"higher": {
+							"2": "1d10",
+							"3": "2d10",
+							"4": "3d10",
+							"5": "4d10",
+							"6": "5d10",
+							"7": "6d10",
+							"8": "7d10",
+							"9": "8d10"
+						},
+						"displayName": "Damage Reduction"
+					},
+					{
+						"type": "text",
+						"text": "A spiritual echo of a Valhallan shield-maiden appears and interposes herself between the triggering attack and its target, then the shieldmaiden vanishes. The triggering attack's damage is reduced by 1d10 plus your spellcasting modifier."
+					}
+				],
+				"classes": "Bard, Cleric, Paladin, Ranger",
+				"subclasses": "",
+				"casttime": "Reaction, which you take when you or an ally takes damage",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "A spiritual echo of a Valhallan shield-maiden appears and interposes herself between the triggering attack and its target, then the shieldmaiden vanishes. The triggering attack's damage is reduced by 1d10 plus your spellcasting modifier.",
+				"higherlevels": "The damage reduction increases by 1d10 for each spell level above 1st.",
+				"concentration": false
+			},
+			{
+				"name": "Sif's Grace",
+				"level": 3,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Sif's Grace",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You grant a measure of Sif's speed and sure-footedness to a creature within reach. Until the spell ends, the target's Speed doubles, and creatures that make Opportunity Attacks against the target have Disadvantage on their attack rolls. If the target moves on its turn, it has Advantage on Dexterity (Acrobatics) checks.\n\nIf the target is subject to an effect that requires it to make a Dexterity save, it can choose to automatically succeed. That ends this spell for it."
+					}
+				],
+				"classes": "Bard, Cleric, Paladin, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": "two silver beads of equal weight"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You grant a measure of Sif's speed and sure-footedness to a creature within reach. Until the spell ends, the target's Speed doubles, and creatures that make Opportunity Attacks against the target have Disadvantage on their attack rolls. If the target moves on its turn, it has Advantage on Dexterity (Acrobatics) checks.\n\nIf the target is subject to an effect that requires it to make a Dexterity save, it can choose to automatically succeed. That ends this spell for it.",
+				"higherlevels": "You can target one additional creature for each spell slot level above 3rd.",
+				"concentration": true
+			},
+			{
+				"name": "Skaldic Scolding",
+				"level": 4,
+				"school": "E",
+				"automation": [
+					{
+						"type": "roll",
+						"dice": "4d10[psychic]",
+						"name": "damage",
+						"higher": {
+							"5": "1d10[psychic]",
+							"6": "2d10[psychic]",
+							"7": "3d10[psychic]",
+							"8": "4d10[psychic]",
+							"9": "5d10[psychic]"
+						}
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "cha",
+								"fail": [
+									{
+										"type": "damage",
+										"damage": "{damage}"
+									},
+									{
+										"type": "condition",
+										"condition": "lastSaveRollTotal <= spell_dc - 5",
+										"onTrue": [
+											{
+												"type": "ieffect2",
+												"name": "Stunned",
+												"duration": "1",
+												"tick_on_caster": true
+											}
+										],
+										"onFalse": [
+											{
+												"type": "ieffect2",
+												"name": "Incapacitated",
+												"duration": "1",
+												"tick_on_caster": true
+											}
+										]
+									}
+								],
+								"success": [
+									{
+										"type": "damage",
+										"damage": "({damage})/2"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "The creature that damaged you is bombarded with a barrage of scathing insults and must make a Charisma saving throw. On a failed save, the creature takes 4d10 Psychic damage and has the Incapacitated condition until the start of your next turn. If the creature fails the save by 5 or more, it has the Stunned condition instead. On a successful save, the creature takes half as much damage and doesn't have the Incapacitated condition."
+					}
+				],
+				"classes": "Bard",
+				"subclasses": "",
+				"casttime": "Reaction, which you take in response to taking damage from a creature that you can see within 30 feet of yourself",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "The creature that damaged you is bombarded with a barrage of scathing insults and must make a Charisma saving throw. On a failed save, the creature takes 4d10 Psychic damage and has the Incapacitated condition until the start of your next turn. If the creature fails the save by 5 or more, it has the Stunned condition instead. On a successful save, the creature takes half as much damage and doesn't have the Incapacitated condition.",
+				"higherlevels": "The damage increases by 1d10 for each spell level above 4th.",
+				"concentration": false
+			},
+			{
+				"name": "Song of the Shield Wall",
+				"level": 4,
+				"school": "A",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Song of the Shield Wall",
+								"effects": {
+									"ac_bonus": "2 + {int(spell_level >= 6)} + {int(spell_level >= 8)}"
+								},
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You begin a chant that is magically accompanied by the clanging sound of hammers against iron. Glowing, spectral, circular shields appear before a number of creatures equal to your spellcasting ability modifier who are within 30 feet of you. Each creature gains a +2 bonus to their AC."
+					}
+				],
+				"classes": "Bard, Cleric, Paladin",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You begin a chant that is magically accompanied by the clanging sound of hammers against iron. Glowing, spectral, circular shields appear before a number of creatures equal to your spellcasting ability modifier who are within 30 feet of you. Each creature gains a +2 bonus to their AC.",
+				"higherlevels": "If you cast this spell with a 6th level spell slot, the bonus to AC increased to +3, and if you use an 8th level spell slot, it increases to +4.",
+				"concentration": true
+			},
+			{
+				"name": "Speechmaster's Rune",
+				"level": 1,
+				"school": "V",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You place a magical effect into the stone used as the spell's material component, creating a visible rune etched into the stone. Any creature holding the stone has Advantage on Charisma checks."
+					}
+				],
+				"classes": "Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Bonus action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a Tiny stone"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You place a magical effect into the stone used as the spell's material component, creating a visible rune etched into the stone. Any creature holding the stone has Advantage on Charisma checks.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Storm Maiden's Edge",
+				"level": 4,
+				"school": "V",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Storm Maiden's Edge",
+								"duration": "10",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Storm Maiden's Edge",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "2d8[lightning]",
+															"higher": {
+																"5": "1d8[lightning]",
+																"6": "1d8[lightning]",
+																"7": "2d8[lightning]",
+																"8": "2d8[lightning]",
+																"9": "3d8[lightning]"
+															}
+														},
+														{
+															"type": "save",
+															"stat": "str",
+															"fail": [
+																{
+																	"type": "condition",
+																	"condition": "lastSaveRollTotal <= spell_dc - 5",
+																	"onTrue": [
+																		{
+																			"type": "ieffect2",
+																			"name": "Prone",
+																			"effects": {
+																				"attack_advantage": "-1"
+																			},
+																			"buttons": [
+																				{
+																					"automation": [
+																						{
+																							"type": "remove_ieffect"
+																						}
+																					],
+																					"label": "Stand Up",
+																					"verb": "stands up"
+																				}
+																			],
+																			"desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition"
+																		}
+																	],
+																	"onFalse": []
+																}
+															],
+															"success": []
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										},
+										"defaultDC": "spell_dc"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You touch a weapon and imbue it with the power of the storm. Until the spell ends, the chosen weapon deals an extra 2d8 Lightning damage on a hit.\n\nA creature hit by the weapon must make a Strength saving throw against your Spell Save DC. On a failed save, the target is pushed back 10 feet. If the target fails the Strength save by 5 or more, it has the Prone condition."
+					}
+				],
+				"classes": "Paladin, Ranger",
+				"subclasses": "",
+				"casttime": "Bonus action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You touch a weapon and imbue it with the power of the storm. Until the spell ends, the chosen weapon deals an extra 2d8 Lightning damage on a hit.\n\nA creature hit by the weapon must make a Strength saving throw against your Spell Save DC. On a failed save, the target is pushed back 10 feet. If the target fails the Strength save by 5 or more, it has the Prone condition.",
+				"higherlevels": "The amount of extra Lightning damage dealt by the weapon increases by 1d8 for every two spell slot levels above 3rd.",
+				"concentration": false
+			},
+			{
+				"name": "Summon Leviathan Avatar",
+				"level": 7,
+				"school": "C",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You call forth the spirit of the mythical leviathan. It manifests in an unoccupied space that you can see within range and uses the Leviathan Spirit stat block. The space you choose must be filled with enough water to contain the size of the leviathan, otherwise the spell ends immediately. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe leviathan is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger."
+					}
+				],
+				"classes": "Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "120 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a drop of seawater"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You call forth the spirit of the mythical leviathan. It manifests in an unoccupied space that you can see within range and uses the Leviathan Spirit stat block. The space you choose must be filled with enough water to contain the size of the leviathan, otherwise the spell ends immediately. The creature disappears when it drops to 0 Hit Points or when the spell ends.\n\nThe leviathan is an ally to you and your allies. In combat, the creature shares your Initiative count, but it takes its turn immediately after yours. It obeys your verbal commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger.",
+				"higherlevels": "Use the spell slot's level for the spell's level in the stat block.",
+				"concentration": true
+			},
+			{
+				"name": "Sun Rune",
+				"level": 6,
+				"school": "V",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You place a magical effect into the stone used as the spell's material component, creating a visible rune etched into the stone. You can only have one Sun Rune spell active at a time.\n\nOnce while the spell lasts, any creature holding the stone may use an Action to invoke the rune's power and throw it at a target up to 60 feet away. It stops early if it impacts against a solid surface. When the stone lands or impacts, the rune triggers.\n\nWhen the rune triggers, the blazing heat of the sun flashes in a 30-foot-radius Sphere centered on the stone. Each creature in the Sphere makes a Constitution saving throw. On a failed save, a creature takes 4d6 Fire damage and 4d6 Radiant damage, or half as much on a successful one.\n\nFlammable objects in the Sphere that aren't being worn or carried start burning. Ice or snow within the Sphere vaporizes into a fog that fills the Sphere, making it Heavily Obscured for 1 minute or until a strong wind (such as one created by the Gust of Wind spell) disperses it.\n\nAfter activating the rune's power, the creature cannot activate another Sun Rune again until after a Long Rest."
+					},
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Sun Rune",
+								"duration": "4200",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Sun Rune",
+											"automation": [
+												{
+													"type": "roll",
+													"dice": "4d6[fire] + 4d6[radiant]",
+													"name": "damage"
+												},
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "con",
+															"fail": [
+																{
+																	"type": "damage",
+																	"damage": "{damage}"
+																}
+															],
+															"success": [
+																{
+																	"type": "damage",
+																	"damage": "({damage})/2"
+																}
+															]
+														}
+													]
+												},
+												{
+													"type": "remove_ieffect"
+												}
+											],
+											"verb": "activates",
+											"activation_type": 1
+										},
+										"defaultDC": "spell_dc"
+									}
+								]
+							}
+						]
+					}
+				],
+				"classes": "Cleric, Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "1 minute",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a Tiny stone"
+				},
+				"duration": "8 hours",
+				"ritual": false,
+				"description": "You place a magical effect into the stone used as the spell's material component, creating a visible rune etched into the stone. You can only have one Sun Rune spell active at a time.\n\nOnce while the spell lasts, any creature holding the stone may use an Action to invoke the rune's power and throw it at a target up to 60 feet away. It stops early if it impacts against a solid surface. When the stone lands or impacts, the rune triggers.\n\nWhen the rune triggers, the blazing heat of the sun flashes in a 30-foot-radius Sphere centered on the stone. Each creature in the Sphere makes a Constitution saving throw. On a failed save, a creature takes 4d6 Fire damage and 4d6 Radiant damage, or half as much on a successful one.\n\nFlammable objects in the Sphere that aren't being worn or carried start burning. Ice or snow within the Sphere vaporizes into a fog that fills the Sphere, making it Heavily Obscured for 1 minute or until a strong wind (such as one created by the Gust of Wind spell) disperses it.\n\nAfter activating the rune's power, the creature cannot activate another Sun Rune again until after a Long Rest.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Talons of the Eagle",
+				"level": 1,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Talons of the Eagle Actions",
+								"effects": {
+									"save_adv": [
+										"dex"
+									],
+									"check_adv": [
+										"dexterity"
+									]
+								},
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Talons of the Eagle",
+											"automation": [
+												{
+													"type": "target",
+													"target": "each",
+													"effects": [
+														{
+															"type": "attack",
+															"hit": [
+																{
+																	"type": "damage",
+																	"damage": "1d8 + {spell}[slashing]",
+																	"higher": {
+																		"2": "",
+																		"3": "1d8[slashing]",
+																		"4": "1d8[slashing]",
+																		"5": "2d8[slashing]",
+																		"6": "2d8[slashing]",
+																		"7": "3d8[slashing]",
+																		"8": "3d8[slashing]",
+																		"9": "4d8[slashing]"
+																	}
+																}
+															],
+															"miss": []
+														}
+													]
+												}
+											],
+											"activation_type": 1
+										},
+										"defaultCastingMod": "spell"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You imbue yourself with the power of the eagle. While the spell lasts, you have Advantage on Dexterity checks and Dexterity saves.\n\nAs a Magic action, you can briefly transform your hands into a set of talons, then move up to your Speed and make a melee talon attack. On a hit, the target takes Slashing damage equal to 1d8 plus your spellcasting ability modifier."
+					}
+				],
+				"classes": "Druid",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "an eagle feather"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You imbue yourself with the power of the eagle. While the spell lasts, you have Advantage on Dexterity checks and Dexterity saves.\n\nAs a Magic action, you can briefly transform your hands into a set of talons, then move up to your Speed and make a melee talon attack. On a hit, the target takes Slashing damage equal to 1d8 plus your spellcasting ability modifier.",
+				"higherlevels": "The damage increases by 1d8 for every two spell slot levels above 1st.",
+				"concentration": true
+			},
+			{
+				"name": "Thought Rune",
+				"level": 2,
+				"school": "V",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Thought Rune",
+								"duration": "10",
+								"effects": {
+									"save_adv": [
+										"int",
+										"wis"
+									],
+									"check_adv": [
+										"intelligence",
+										"wisdom"
+									]
+								}
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You place a magical effect into the stone used as the spell's material component, creating a visible rune etched into the stone. A creature holding the stone has Advantage on Intelligence and Wisdom checks and on Intelligence and Wisdom saving throws."
+					}
+				],
+				"classes": "Bard, Cleric, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Bonus action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a Tiny stone"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You place a magical effect into the stone used as the spell's material component, creating a visible rune etched into the stone. A creature holding the stone has Advantage on Intelligence and Wisdom checks and on Intelligence and Wisdom saving throws.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Trickster's Bluff",
+				"level": 1,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Trickster's Bluff",
+								"duration": "600",
+								"effects": {
+									"check_adv": [
+										"deception"
+									]
+								},
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Trickster's Bluff",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "damage",
+															"damage": "1d4[psychic]"
+														},
+														{
+															"type": "ieffect2",
+															"name": "Trickster's Bluff",
+															"duration": "1",
+															"effects": {
+																"attack_advantage": "-1"
+															},
+															"tick_on_caster": true
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										}
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You are graced with a measure of Loki's silver tongue. You have Advantage on Charisma (Deception) checks. If you fail such a check, you can choose to deal 1d4 Psychic damage to the creature you failed to deceive, and that creature has Disadvantage on attack rolls until the beginning of your next turn."
+					}
+				],
+				"classes": "Bard, Cleric, Paladin, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": "the petrified tongue of a serpent"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You are graced with a measure of Loki's silver tongue. You have Advantage on Charisma (Deception) checks. If you fail such a check, you can choose to deal 1d4 Psychic damage to the creature you failed to deceive, and that creature has Disadvantage on attack rolls until the beginning of your next turn.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Trollblood Infusion",
+				"level": 3,
+				"school": "T",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Trollblood Infusion",
+								"buttons": [
+									{
+										"automation": [
+											{
+												"type": "target",
+												"target": "self",
+												"effects": [
+													{
+														"type": "damage",
+														"damage": "-5[heal]"
+													}
+												]
+											}
+										],
+										"label": "Trollblood",
+										"style": "3"
+									}
+								],
+								"desc": "Regains 5 Hit Points at the start of each of its turns, if it has at least 1 Hit Point, automatically succeeds on Death Saving Throws. If the creature takes Acid or Fire damage, this effect does not function at the start of its next turn.",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "A creature you touch is magically infused with the regenerative properties of troll blood. For the duration of the spell, the target regains 5 Hit Points at the start of each of its turns, if it has at least 1 Hit Point, and automatically succeeds on Death Saving Throws. If the creature takes Acid or Fire damage, this effect does not function at the start of its next turn."
+					}
+				],
+				"classes": "Bard, Cleric, Druid, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Action",
+				"range": "Touch",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a drop of troll blood"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "A creature you touch is magically infused with the regenerative properties of troll blood. For the duration of the spell, the target regains 5 Hit Points at the start of each of its turns, if it has at least 1 Hit Point, and automatically succeeds on Death Saving Throws. If the creature takes Acid or Fire damage, this effect does not function at the start of its next turn.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Truth's Blade",
+				"level": 3,
+				"school": "D",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Truth's Blade",
+										"duration": "100",
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "damage",
+																"damage": "4d8[psychic]",
+																"higher": {
+																	"4": "1d8[psychic]",
+																	"5": "2d8[psychic]",
+																	"6": "3d8[psychic]",
+																	"7": "4d8[psychic]",
+																	"8": "5d8[psychic]",
+																	"9": "6d8[psychic]"
+																}
+															}
+														]
+													}
+												],
+												"label": "Lie",
+												"verb": "tells",
+												"style": "4"
+											}
+										]
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You punish one who would speak falsely to you. The creature must make a Wisdom saving throw. If it fails, for the duration, it takes 4d8 Psychic damage whenever it lies."
+					}
+				],
+				"classes": "Cleric, Paladin",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "A silver pin, which is not consumed"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You punish one who would speak falsely to you. The creature must make a Wisdom saving throw. If it fails, for the duration, it takes 4d8 Psychic damage whenever it lies.",
+				"higherlevels": "The amount of Psychic damage increases by 1d8 for each spell slot level above 3rd.",
+				"concentration": false
+			},
+			{
+				"name": "Valhalla's Cohort",
+				"level": 4,
+				"school": "C",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You conjure warrior spirits from Valhalla, the hall of the honored dead. The spirits appear as a Huge cohort of spectral, intangible warriors in an unoccupied space you can see within range. The spirits brandish spears, axes, and blades, striking at anyone nearby. The cohort lasts for the duration, and you choose the spirits' appearance (such as their species and any insignias worn).\n\nYou can also move the cohort 30 feet as a Bonus Action on your subsequent turns.\n\nIf the cohort ends its move within 5 feet of a creature, or if a creature moves within 5 feet of the cohort, you can make a melee spell attack against that creature. On a hit, the target takes Force damage equal to 2d10 plus your spellcasting ability modifier. A creature can be attacked in this way only once per turn."
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Valhalla's Cohort",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Move cohort",
+											"automation": [
+												{
+													"type": "text",
+													"text": "You can move the cohort 30 feet as a Bonus Action on your turn."
+												}
+											],
+											"verb": "uses",
+											"proper": true,
+											"activation_type": 3
+										}
+									},
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Valhalla's Cohort",
+											"automation": [
+												{
+													"type": "target",
+													"target": "each",
+													"effects": [
+														{
+															"type": "attack",
+															"hit": [
+																{
+																	"type": "damage",
+																	"damage": "2d10+{spell}[force]",
+																	"higher": {
+																		"5": "1d10[force]",
+																		"6": "2d10[force]",
+																		"7": "3d10[force]",
+																		"8": "4d10[force]",
+																		"9": "5d10[force]"
+																	}
+																}
+															],
+															"miss": []
+														}
+													]
+												}
+											],
+											"proper": true,
+											"activation_type": 2
+										},
+										"defaultAttackBonus": "spell_attack_bonus",
+										"defaultCastingMod": "spell"
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					}
+				],
+				"classes": "Bard, Cleric, Paladin",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You conjure warrior spirits from Valhalla, the hall of the honored dead. The spirits appear as a Huge cohort of spectral, intangible warriors in an unoccupied space you can see within range. The spirits brandish spears, axes, and blades, striking at anyone nearby. The cohort lasts for the duration, and you choose the spirits' appearance (such as their species and any insignias worn).\n\nYou can also move the cohort 30 feet as a Bonus Action on your subsequent turns.\n\nIf the cohort ends its move within 5 feet of a creature, or if a creature moves within 5 feet of the cohort, you can make a melee spell attack against that creature. On a hit, the target takes Force damage equal to 2d10 plus your spellcasting ability modifier. A creature can be attacked in this way only once per turn.",
+				"higherlevels": "The damage increases by 1d10 for each spell slot level above 4th.",
+				"concentration": true
+			},
+			{
+				"name": "Valkyrie's Guidance",
+				"level": 3,
+				"school": "D",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Valkyrie's Guidance",
+								"duration": "10",
+								"desc": "{caster.name} has Advantage on melee attack rolls against and Intelligence check to recall lore about this target."
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You consult the Valkyries and ask them to guide your hand to glory in Valhalla. Choose a creature you can see. For the duration of the spell, you gain Advantage on melee attack rolls against that creature and Intelligence checks to recall lore about it. The spell ends immediately if you don't attack the creature on your turn."
+					}
+				],
+				"classes": "Cleric, Paladin",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a polished blue stone"
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You consult the Valkyries and ask them to guide your hand to glory in Valhalla. Choose a creature you can see. For the duration of the spell, you gain Advantage on melee attack rolls against that creature and Intelligence checks to recall lore about it. The spell ends immediately if you don't attack the creature on your turn.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Valkyrie's Vision",
+				"level": 2,
+				"school": "D",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You see how near to death other creatures are. Until the spell ends, you know the current Hit Point total of each creature you can see within 30 feet of you, and you can see how many levels of Exhaustion it has.\n\nAs a Bonus Action on your turn, you can cause a creature within 30 feet of you that is dying to become Stable. Doing so ends the spell immediately."
+					},
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Valkyrie's Vision Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Valkyrie's Vision",
+											"automation": [
+												{
+													"type": "remove_ieffect",
+													"removeParent": "always"
+												},
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "text",
+															"text": "{target.name} becomes stable!"
+														}
+													]
+												}
+											],
+											"verb": "stablizes with",
+											"proper": true,
+											"activation_type": 3
+										}
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					}
+				],
+				"classes": "Cleric, Paladin, Ranger",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a crystal bead"
+				},
+				"duration": "10 minutes",
+				"ritual": false,
+				"description": "You see how near to death other creatures are. Until the spell ends, you know the current Hit Point total of each creature you can see within 30 feet of you, and you can see how many levels of Exhaustion it has.\n\nAs a Bonus Action on your turn, you can cause a creature within 30 feet of you that is dying to become Stable. Doing so ends the spell immediately.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Wall of Snow",
+				"level": 3,
+				"school": "V",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You create a wall of packed snow on a solid surface within range. You can make the wall up to 50 feet long, 15 feet high and 1 foot thick. Or you can make a 10-foot-radius, hemispherical dome. You can shape the wall in any way you choose so long as it makes one continuous path along the ground. The wall lasts for the duration.\n\nIf the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side).\n\nThe wall is an object that can be damaged and thus breached. It has AC 10 and 10 Hit Points per 10-foot section, and it has Immunity to Cold, Poison, and Psychic damage, and Vulnerability to Fire and Radiant damage. Reducing a 10-foot section of wall to 0 Hit Points destroys it.\n\nCreatures within an undamaged dome have Immunity to the effects of Extreme Cold while the spell lasts.\n\nIf you cast this spell in an area of snowy terrain, it blends seamlessly with the existing snow. If a creature takes a Study action to examine the wall, the creature can differentiate the wall from the surrounding terrain with a successful Intelligence (Investigation) check against your spell save DC."
+					}
+				],
+				"classes": "Druid, Ranger",
+				"subclasses": "",
+				"casttime": "Action",
+				"range": "30 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a freshly packed snowball"
+				},
+				"duration": "10 minutes",
+				"ritual": true,
+				"description": "You create a wall of packed snow on a solid surface within range. You can make the wall up to 50 feet long, 15 feet high and 1 foot thick. Or you can make a 10-foot-radius, hemispherical dome. You can shape the wall in any way you choose so long as it makes one continuous path along the ground. The wall lasts for the duration.\n\nIf the wall cuts through a creature's space when it appears, the creature is pushed to one side of the wall (you choose which side).\n\nThe wall is an object that can be damaged and thus breached. It has AC 10 and 10 Hit Points per 10-foot section, and it has Immunity to Cold, Poison, and Psychic damage, and Vulnerability to Fire and Radiant damage. Reducing a 10-foot section of wall to 0 Hit Points destroys it.\n\nCreatures within an undamaged dome have Immunity to the effects of Extreme Cold while the spell lasts.\n\nIf you cast this spell in an area of snowy terrain, it blends seamlessly with the existing snow. If a creature takes a Study action to examine the wall, the creature can differentiate the wall from the surrounding terrain with a successful Intelligence (Investigation) check against your spell save DC.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Weave Detonation",
+				"level": 3,
+				"school": "D",
+				"automation": [
+					{
+						"type": "target",
+						"target": "all",
+						"effects": [
+							{
+								"type": "save",
+								"stat": "wis",
+								"fail": [
+									{
+										"type": "ieffect2",
+										"name": "Weave Detonation",
+										"duration": "10",
+										"effects": {
+											"attack_advantage": "-1",
+											"save_dis": [
+												"all"
+											],
+											"check_dis": [
+												"all"
+											]
+										},
+										"buttons": [
+											{
+												"automation": [
+													{
+														"type": "target",
+														"target": "self",
+														"effects": [
+															{
+																"type": "save",
+																"stat": "wis",
+																"fail": [],
+																"success": [
+																	{
+																		"type": "remove_ieffect"
+																	}
+																]
+															}
+														]
+													}
+												],
+												"label": "Resist Weave Detonation",
+												"style": "3",
+												"defaultDC": "spell_dc"
+											}
+										]
+									}
+								],
+								"success": []
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "An invisible, soundless burst of fate erupts at a point you choose. Each creature in a 20-foot-radius Sphere centered on that point makes a Wisdom saving throw. On a failed save, a creature has Disadvantage on all D20 Tests for 1 minute.\n\nA creature can repeat the Wisdom saving throw at the end of each of its turns, ending the spell on a success."
+					}
+				],
+				"classes": "Cleric, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "60 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "a short piece of thread"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "An invisible, soundless burst of fate erupts at a point you choose. Each creature in a 20-foot-radius Sphere centered on that point makes a Wisdom saving throw. On a failed save, a creature has Disadvantage on all D20 Tests for 1 minute.\n\nA creature can repeat the Wisdom saving throw at the end of each of its turns, ending the spell on a success.",
+				"higherlevels": "For each spell slot level above 3rd, you can exclude up to five creatures within the radius from the spell's effects.",
+				"concentration": false
+			},
+			{
+				"name": "Whiteout",
+				"level": 5,
+				"school": "C",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Whiteout Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Whiteout",
+											"automation": [
+												{
+													"type": "target",
+													"target": "all",
+													"effects": [
+														{
+															"type": "save",
+															"stat": "con",
+															"fail": [
+																{
+																	"type": "ieffect2",
+																	"name": "Exhaustion",
+																	"stacking": true,
+																	"parent": "whiteout"
+																}
+															],
+															"success": []
+														}
+													]
+												}
+											],
+											"activation_type": 2
+										}
+									}
+								],
+								"save_as": "whiteout",
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You must be outdoors to cast this spell, and it ends early if you go indoors.\n\nWhen you cast this spell, you create a 20-foot-radius Sphere of heavy fog and flurrying snow centered on you. The Sphere is Heavily Obscured and the terrain within it is Difficult Terrain. Any creature that begins its turn in the Sphere or enters the Sphere on its turn must succeed on a Constitution saving throw or receive 1 Exhaustion level. Creatures that have Resistance or Immunity to Cold damage automatically succeed on this save.\n\nWhen you cast the spell, you may designate a number of creatures equal to your spellcasting ability modifier (`{spell}`). These creatures do not receive levels of Exhaustion from the spell.\n\nWhen the spell ends, all snow created by it disappears instantly and the Exhaustion levels end."
+					}
+				],
+				"classes": "Druid, Sorcerer, Wizard",
+				"subclasses": "Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Action",
+				"range": "90 feet",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": ""
+				},
+				"duration": "1 minute",
+				"ritual": false,
+				"description": "You must be outdoors to cast this spell, and it ends early if you go indoors.\n\nWhen you cast this spell, you create a 20-foot-radius Sphere of heavy fog and flurrying snow centered on you. The Sphere is Heavily Obscured and the terrain within it is Difficult Terrain. Any creature that begins its turn in the Sphere or enters the Sphere on its turn must succeed on a Constitution saving throw or receive 1 Exhaustion level. Creatures that have Resistance or Immunity to Cold damage automatically succeed on this save.\n\nWhen you cast the spell, you may designate a number of creatures equal to your spellcasting ability modifier. These creatures do not receive levels of Exhaustion from the spell.\n\nWhen the spell ends, all snow created by it disappears instantly and the Exhaustion levels end.",
+				"higherlevels": "",
+				"concentration": true
+			},
+			{
+				"name": "Wotan's Retribution",
+				"level": 2,
+				"school": "C",
+				"automation": [
+					{
+						"type": "text",
+						"text": "You teleport directly behind the creature that triggered this Reaction and make a melee attack against it with a weapon you are wielding. You have Advantage on your attack roll. On a hit, the creature takes the damage from your attack as well as an amount of damage equal to the damage it dealt to you when it triggered this Reaction.\n\nUse `-d <amount> adv` to add extra damage to your attack."
+					}
+				],
+				"classes": "Bard, Cleric, Sorcerer, Warlock, Wizard",
+				"subclasses": "Hand of Dread Pugilist, Occultist Monster Hunter, Sanguine Thief Rogue, Spellslinger Gunslinger, Arcane Hand Monk, Arcane Hand Monk",
+				"casttime": "Reaction, which you take when a creature scores a Critical Hit against you",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": false,
+					"material": "a splinter of iron"
+				},
+				"duration": "Instantaneous",
+				"ritual": false,
+				"description": "You teleport directly behind the creature that triggered this Reaction and make a melee attack against it with a weapon you are wielding. You have Advantage on your attack roll. On a hit, the creature takes the damage from your attack as well as an amount of damage equal to the damage it dealt to you when it triggered this Reaction.\n\nUse `-d <amount> adv` to add extra damage to your attack.",
+				"higherlevels": "",
+				"concentration": false
+			},
+			{
+				"name": "Wyrd Sight",
+				"level": 9,
+				"school": "D",
+				"automation": [
+					{
+						"type": "target",
+						"target": "self",
+						"effects": [
+							{
+								"type": "ieffect2",
+								"name": "Wyrd Sight Actions",
+								"attacks": [
+									{
+										"attack": {
+											"_v": 2,
+											"name": "Wyrd Sight",
+											"automation": [
+												{
+													"type": "roll",
+													"dice": "1d12",
+													"name": "wyrd_sight",
+													"displayName": "Wyrd Sight"
+												}
+											],
+											"verb": "uses",
+											"proper": true,
+											"activation_type": 2
+										}
+									}
+								],
+								"parent": "ieffect"
+							}
+						]
+					},
+					{
+						"type": "text",
+						"text": "You manipulate the threads of luck and fate to work in your favor. No more than once per turn, you can roll 1d12 and add or subtract it from a d20 roll made by a creature you can see."
+					}
+				],
+				"classes": "Cleric, Druid, Warlock",
+				"subclasses": "Hand of Dread Pugilist",
+				"casttime": "Action",
+				"range": "Self",
+				"components": {
+					"verbal": true,
+					"somatic": true,
+					"material": "A hag's eye"
+				},
+				"duration": "1 hour",
+				"ritual": false,
+				"description": "You manipulate the threads of luck and fate to work in your favor. No more than once per turn, you can roll 1d12 and add or subtract it from a d20 roll made by a creature you can see.",
+				"higherlevels": "",
+				"concentration": true
+			}
+		]
+	}
+}

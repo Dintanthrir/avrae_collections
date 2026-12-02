@@ -4,6 +4,61 @@
   "school": "A",
   "automation": [
     {
+      "type": "target",
+      "target": "self",
+      "effects": [
+        {
+          "type": "ieffect2",
+          "name": "Melody of Sheltered Rest Actions",
+          "effects": {
+            "check_adv": [
+              "perception"
+            ]
+          },
+          "attacks": [
+            {
+              "attack": {
+                "_v": 2,
+                "name": "Spread Melody of Sheltered Rest",
+                "automation": [
+                  {
+                    "type": "target",
+                    "target": "all",
+                    "effects": [
+                      {
+                        "type": "ieffect2",
+                        "name": "Melody of Sheltered Rest",
+                        "effects": {
+                          "check_adv": [
+                            "perception"
+                          ]
+                        },
+                        "buttons": [
+                          {
+                            "automation": [
+                              {
+                                "type": "remove_ieffect"
+                              }
+                            ],
+                            "label": "Leave Melody of Sheltered Rest",
+                            "style": "2"
+                          }
+                        ],
+                        "parent": "ieffect"
+                      }
+                    ]
+                  }
+                ],
+                "verb": "uses",
+                "activation_type": 2
+              }
+            }
+          ],
+          "parent": "ieffect"
+        }
+      ]
+    },
+    {
       "type": "text",
       "text": "You sing or hum an upbeat melody. For the duration, an aura radiates from you in a 30-foot Emanation. A creature within the aura (including you) can extend the duration for another 2 hours, as long as it continues singing. This can repeat for as long as a creature within the aura continues singing. While in the aura, creatures have Advantage on Perception checks and cannot be Surprised."
     }
