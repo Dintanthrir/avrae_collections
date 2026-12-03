@@ -71,6 +71,11 @@
           "stacking": true
         }
       ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 19, each creature within 120 feet of the dragon. *Failure:* Target gains a level of exhaustion. If a target\u2019s saving throw is successful or the effect ends for it, the target is immune to this dragon\u2019s Noxious Floral Presence for the next 24 hours.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

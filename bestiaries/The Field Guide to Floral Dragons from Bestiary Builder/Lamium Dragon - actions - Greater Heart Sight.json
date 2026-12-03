@@ -40,6 +40,11 @@
           "condition": "target.creature_type and 'celestial' in target.creature_type or 'fiend' in target.creature_type or 'undead' in target.creature_type"
         }
       ]
+    },
+    {
+      "text": "*Charisma Saving Throw:* DC 16, one creature in range of its blindsight. *Failure:* The dragon magically learns the target\u2019s current emotional state and its alignment. *Success:* Emotional state only. Celestials, fiends, and undead automatically fail this saving throw.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

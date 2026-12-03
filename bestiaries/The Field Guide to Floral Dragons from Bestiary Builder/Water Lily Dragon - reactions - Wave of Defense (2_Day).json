@@ -9,7 +9,13 @@
         {
           "dc": "14",
           "adv": 0,
-          "fail": [],
+          "fail": [
+            {
+              "text": "Pushed 15 feet away from the dragon.",
+              "type": "text",
+              "title": ""
+            }
+          ],
           "stat": "str",
           "type": "save",
           "success": []

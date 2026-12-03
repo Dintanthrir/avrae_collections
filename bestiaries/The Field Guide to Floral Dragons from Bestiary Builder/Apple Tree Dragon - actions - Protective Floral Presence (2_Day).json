@@ -18,6 +18,11 @@
           "duration": "10"
         }
       ]
+    },
+    {
+      "text": "The dragon extends a protective force over any number of creatures of its choice it is aware of within 300 feet, not including itself. Targets gain resistance to the dragon\u2019s choice of either fire, cold, lightning, necrotic, poison, psychic, or thunder damage. Additionally, whenever a target regains hit points from spells or potions, it regains the highest number possible for each die rolled. These effects last for 1 minute or until the dragon is incapacitated.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

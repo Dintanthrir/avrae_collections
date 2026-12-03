@@ -14,52 +14,46 @@
               "overheal": false
             },
             {
-              "type": "target",
-              "target": "each",
-              "effects": [
+              "dc": "15",
+              "adv": 0,
+              "fail": [
                 {
-                  "dc": "15",
-                  "adv": 0,
-                  "fail": [
+                  "desc": "1d8 poison damage at the start of each of its turns until you or another creature use an action to wipe the poison away.",
+                  "name": "Poisoned Bite",
+                  "type": "ieffect2",
+                  "buttons": [
                     {
-                      "desc": "1d8 poison damage at the start of each of its turns until you or another creature use an action to wipe the poison away.",
-                      "name": "Poisoned Bite",
-                      "type": "ieffect2",
-                      "buttons": [
+                      "label": "Poisoned Bite",
+                      "style": "4",
+                      "automation": [
                         {
-                          "label": "Poisoned Bite",
-                          "style": "4",
-                          "automation": [
+                          "type": "target",
+                          "target": "self",
+                          "effects": [
                             {
-                              "type": "target",
-                              "target": "self",
-                              "effects": [
-                                {
-                                  "type": "damage",
-                                  "damage": "1d8[poison]"
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "label": "Wipe Away Poison",
-                          "style": "3",
-                          "automation": [
-                            {
-                              "type": "remove_ieffect"
+                              "type": "damage",
+                              "damage": "1d8[poison]"
                             }
                           ]
                         }
-                      ],
-                      "effects": {}
+                      ]
+                    },
+                    {
+                      "label": "Wipe Away Poison",
+                      "style": "3",
+                      "automation": [
+                        {
+                          "type": "remove_ieffect"
+                        }
+                      ]
                     }
                   ],
-                  "stat": "con",
-                  "type": "save",
-                  "success": []
+                  "effects": {}
                 }
-              ]
+              ],
+              "stat": "con",
+              "type": "save",
+              "success": []
             }
           ],
           "miss": [],

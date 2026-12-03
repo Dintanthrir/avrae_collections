@@ -11,12 +11,18 @@
           "amount": "2d10"
         },
         {
+          "desc": "Can\u2019t be poisoned and can breathe water until temp hp are lost.",
           "name": "Aquatic Floral Presence",
           "type": "ieffect2",
           "effects": {},
           "duration": "10"
         }
       ]
+    },
+    {
+      "text": "Each creature of the dragon\u2019s choice that is within 120 feet of it is cured of the poisoned condition and gains 11 (2d10) temporary hit points that last for 1 minute. As long as these temporary hit points remain, the target can\u2019t be poisoned and can breathe water. Once the effect ends for it, the creature is immune to the dragon\u2019s Floral Presence for the next 24 hours.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

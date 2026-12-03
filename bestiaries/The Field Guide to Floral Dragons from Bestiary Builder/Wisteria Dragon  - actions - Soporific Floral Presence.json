@@ -11,7 +11,7 @@
           "adv": 0,
           "fail": [
             {
-              "desc": "Unconcious.",
+              "desc": "Unconscious until they take damage or someone uses an action to wake them.",
               "name": "Floral Presence",
               "type": "ieffect2",
               "buttons": [
@@ -54,6 +54,11 @@
           ]
         }
       ]
+    },
+    {
+      "text": "*Constitution Saving Throw:* DC 19, each creature of the dragon\u2019s choice within 120 feet. *Failure:* Target has the Unconscious condition for 1 minute. This effect ends for a creature if the creature takes damage or someone uses an action to wake it. If a target\u2019s saving throw is successful, or the effect ends for it, the target is immune to this dragon\u2019s Floral Presence for the next 24 hours.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

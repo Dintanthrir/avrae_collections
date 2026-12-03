@@ -49,6 +49,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "The dragon\u2019s lure glows with an enticing light. *Wisdom Saving Throw:* DC 15, any creatures that can see the lure. A creature that is unaware that the lure is part of the dragon makes this saving throw at disadvantage. *Failure:* the target is charmed by the dragon until it takes damage. A charmed target must move on its turn toward the dragon by the most direct route. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature\u2019s saving throw is successful or the effect ends for it, the creature is immune to the dragon\u2019s Bioluminescent Floral Presence for the next 24 hours.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

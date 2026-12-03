@@ -44,6 +44,11 @@
           ]
         }
       ]
+    },
+    {
+      "text": "The dragon chooses one creature within 15 feet of it that it can see. The target must make a contested Strength (Athletics) check against the dragon\u2019s Strength (Athletics) check. If the dragon wins the contest, the target is pushed back up to 15 feet away from it to an unoccupied space. If the dragon wins the contest by 10 or more, the creature is sent flying and lands prone in the unoccupied space. If the target wins the contest, it can push the dragon up to 15 feet away from it to an unoccupied space.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 9,

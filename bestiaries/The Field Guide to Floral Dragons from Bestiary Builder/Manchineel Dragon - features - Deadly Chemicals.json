@@ -55,6 +55,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "When the dragon takes fire damage, the flames ignite the toxins coating its scales creating a 40-foot-radius sphere of poisonous smoke centered on the dragon that remains until the end of the dragon\u2019s next turn. Each creature in that area must make a DC 25 Constitution saving throw. On a failure, that creature is poisoned and blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,

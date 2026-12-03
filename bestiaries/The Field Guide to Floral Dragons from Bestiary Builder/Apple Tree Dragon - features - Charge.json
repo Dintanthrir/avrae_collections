@@ -7,6 +7,10 @@
       "target": "each",
       "effects": [
         {
+          "type": "damage",
+          "damage": "4d8[bludgeoning]"
+        },
+        {
           "dc": "26",
           "adv": 0,
           "fail": [
@@ -34,6 +38,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "If the dragon moves at least 30 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 18 (4d8) damage. If the target is a creature, it must succeed on a DC 26 Strength saving throw or be knocked prone.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,

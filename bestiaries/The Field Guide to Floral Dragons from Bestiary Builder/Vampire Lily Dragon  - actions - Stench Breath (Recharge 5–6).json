@@ -11,6 +11,7 @@
           "adv": 0,
           "fail": [
             {
+              "desc": "Unconscious. Repeat the saving throw at the end of each of your turns.",
               "name": "Unconscious",
               "type": "ieffect2",
               "buttons": [
@@ -49,6 +50,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "The dragon exhales foul gas. *Constitution Saving Throw:* DC 18, each creature in a 60 foot Cone. *Failure:* target has the Unconscious condition for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save. The effect ends if the creature takes damage.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

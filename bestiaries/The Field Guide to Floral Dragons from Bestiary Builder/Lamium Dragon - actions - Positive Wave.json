@@ -93,6 +93,11 @@
           "stacking": true
         }
       ]
+    },
+    {
+      "text": "The dragon releases a burst of blissful psychic energy. *Wisdom Saving Throw:* DC 19, each creature in a 60-foot Cone. *Failure:* Target has Incapacitated Condition for 10 minutes. This effect ends early for a creature if a target takes damage. An affected creature can repeat its saving throw at the end of each of its turns, ending the effect for itself on a success.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

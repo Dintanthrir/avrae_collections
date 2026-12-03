@@ -19,6 +19,11 @@
           "duration": "1"
         }
       ]
+    },
+    {
+      "text": "The dragon digs its roots into the soil, regaining 27 (6d8) hit points and removing all levels of exhaustion affecting it. Once it uses this ability, the dragon\u2019s speed becomes 0 until the end of its next turn.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 9,

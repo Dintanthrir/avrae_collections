@@ -19,6 +19,7 @@
               "damage": "{damage}"
             },
             {
+              "desc": "Paralyzed until the start of their next turn.",
               "name": "Paralyzed",
               "type": "ieffect2",
               "effects": {},

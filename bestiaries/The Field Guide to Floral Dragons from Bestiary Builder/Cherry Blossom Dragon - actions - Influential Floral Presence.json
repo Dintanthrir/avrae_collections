@@ -109,6 +109,11 @@
           ]
         }
       ]
+    },
+    {
+      "text": "The dragon reaches into the minds of a group of creatures to learn their deepest fears or greatest desires, then creates illusions using what it has learned. *Wisdom Saving Throw:* DC 20, each creature in a 30-foot-radius sphere centered on a point of the dragon\u2019s choice within 200 feet. *Failure:* affected creature has either the Charmed or Frightened condition (the dragon chooses which for the whole group) as it experiences illusions created by the dragon. A creature can repeat its saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature\u2019s saving throw is successful or the effect ends for it, the target is immune to this dragon\u2019s Floral Presence for the next 24 hours.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

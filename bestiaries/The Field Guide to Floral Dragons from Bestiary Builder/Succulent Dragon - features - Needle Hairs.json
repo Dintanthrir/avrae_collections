@@ -7,8 +7,20 @@
       "target": "each",
       "effects": [
         {
-          "type": "damage",
-          "damage": "1d12[piercing]"
+          "type": "condition",
+          "onTrue": [
+            {
+              "type": "damage",
+              "damage": "1d12[irresistible piercing]"
+            }
+          ],
+          "onFalse": [
+            {
+              "type": "damage",
+              "damage": "1d12[piercing]"
+            }
+          ],
+          "condition": "target.resistances.is_resistant('piercing') and not target.resistances.is_immune('piercing')"
         }
       ]
     }

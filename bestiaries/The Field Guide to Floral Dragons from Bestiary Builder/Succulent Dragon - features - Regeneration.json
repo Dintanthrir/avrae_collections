@@ -8,9 +8,14 @@
       "effects": [
         {
           "type": "damage",
-          "damage": "-10[healing]"
+          "damage": "-10[heal]"
         }
       ]
+    },
+    {
+      "text": "The dragon regains 10 Hit Points at the start of its turn. If the dragon takes acid damage, this trait doesn\u2019t function at the start of the dragon\u2019s next turn. The dragon dies only if it starts its turn with 0 Hit Points and doesn\u2019t regenerate.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,

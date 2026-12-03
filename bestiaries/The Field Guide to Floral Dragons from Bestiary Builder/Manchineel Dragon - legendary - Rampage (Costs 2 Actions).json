@@ -19,6 +19,7 @@
               "damage": "{damage}"
             },
             {
+              "desc": "Stunned until the start of {caster.name}'s next turn.",
               "name": "Stunned",
               "type": "ieffect2",
               "effects": {},

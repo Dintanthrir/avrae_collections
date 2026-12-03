@@ -8,9 +8,14 @@
       "effects": [
         {
           "type": "damage",
-          "damage": "-1d4[healing]"
+          "damage": "-1d4[heal]"
         }
       ]
+    },
+    {
+      "text": "Each time the florivore hits a floral dragon or plant with its bite attack, the florivore regains 2 (1d4) hit points.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,

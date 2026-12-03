@@ -41,6 +41,11 @@
           ]
         }
       ]
+    },
+    {
+      "text": "A creature that touches the dragon or hits it with a melee attack while within 5 feet of it takes 2 (1d4) piercing damage and must make a DC 13 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. A creature that fails its save is also paralyzed until the end of its next turn, unless it is immune to the poisoned condition.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,

@@ -8,9 +8,14 @@
       "effects": [
         {
           "type": "damage",
-          "damage": "-(2d6+2)[healing]"
+          "damage": "-(2d6+2)[heal]"
         }
       ]
+    },
+    {
+      "text": "The dragon snacks on a nearby clematis dragon or similar creature, regaining 9 (2d6 + 2) hit points.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 9,

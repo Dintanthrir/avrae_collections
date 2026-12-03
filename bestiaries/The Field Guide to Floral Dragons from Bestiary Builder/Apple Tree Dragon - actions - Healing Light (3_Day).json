@@ -13,9 +13,14 @@
       "effects": [
         {
           "type": "damage",
-          "damage": "-{healing}[healing]"
+          "damage": "-{healing}[heal]"
         }
       ]
+    },
+    {
+      "text": "Light filtering through the dragon\u2019s leaves takes on magical healing power. Each creature within a 20-foot radius of the dragon, including itself, regains 27 (6d8) hit points and is cured of the frightened and poisoned conditions. The dragon can\u2019t use this action in darkness.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

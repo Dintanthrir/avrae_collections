@@ -421,6 +421,11 @@
                     ]
                   }
                 ]
+              },
+              {
+                "text": "A creature that touches the dragon or hits it with a melee attack while within 5 feet of it takes 2 (1d4) piercing damage and must make a DC 13 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. A creature that fails its save is also paralyzed until the end of its next turn, unless it is immune to the poisoned condition.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -2342,9 +2347,14 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-1d4[healing]"
+                    "damage": "-1d4[heal]"
                   }
                 ]
+              },
+              {
+                "text": "Each time the florivore hits a floral dragon or plant with its bite attack, the florivore regains 2 (1d4) hit points.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -3229,6 +3239,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "*Wisdom Saving Throw:* DC 13, Each creature within 60 feet of the dragon that can hear it. *Failure:* The target has the Charmed condition for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -3526,7 +3541,13 @@
                   {
                     "dc": "14",
                     "adv": 0,
-                    "fail": [],
+                    "fail": [
+                      {
+                        "text": "Pushed 15 feet away from the dragon.",
+                        "type": "text",
+                        "title": ""
+                      }
+                    ],
                     "stat": "str",
                     "type": "save",
                     "success": []
@@ -3802,6 +3823,11 @@
                     "damage": "2d6[poison]"
                   }
                 ]
+              },
+              {
+                "text": "A creature that touches the dragon or hits it with a melee attack while within 5 feet of it takes 7 (2d6) Poison damage.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -4145,6 +4171,11 @@
                     "damage": "2d6[poison]"
                   }
                 ]
+              },
+              {
+                "text": "A creature that touches the corrupted dragon or hits it with a melee attack while within 5 feet of it takes 7 (2d6) Poison damage.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -4477,6 +4508,7 @@
                         "damage": "{damage}"
                       },
                       {
+                        "desc": "Deafened, repeat the saving throw at the end of each of your turns.",
                         "name": "Deafened",
                         "type": "ieffect2",
                         "buttons": [
@@ -4498,6 +4530,13 @@
                                     "success": [
                                       {
                                         "type": "remove_ieffect"
+                                      },
+                                      {
+                                        "desc": "Immune to {caster.name}'s Roaring Floral Presence for 24 hours.",
+                                        "name": "Immune to Roaring Floral Presence",
+                                        "type": "ieffect2",
+                                        "effects": {},
+                                        "duration": "14400"
                                       }
                                     ]
                                   }
@@ -4516,6 +4555,13 @@
                       {
                         "type": "damage",
                         "damage": "({damage}) / 2"
+                      },
+                      {
+                        "desc": "Immune to {caster.name}'s Roaring Floral Presence for 24 hours.",
+                        "name": "Immune to Roaring Floral Presence",
+                        "type": "ieffect2",
+                        "effects": {},
+                        "duration": "14400"
                       }
                     ]
                   }
@@ -4864,6 +4910,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "If the dragon moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 7 (2d6) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be pushed up to 10 feet away and knocked prone.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -5264,6 +5315,7 @@
                 "target": "each",
                 "effects": [
                   {
+                    "desc": "AC bonus until start of {caster.name}'s turn.",
                     "name": "Petal Guard",
                     "type": "ieffect2",
                     "effects": {
@@ -5605,6 +5657,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon’s lure glows with an enticing light. *Wisdom Saving Throw:* DC 15, any creatures that can see the lure. A creature that is unaware that the lure is part of the dragon makes this saving throw at disadvantage. *Failure:* the target is charmed by the dragon until it takes damage. A charmed target must move on its turn toward the dragon by the most direct route. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Bioluminescent Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -5634,6 +5691,7 @@
                         "damage": "{damage}"
                       },
                       {
+                        "desc": "Paralyzed until the start of their next turn.",
                         "name": "Paralyzed",
                         "type": "ieffect2",
                         "effects": {},
@@ -5697,9 +5755,14 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-(2d6+2)[healing]"
+                    "damage": "-(2d6+2)[heal]"
                   }
                 ]
+              },
+              {
+                "text": "The dragon snacks on a nearby clematis dragon or similar creature, regaining 9 (2d6 + 2) hit points.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 9
@@ -5918,52 +5981,46 @@
                         "overheal": false
                       },
                       {
-                        "type": "target",
-                        "target": "each",
-                        "effects": [
+                        "dc": "15",
+                        "adv": 0,
+                        "fail": [
                           {
-                            "dc": "15",
-                            "adv": 0,
-                            "fail": [
+                            "desc": "1d8 poison damage at the start of each of its turns until you or another creature use an action to wipe the poison away.",
+                            "name": "Poisoned Bite",
+                            "type": "ieffect2",
+                            "buttons": [
                               {
-                                "desc": "1d8 poison damage at the start of each of its turns until you or another creature use an action to wipe the poison away.",
-                                "name": "Poisoned Bite",
-                                "type": "ieffect2",
-                                "buttons": [
+                                "label": "Poisoned Bite",
+                                "style": "4",
+                                "automation": [
                                   {
-                                    "label": "Poisoned Bite",
-                                    "style": "4",
-                                    "automation": [
+                                    "type": "target",
+                                    "target": "self",
+                                    "effects": [
                                       {
-                                        "type": "target",
-                                        "target": "self",
-                                        "effects": [
-                                          {
-                                            "type": "damage",
-                                            "damage": "1d8[poison]"
-                                          }
-                                        ]
-                                      }
-                                    ]
-                                  },
-                                  {
-                                    "label": "Wipe Away Poison",
-                                    "style": "3",
-                                    "automation": [
-                                      {
-                                        "type": "remove_ieffect"
+                                        "type": "damage",
+                                        "damage": "1d8[poison]"
                                       }
                                     ]
                                   }
-                                ],
-                                "effects": {}
+                                ]
+                              },
+                              {
+                                "label": "Wipe Away Poison",
+                                "style": "3",
+                                "automation": [
+                                  {
+                                    "type": "remove_ieffect"
+                                  }
+                                ]
                               }
                             ],
-                            "stat": "con",
-                            "type": "save",
-                            "success": []
+                            "effects": {}
                           }
-                        ]
+                        ],
+                        "stat": "con",
+                        "type": "save",
+                        "success": []
                       }
                     ],
                     "miss": [],
@@ -6034,6 +6091,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon’s lure glows with an enticing light. *Wisdom Saving Throw:* DC 15, any creatures that can see the lure. A creature that is unaware that the lure is part of the dragon makes this saving throw at disadvantage. *Failure:* the target is charmed by the dragon until it takes damage. A charmed target must move on its turn toward the dragon by the most direct route. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Bioluminescent Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -6063,6 +6125,7 @@
                         "damage": "{damage}"
                       },
                       {
+                        "desc": "Paralyzed until the start of their next turn.",
                         "name": "Paralyzed",
                         "type": "ieffect2",
                         "effects": {},
@@ -6131,9 +6194,14 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-(2d6+2)[healing]"
+                    "damage": "-(2d6+2)[heal]"
                   }
                 ]
+              },
+              {
+                "text": "The dragon’s lure glows with an enticing light. *Wisdom Saving Throw:* DC 15, any creatures that can see the lure. A creature that is unaware that the lure is part of the dragon makes this saving throw at disadvantage. *Failure:* the target is charmed by the dragon until it takes damage. A charmed target must move on its turn toward the dragon by the most direct route. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Bioluminescent Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 9
@@ -6596,6 +6664,7 @@
                   },
                   {
                     "end": true,
+                    "desc": "Metal objects are red hot.",
                     "name": "Heat Breath",
                     "type": "ieffect2",
                     "buttons": [
@@ -6626,6 +6695,7 @@
                                 "type": "save",
                                 "success": [
                                   {
+                                    "desc": "Holding a red hot object.",
                                     "name": "Heated Object",
                                     "type": "ieffect2",
                                     "effects": {
@@ -6672,8 +6742,20 @@
                 "target": "each",
                 "effects": [
                   {
-                    "type": "damage",
-                    "damage": "1d12[piercing]"
+                    "type": "condition",
+                    "onTrue": [
+                      {
+                        "type": "damage",
+                        "damage": "1d12[irresistible piercing]"
+                      }
+                    ],
+                    "onFalse": [
+                      {
+                        "type": "damage",
+                        "damage": "1d12[piercing]"
+                      }
+                    ],
+                    "condition": "target.resistances.is_resistant('piercing') and not target.resistances.is_immune('piercing')"
                   }
                 ]
               }
@@ -6699,9 +6781,14 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-10[healing]"
+                    "damage": "-10[heal]"
                   }
                 ]
+              },
+              {
+                "text": "The dragon regains 10 Hit Points at the start of its turn. If the dragon takes acid damage, this trait doesn’t function at the start of the dragon’s next turn. The dragon dies only if it starts its turn with 0 Hit Points and doesn’t regenerate.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -6763,6 +6850,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon beats its wings. *Dexterity Saving Throw:* DC 18, each creature within 10 feet. *Failure:* 15 (2d6 + 8) Bludgeoning damage and have the Prone condition *Failure or Success:* The dragon flies up to half its flying speed.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 9
@@ -7114,6 +7206,7 @@
                     "adv": 0,
                     "fail": [
                       {
+                        "desc": "Unconscious. Repeat the saving throw at the end of each of your turns.",
                         "name": "Unconscious",
                         "type": "ieffect2",
                         "buttons": [
@@ -7152,6 +7245,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon exhales foul gas. *Constitution Saving Throw:* DC 18, each creature in a 60 foot Cone. *Failure:* target has the Unconscious condition for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself with a successful save. The effect ends if the creature takes damage.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -7516,12 +7614,18 @@
                     "amount": "2d10"
                   },
                   {
+                    "desc": "Can’t be poisoned and can breathe water until temp hp are lost.",
                     "name": "Aquatic Floral Presence",
                     "type": "ieffect2",
                     "effects": {},
                     "duration": "10"
                   }
                 ]
+              },
+              {
+                "text": "Each creature of the dragon’s choice that is within 120 feet of it is cured of the poisoned condition and gains 11 (2d10) temporary hit points that last for 1 minute. As long as these temporary hit points remain, the target can’t be poisoned and can breathe water. Once the effect ends for it, the creature is immune to the dragon’s Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -7572,6 +7676,11 @@
                     "condition": "target.creature_type and 'celestial' in target.creature_type or 'fiend' in target.creature_type or 'undead' in target.creature_type"
                   }
                 ]
+              },
+              {
+                "text": "*Charisma Saving Throw:* DC 16, one creature in range of its blindsight. *Failure:* The dragon magically learns the target’s current emotional state and its alignment. *Success:* Emotional state only. Celestials, fiends, and undead automatically fail this saving throw.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -7780,6 +7889,11 @@
                     "stacking": true
                   }
                 ]
+              },
+              {
+                "text": "The dragon releases a burst of blissful psychic energy. *Wisdom Saving Throw:* DC 19, each creature in a 60-foot Cone. *Failure:* Target has Incapacitated Condition for 10 minutes. This effect ends early for a creature if a target takes damage. An affected creature can repeat its saving throw at the end of each of its turns, ending the effect for itself on a success.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -8202,6 +8316,11 @@
                     "stacking": true
                   }
                 ]
+              },
+              {
+                "text": "*Constitution Saving Throw:* DC 19, each creature within 120 feet of the dragon. *Failure:* Target gains a level of exhaustion. If a target’s saving throw is successful or the effect ends for it, the target is immune to this dragon’s Noxious Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -8279,6 +8398,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "Any creature that starts its turn within 20 feet of the dragon must succeed on a DC 19 Constitution saving throw or be poisoned for 1 minute. An affected creature can repeat its saving throw at the end of each of its turns, ending the effect on a success.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -8652,6 +8776,11 @@
                     ]
                   }
                 ]
+              },
+              {
+                "text": "The dragon reaches into the minds of a group of creatures to learn their deepest fears or greatest desires, then creates illusions using what it has learned. *Wisdom Saving Throw:* DC 20, each creature in a 30-foot-radius sphere centered on a point of the dragon’s choice within 200 feet. *Failure:* affected creature has either the Charmed or Frightened condition (the dragon chooses which for the whole group) as it experiences illusions created by the dragon. A creature can repeat its saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the target is immune to this dragon’s Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -9285,6 +9414,11 @@
                     "damage": "-10[healing]"
                   }
                 ]
+              },
+              {
+                "text": "The dragon regains 10 hit points at the start of its turn. If the dragon takes Cold damage, this trait doesn’t function at the start of the dragon’s next turn. The dragon dies only if it starts its turn with 0 hit points and doesn’t regenerate.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -9776,7 +9910,7 @@
                     "adv": 0,
                     "fail": [
                       {
-                        "desc": "Unconcious.",
+                        "desc": "Unconscious until they take damage or someone uses an action to wake them.",
                         "name": "Floral Presence",
                         "type": "ieffect2",
                         "buttons": [
@@ -9819,6 +9953,11 @@
                     ]
                   }
                 ]
+              },
+              {
+                "text": "*Constitution Saving Throw:* DC 19, each creature of the dragon’s choice within 120 feet. *Failure:* Target has the Unconscious condition for 1 minute. This effect ends for a creature if the creature takes damage or someone uses an action to wake it. If a target’s saving throw is successful, or the effect ends for it, the target is immune to this dragon’s Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -9844,9 +9983,14 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-10[healing]"
+                    "damage": "-10[heal]"
                   }
                 ]
+              },
+              {
+                "text": "The dragon regains 10 hit points at the start of its turn. If the dragon takes cold or necrotic damage, this trait doesn’t function at the start of the dragon’s next turn. The dragon dies only if it starts its turn with 0 hit points and doesn’t regenerate.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -10364,6 +10508,7 @@
                                         "type": "remove_ieffect"
                                       },
                                       {
+                                        "desc": "Immune to {caster.name}'s Overwhelming Spores for 24 hours.",
                                         "name": "Immune to Overwhelming Spores",
                                         "type": "ieffect2",
                                         "effects": {},
@@ -10384,6 +10529,7 @@
                     "type": "save",
                     "success": [
                       {
+                        "desc": "Immune to {caster.name}'s Overwhelming Spores for 24 hours.",
                         "name": "Immune to Overwhelming Spores",
                         "type": "ieffect2",
                         "effects": {},
@@ -10392,6 +10538,11 @@
                     ]
                   }
                 ]
+              },
+              {
+                "text": "The dragon releases a cloud of spores. *Wisdom Saving Throw:* DC 16, each creature of the dragon’s choice that is within 120 feet of the dragon and aware of it. *Failure:* Target has the Charmed condition for 1 minute. On its turn, a charmed creature must move up to its speed toward the dragon by the most direct route possible. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Overwhelming Spores for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -10494,6 +10645,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "A creature that starts its turn within 20 feet of the dragon must succeed on a DC 22 Constitution Saving Throw or gain one level of corruption. Creatures that don’t need to breathe are immune to this effect.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -10869,6 +11025,7 @@
                                         "type": "remove_ieffect"
                                       },
                                       {
+                                        "desc": "Immune to {caster.name}'s Vengeful Floral Presence for 24 hours.",
                                         "name": "Immune to Vengeful Floral Presence",
                                         "type": "ieffect2",
                                         "effects": {},
@@ -10889,6 +11046,7 @@
                     "type": "save",
                     "success": [
                       {
+                        "desc": "Immune to {caster.name}'s Vengeful Floral Presence for 24 hours.",
                         "name": "Immune to Vengeful Floral Presence",
                         "type": "ieffect2",
                         "effects": {},
@@ -10897,6 +11055,11 @@
                     ]
                   }
                 ]
+              },
+              {
+                "text": "The dragon enters a battle frenzy, driven by the ages-old fury inside it. *Wisdom Saving Throw:* DC 21, each creature of the dragon’s choice within 120 feet. *Failure:* a creature is vulnerable to all damage from the dragon’s attacks, and makes attack rolls against the dragon with advantage. These effects last for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effects on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Vengeful Floral Presence for the next 24 hours.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -10964,6 +11127,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "When the dragon takes fire damage, the flames ignite the toxins coating its scales creating a 40-foot-radius sphere of poisonous smoke centered on the dragon that remains until the end of the dragon’s next turn. Each creature in that area must make a DC 25 Constitution saving throw. On a failure, that creature is poisoned and blinded for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -11053,6 +11221,11 @@
                     ]
                   }
                 ]
+              },
+              {
+                "text": "The dragon chooses one creature within 15 feet of it that it can see. The target must make a contested Strength (Athletics) check against the dragon’s Strength (Athletics) check. If the dragon wins the contest, the target is pushed back up to 15 feet away from it to an unoccupied space. If the dragon wins the contest by 10 or more, the creature is sent flying and lands prone in the unoccupied space. If the target wins the contest, it can push the dragon up to 15 feet away from it to an unoccupied space.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 9
@@ -11087,6 +11260,7 @@
                         "damage": "{damage}"
                       },
                       {
+                        "desc": "Stunned until the start of {caster.name}'s next turn.",
                         "name": "Stunned",
                         "type": "ieffect2",
                         "effects": {},
@@ -11402,6 +11576,11 @@
                     "duration": "10"
                   }
                 ]
+              },
+              {
+                "text": "The dragon extends a protective force over any number of creatures of its choice it is aware of within 300 feet, not including itself. Targets gain resistance to the dragon’s choice of either fire, cold, lightning, necrotic, poison, psychic, or thunder damage. Additionally, whenever a target regains hit points from spells or potions, it regains the highest number possible for each die rolled. These effects last for 1 minute or until the dragon is incapacitated.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -11425,9 +11604,14 @@
                 "effects": [
                   {
                     "type": "damage",
-                    "damage": "-{healing}[healing]"
+                    "damage": "-{healing}[heal]"
                   }
                 ]
+              },
+              {
+                "text": "Light filtering through the dragon’s leaves takes on magical healing power. Each creature within a 20-foot radius of the dragon, including itself, regains 27 (6d8) hit points and is cured of the frightened and poisoned conditions. The dragon can’t use this action in darkness.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -11547,6 +11731,10 @@
                 "target": "each",
                 "effects": [
                   {
+                    "type": "damage",
+                    "damage": "4d8[bludgeoning]"
+                  },
+                  {
                     "dc": "26",
                     "adv": 0,
                     "fail": [
@@ -11574,6 +11762,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "If the dragon moves at least 30 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 18 (4d8) damage. If the target is a creature, it must succeed on a DC 26 Strength saving throw or be knocked prone.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -11600,7 +11793,28 @@
         },
         {
           "name": "Uproot",
-          "automation": null,
+          "automation": {
+            "_v": 2,
+            "name": "Uproot",
+            "automation": [
+              {
+                "type": "target",
+                "target": "each",
+                "effects": [
+                  {
+                    "type": "damage",
+                    "damage": "3d10[bludgeoning]"
+                  }
+                ]
+              },
+              {
+                "text": "The dragon moves up to its speed. Unattended objects and structures in its path take 16 (3d10) bludgeoning damage.",
+                "type": "text",
+                "title": ""
+              }
+            ],
+            "activation_type": 9
+          },
           "description": "The dragon moves up to its speed. Unattended objects and structures in its path take 16 (3d10) bludgeoning damage."
         },
         {
@@ -11626,6 +11840,11 @@
                     "duration": "1"
                   }
                 ]
+              },
+              {
+                "text": "The dragon digs its roots into the soil, regaining 27 (6d8) hit points and removing all levels of exhaustion affecting it. Once it uses this ability, the dragon’s speed becomes 0 until the end of its next turn.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 9

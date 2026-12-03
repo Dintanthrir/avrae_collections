@@ -35,6 +35,7 @@
                               "type": "remove_ieffect"
                             },
                             {
+                              "desc": "Immune to {caster.name}'s Overwhelming Spores for 24 hours.",
                               "name": "Immune to Overwhelming Spores",
                               "type": "ieffect2",
                               "effects": {},
@@ -55,6 +56,7 @@
           "type": "save",
           "success": [
             {
+              "desc": "Immune to {caster.name}'s Overwhelming Spores for 24 hours.",
               "name": "Immune to Overwhelming Spores",
               "type": "ieffect2",
               "effects": {},
@@ -63,6 +65,11 @@
           ]
         }
       ]
+    },
+    {
+      "text": "The dragon releases a cloud of spores. *Wisdom Saving Throw:* DC 16, each creature of the dragon\u2019s choice that is within 120 feet of the dragon and aware of it. *Failure:* Target has the Charmed condition for 1 minute. On its turn, a charmed creature must move up to its speed toward the dragon by the most direct route possible. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature\u2019s saving throw is successful or the effect ends for it, the creature is immune to the dragon\u2019s Overwhelming Spores for the next 24 hours.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

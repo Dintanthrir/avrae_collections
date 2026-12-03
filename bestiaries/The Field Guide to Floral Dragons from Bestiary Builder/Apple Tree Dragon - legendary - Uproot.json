@@ -1,0 +1,23 @@
+{
+  "_v": 2,
+  "name": "Uproot",
+  "automation": [
+    {
+      "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "type": "damage",
+          "damage": "3d10[bludgeoning]"
+        }
+      ]
+    },
+    {
+      "text": "The dragon moves up to its speed. Unattended objects and structures in its path take 16 (3d10) bludgeoning damage.",
+      "type": "text",
+      "title": ""
+    }
+  ],
+  "activation_type": 9,
+  "monster": "Apple Tree Dragon"
+}

@@ -19,6 +19,7 @@
               "damage": "{damage}"
             },
             {
+              "desc": "Deafened, repeat the saving throw at the end of each of your turns.",
               "name": "Deafened",
               "type": "ieffect2",
               "buttons": [
@@ -40,6 +41,13 @@
                           "success": [
                             {
                               "type": "remove_ieffect"
+                            },
+                            {
+                              "desc": "Immune to {caster.name}'s Roaring Floral Presence for 24 hours.",
+                              "name": "Immune to Roaring Floral Presence",
+                              "type": "ieffect2",
+                              "effects": {},
+                              "duration": "14400"
                             }
                           ]
                         }
@@ -58,6 +66,13 @@
             {
               "type": "damage",
               "damage": "({damage}) / 2"
+            },
+            {
+              "desc": "Immune to {caster.name}'s Roaring Floral Presence for 24 hours.",
+              "name": "Immune to Roaring Floral Presence",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "14400"
             }
           ]
         }

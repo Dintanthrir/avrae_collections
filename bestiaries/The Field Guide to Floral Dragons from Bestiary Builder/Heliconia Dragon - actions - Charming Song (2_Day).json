@@ -50,6 +50,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 13, Each creature within 60 feet of the dragon that can hear it. *Failure:* The target has the Charmed condition for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

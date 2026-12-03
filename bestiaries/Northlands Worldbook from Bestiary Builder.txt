@@ -10749,7 +10749,7 @@
       "xp": 41000,
       "tag": "",
       "gear": "",
-      "name": "Jotun",
+      "name": "Jotun (Northlands Worldbook)",
       "image": "",
       "faction": "",
       "alignment": "Chaotic Neutral",

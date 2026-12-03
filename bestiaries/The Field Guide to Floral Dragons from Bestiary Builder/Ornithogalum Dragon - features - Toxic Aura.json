@@ -55,6 +55,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "Any creature that starts its turn within 20 feet of the dragon must succeed on a DC 19 Constitution saving throw or be poisoned for 1 minute. An affected creature can repeat its saving throw at the end of each of its turns, ending the effect on a success.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,
