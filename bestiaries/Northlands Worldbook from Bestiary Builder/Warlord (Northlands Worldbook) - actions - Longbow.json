@@ -1,6 +1,6 @@
 {
   "_v": 2,
-  "name": "Dagger",
+  "name": "Longbow",
   "automation": [
     {
       "type": "target",
@@ -10,21 +10,21 @@
           "hit": [
             {
               "type": "damage",
-              "damage": "2d4 + 3 [Piercing] + 4d6 [Poison]",
+              "damage": "2d8 + 2 [Piercing]",
               "overheal": false
             }
           ],
           "miss": [],
           "type": "attack",
-          "attackBonus": "7"
+          "attackBonus": "5"
         }
       ]
     },
     {
-      "text": "*Melee or Ranged Attack Roll:* +7 to hit, reach 5 ft. or range 20/60., one target. *Hit:* 10 (2d4 + 3) Piercing damage plus 14 (4d6) Poison damage.",
+      "text": "*Ranged Attack Roll:* +5 to hit, range 150/600 ft., one target. *Hit:* 11 (2d8 + 2) Piercing damage.",
       "type": "text"
     }
   ],
   "activation_type": 1,
-  "monster": "Witch"
+  "monster": "Warlord (Northlands Worldbook)"
 }

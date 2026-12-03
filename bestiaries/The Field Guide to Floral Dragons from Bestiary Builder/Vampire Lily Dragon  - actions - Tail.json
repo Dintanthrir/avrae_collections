@@ -48,6 +48,9 @@
                 }
               ],
               "effects": {
+                "save_dis": [
+                  "dex"
+                ],
                 "attack_advantage": "-1"
               },
               "save_as": "grapple"

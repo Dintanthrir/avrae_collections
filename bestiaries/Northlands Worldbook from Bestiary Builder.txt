@@ -4436,6 +4436,11 @@
                     "damage": "-15[heal]"
                   }
                 ]
+              },
+              {
+                "text": "The fjord troll regains 15 Hit Points at the start of each of its turns. If the troll takes Acid or Fire damage, this trait doesn't function on the troll's next turn. The troll dies only if it starts its turn with 0 Hit Points and doesn't regenerate.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -6966,6 +6971,11 @@
                     "damage": "-15[heal]"
                   }
                 ]
+              },
+              {
+                "text": "The glacial troll regains 15 Hit Points at the start of each of its turns. If the glacial troll takes Acid or Fire damage, this trait doesn't function on the glacial troll's next turn. The glacial troll dies only if it starts its turn with 0 Hit Points and doesn't regenerate.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -11551,8 +11561,8 @@
       },
       "hp": {
         "override": null,
-        "numOfHitDie": 1,
-        "sizeOfHitDie": 8
+        "numOfHitDie": 8,
+        "sizeOfHitDie": 10
       },
       "immunities": [],
       "resistances": [
@@ -13901,7 +13911,7 @@
       },
       "hp": {
         "override": null,
-        "numOfHitDie": 15,
+        "numOfHitDie": 26,
         "sizeOfHitDie": 8
       },
       "immunities": [
@@ -20921,7 +20931,7 @@
       "xp": 1800,
       "tag": "",
       "gear": "Battleaxe, Chain Mail, Longbow, Shield",
-      "name": "Warlord",
+      "name": "Warlord (Northlands Worldbook)",
       "image": "",
       "faction": "",
       "alignment": "Neutral",
@@ -22018,7 +22028,7 @@
       "xp": 5000,
       "tag": "",
       "gear": "Dagger",
-      "name": "Witch",
+      "name": "Witch (Northlands Worldbook)",
       "image": "",
       "faction": "",
       "alignment": "Any Alignment",

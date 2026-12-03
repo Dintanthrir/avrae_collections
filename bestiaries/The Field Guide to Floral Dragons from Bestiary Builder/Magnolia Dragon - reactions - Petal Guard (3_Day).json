@@ -16,6 +16,11 @@
           "tick_on_caster": true
         }
       ]
+    },
+    {
+      "text": "When an attack roll is made against a creature within 10 feet of the dragon, the dragon can spread its wings as a protective shield, granting the creature a +5 bonus to AC until the start of the dragon\u2019s next turn.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 4,

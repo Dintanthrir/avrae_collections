@@ -24,6 +24,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "The dragon puffs up and flutters its petals. *Wisdom Saving Throw:* Each hostile creature of the dragon\u2019s choice within 30 feet. *Failure:* The target has disadvantage on all attack rolls made against the dragon and its allies until the start of the dragon\u2019s next turn.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 3,

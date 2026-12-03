@@ -1,6 +1,6 @@
 {
   "_v": 2,
-  "name": "Eldritch Burst",
+  "name": "Dagger",
   "automation": [
     {
       "type": "target",
@@ -10,21 +10,21 @@
           "hit": [
             {
               "type": "damage",
-              "damage": "4d6 + 4 [Force]",
+              "damage": "2d4 + 3 [Piercing] + 4d6 [Poison]",
               "overheal": false
             }
           ],
           "miss": [],
           "type": "attack",
-          "attackBonus": "8"
+          "attackBonus": "7"
         }
       ]
     },
     {
-      "text": "*Melee or Ranged Attack Roll:* +8 to hit, reach 5 ft., or range 120 ft., one target. *Hit:* 18 (4d6 + 4) Force damage.",
+      "text": "*Melee or Ranged Attack Roll:* +7 to hit, reach 5 ft. or range 20/60., one target. *Hit:* 10 (2d4 + 3) Piercing damage plus 14 (4d6) Poison damage.",
       "type": "text"
     }
   ],
   "activation_type": 1,
-  "monster": "Witch"
+  "monster": "Witch (Northlands Worldbook)"
 }

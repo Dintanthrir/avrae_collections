@@ -5102,6 +5102,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon puffs up and flutters its petals. *Wisdom Saving Throw:* Each hostile creature of the dragon’s choice within 30 feet. *Failure:* The target has disadvantage on all attack rolls made against the dragon and its allies until the start of the dragon’s next turn.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 3
@@ -5268,6 +5273,11 @@
                     "tick_on_caster": true
                   }
                 ]
+              },
+              {
+                "text": "When an attack roll is made against a creature within 10 feet of the dragon, the dragon can spread its wings as a protective shield, granting the creature a +5 bonus to AC until the start of the dragon’s next turn.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 4
@@ -7066,6 +7076,9 @@
                           }
                         ],
                         "effects": {
+                          "save_dis": [
+                            "dex"
+                          ],
                           "attack_advantage": "-1"
                         },
                         "save_as": "grapple"
@@ -9900,6 +9913,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon beats its wings. *Dexterity Saving Throw:* DC 21, each creature within 10 feet. *Failure:* 15 (2d6 + 8) Bludgeoning damage and the target has the Prone condition. *Failure or Success:* The dragon flies up to half its flying speed.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 9

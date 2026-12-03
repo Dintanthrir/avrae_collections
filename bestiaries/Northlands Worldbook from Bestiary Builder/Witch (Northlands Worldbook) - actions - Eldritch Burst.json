@@ -1,6 +1,6 @@
 {
   "_v": 2,
-  "name": "Battleaxe",
+  "name": "Eldritch Burst",
   "automation": [
     {
       "type": "target",
@@ -10,21 +10,21 @@
           "hit": [
             {
               "type": "damage",
-              "damage": "2d8 + 4 [Slashing]",
+              "damage": "4d6 + 4 [Force]",
               "overheal": false
             }
           ],
           "miss": [],
           "type": "attack",
-          "attackBonus": "7"
+          "attackBonus": "8"
         }
       ]
     },
     {
-      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) Slashing damage.",
+      "text": "*Melee or Ranged Attack Roll:* +8 to hit, reach 5 ft., or range 120 ft., one target. *Hit:* 18 (4d6 + 4) Force damage.",
       "type": "text"
     }
   ],
   "activation_type": 1,
-  "monster": "Warlord"
+  "monster": "Witch (Northlands Worldbook)"
 }

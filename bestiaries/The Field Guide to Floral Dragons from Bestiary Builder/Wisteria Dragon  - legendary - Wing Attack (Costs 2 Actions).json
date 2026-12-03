@@ -43,6 +43,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "The dragon beats its wings. *Dexterity Saving Throw:* DC 21, each creature within 10 feet. *Failure:* 15 (2d6 + 8) Bludgeoning damage and the target has the Prone condition. *Failure or Success:* The dragon flies up to half its flying speed.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 9,

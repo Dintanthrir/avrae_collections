@@ -1,6 +1,6 @@
 {
   "_v": 2,
-  "name": "Longbow",
+  "name": "Battleaxe",
   "automation": [
     {
       "type": "target",
@@ -10,21 +10,21 @@
           "hit": [
             {
               "type": "damage",
-              "damage": "2d8 + 2 [Piercing]",
+              "damage": "2d8 + 4 [Slashing]",
               "overheal": false
             }
           ],
           "miss": [],
           "type": "attack",
-          "attackBonus": "5"
+          "attackBonus": "7"
         }
       ]
     },
     {
-      "text": "*Ranged Attack Roll:* +5 to hit, range 150/600 ft., one target. *Hit:* 11 (2d8 + 2) Piercing damage.",
+      "text": "*Melee Attack Roll:* +7 to hit, reach 5 ft., one target. *Hit:* 13 (2d8 + 4) Slashing damage.",
       "type": "text"
     }
   ],
   "activation_type": 1,
-  "monster": "Warlord"
+  "monster": "Warlord (Northlands Worldbook)"
 }
