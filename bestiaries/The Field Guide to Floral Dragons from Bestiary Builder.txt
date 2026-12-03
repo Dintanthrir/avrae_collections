@@ -5485,51 +5485,46 @@
                         "overheal": false
                       },
                       {
-                        "type": "target",
-                        "target": "each",
-                        "effects": [
+                        "dc": "15",
+                        "adv": 0,
+                        "fail": [
                           {
-                            "dc": "15",
-                            "adv": 0,
-                            "fail": [
+                            "desc": "1d8 poison damage at the start of each turn until you or another creature use an action to wipe the poison away.",
+                            "name": "Poisoned Bite",
+                            "type": "ieffect2",
+                            "buttons": [
                               {
-                                "name": "Poisoned Bite",
-                                "type": "ieffect2",
-                                "buttons": [
+                                "label": "Poisoned Bite",
+                                "style": "4",
+                                "automation": [
                                   {
-                                    "label": "Poisoned Bite",
-                                    "style": "4",
-                                    "automation": [
+                                    "type": "target",
+                                    "target": "self",
+                                    "effects": [
                                       {
-                                        "type": "target",
-                                        "target": "self",
-                                        "effects": [
-                                          {
-                                            "type": "damage",
-                                            "damage": "1d8[poison]"
-                                          }
-                                        ]
-                                      }
-                                    ]
-                                  },
-                                  {
-                                    "label": "Wipe Away Poison",
-                                    "style": "3",
-                                    "automation": [
-                                      {
-                                        "type": "remove_ieffect"
+                                        "type": "damage",
+                                        "damage": "1d8[poison]"
                                       }
                                     ]
                                   }
-                                ],
-                                "effects": {}
+                                ]
+                              },
+                              {
+                                "label": "Wipe Away Poison",
+                                "style": "3",
+                                "automation": [
+                                  {
+                                    "type": "remove_ieffect"
+                                  }
+                                ]
                               }
                             ],
-                            "stat": "con",
-                            "type": "save",
-                            "success": []
+                            "effects": {}
                           }
-                        ]
+                        ],
+                        "stat": "con",
+                        "type": "save",
+                        "success": []
                       }
                     ],
                     "miss": [],
@@ -5921,6 +5916,7 @@
                             "adv": 0,
                             "fail": [
                               {
+                                "desc": "1d8 poison damage at the start of each of its turns until you or another creature use an action to wipe the poison away.",
                                 "name": "Poisoned Bite",
                                 "type": "ieffect2",
                                 "buttons": [
@@ -8107,6 +8103,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "The dragon slams its forefeet into the ground. *Dexterity Saving Throw:* DC 19, each creature within 15 feet of the dragon. *Failure:* The target has the Prone condition. *Failure or Success:* The ground in a 15-foot radius circle centered on the dragon becomes difficult terrain.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1

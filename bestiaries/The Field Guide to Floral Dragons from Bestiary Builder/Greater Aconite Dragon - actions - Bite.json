@@ -22,6 +22,7 @@
                   "adv": 0,
                   "fail": [
                     {
+                      "desc": "1d8 poison damage at the start of each of its turns until you or another creature use an action to wipe the poison away.",
                       "name": "Poisoned Bite",
                       "type": "ieffect2",
                       "buttons": [

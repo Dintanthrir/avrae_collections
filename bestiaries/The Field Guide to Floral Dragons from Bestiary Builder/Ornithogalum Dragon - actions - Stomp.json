@@ -34,6 +34,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "The dragon slams its forefeet into the ground. *Dexterity Saving Throw:* DC 19, each creature within 15 feet of the dragon. *Failure:* The target has the Prone condition. *Failure or Success:* The ground in a 15-foot radius circle centered on the dragon becomes difficult terrain.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,
