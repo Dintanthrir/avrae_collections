@@ -19404,6 +19404,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "*Wisdom Saving Throw:* DC 11 One creature the vedaja can see within 30 feet. *Failure:* The target has the Frightened condition until the end of the vedaja's next turn. While Frightened, the target has the Paralyzed condition.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
