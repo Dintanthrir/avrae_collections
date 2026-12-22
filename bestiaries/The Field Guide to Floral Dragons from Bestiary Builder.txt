@@ -6199,7 +6199,7 @@
                 ]
               },
               {
-                "text": "The dragon’s lure glows with an enticing light. *Wisdom Saving Throw:* DC 15, any creatures that can see the lure. A creature that is unaware that the lure is part of the dragon makes this saving throw at disadvantage. *Failure:* the target is charmed by the dragon until it takes damage. A charmed target must move on its turn toward the dragon by the most direct route. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature’s saving throw is successful or the effect ends for it, the creature is immune to the dragon’s Bioluminescent Floral Presence for the next 24 hours.",
+                "text": "The dragon snacks on a nearby clematis dragon or similar creature, regaining 9 (2d6 + 2) hit points.",
                 "type": "text",
                 "title": ""
               }
@@ -9334,8 +9334,13 @@
             "name": "Fungal Presence",
             "automation": [
               {
-                "dice": "d10[poison] + 3d10[necrotic]",
-                "name": "damage",
+                "dice": "d10[poison]",
+                "name": "damage_poison",
+                "type": "roll"
+              },
+              {
+                "dice": "3d10[necrotic]",
+                "name": "damage_necrotic",
                 "type": "roll"
               },
               {
@@ -9347,7 +9352,11 @@
                     "fail": [
                       {
                         "type": "damage",
-                        "damage": "{damage}"
+                        "damage": "{damage_poison}"
+                      },
+                      {
+                        "type": "damage",
+                        "damage": "{damage_necrotic}"
                       },
                       {
                         "name": "Corruption",
@@ -9361,7 +9370,11 @@
                     "success": [
                       {
                         "type": "damage",
-                        "damage": "({damage}) / 2"
+                        "damage": "({damage_poison}) / 2"
+                      },
+                      {
+                        "type": "damage",
+                        "damage": "({damage_necrotic}) / 2"
                       },
                       {
                         "name": "Immune to Fungal Presence",
@@ -11186,8 +11199,18 @@
                   {
                     "fail": [
                       {
+                        "text": "The target is pushed back up to 15 feet away from it to an unoccupied space.",
+                        "type": "text",
+                        "title": ""
+                      },
+                      {
                         "type": "condition",
                         "onTrue": [
+                          {
+                            "text": "The target is sent flying and lands prone in the unoccupied space.",
+                            "type": "text",
+                            "title": ""
+                          },
                           {
                             "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
                             "name": "Prone",
@@ -11208,14 +11231,20 @@
                           }
                         ],
                         "onFalse": [],
-                        "condition": "lastCheckRollTotal <= lastCheckDC - 10"
+                        "condition": "lastCheckRollTotal <= lastContestRollTotal - 10"
                       }
                     ],
                     "type": "check",
                     "ability": [
                       "athletics"
                     ],
-                    "success": [],
+                    "success": [
+                      {
+                        "text": "The target wins the contest, it can push the dragon up to 15 feet away from it to an unoccupied space.",
+                        "type": "text",
+                        "title": ""
+                      }
+                    ],
                     "contestAbility": [
                       "athletics"
                     ]

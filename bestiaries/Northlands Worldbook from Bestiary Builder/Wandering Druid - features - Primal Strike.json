@@ -11,6 +11,11 @@
           "damage": "1d8[{choice or 'cold'}]"
         }
       ]
+    },
+    {
+      "text": "Once on each of its turns, when the druid hits a creature with an attack, it deals an extra 1d8 Cold, Fire, Lightning, or Thunder damage (chosen on a successful hit).",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 2,

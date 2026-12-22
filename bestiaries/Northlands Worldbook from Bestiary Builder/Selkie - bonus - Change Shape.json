@@ -22,6 +22,11 @@
           }
         }
       ]
+    },
+    {
+      "text": "The selkie magically transforms into a Medium seal or back into its true form, which is Fey. Its statistics, other than its AC, size, and Speed, are the same in each form. Any equipment it is wearing or carrying transforms with it. It reverts to its true form if it dies. If the selkie is in its true form, it can't use this Bonus Action unless it is wearing or carrying its bound sealskin.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 3,

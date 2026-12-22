@@ -24,8 +24,15 @@
           "effects": {}
         },
         {
-          "type": "temphp",
-          "amount": "18"
+          "type": "condition",
+          "onTrue": [
+            {
+              "type": "temphp",
+              "amount": "18"
+            }
+          ],
+          "onFalse": [],
+          "condition": "caster.temp_hp < 18"
         }
       ]
     },

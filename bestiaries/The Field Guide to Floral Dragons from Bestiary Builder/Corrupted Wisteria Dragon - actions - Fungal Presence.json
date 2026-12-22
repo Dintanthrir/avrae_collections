@@ -3,8 +3,13 @@
   "name": "Fungal Presence",
   "automation": [
     {
-      "dice": "d10[poison] + 3d10[necrotic]",
-      "name": "damage",
+      "dice": "d10[poison]",
+      "name": "damage_poison",
+      "type": "roll"
+    },
+    {
+      "dice": "3d10[necrotic]",
+      "name": "damage_necrotic",
       "type": "roll"
     },
     {
@@ -16,7 +21,11 @@
           "fail": [
             {
               "type": "damage",
-              "damage": "{damage}"
+              "damage": "{damage_poison}"
+            },
+            {
+              "type": "damage",
+              "damage": "{damage_necrotic}"
             },
             {
               "name": "Corruption",
@@ -30,7 +39,11 @@
           "success": [
             {
               "type": "damage",
-              "damage": "({damage}) / 2"
+              "damage": "({damage_poison}) / 2"
+            },
+            {
+              "type": "damage",
+              "damage": "({damage_necrotic}) / 2"
             },
             {
               "name": "Immune to Fungal Presence",

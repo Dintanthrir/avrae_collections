@@ -8,6 +8,7 @@
       "effects": [
         {
           "end": true,
+          "desc": "Advantage on attack rolls and saving throws until the end of the shaman's next turn.",
           "name": "Inspire Ferocity",
           "type": "ieffect2",
           "effects": {
@@ -72,6 +73,11 @@
           "stacking": true
         }
       ]
+    },
+    {
+      "text": "The shaman inspires ferocity in up to three creatures it can see. Those targets have Advantage on attack rolls and saving throws until the end of the shaman's next turn and gain 10 Temporary Hit Points.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 3,

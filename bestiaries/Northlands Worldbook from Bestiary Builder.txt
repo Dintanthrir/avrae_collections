@@ -10478,8 +10478,13 @@
             "name": "Icy Sweep (Recharge 5–6)",
             "automation": [
               {
-                "dice": "8d8 [Bludgeoning] + 12d8 [Cold]",
-                "name": "damage",
+                "dice": "8d8 [Bludgeoning]",
+                "name": "damage_bludgeoning",
+                "type": "roll"
+              },
+              {
+                "dice": "12d8 [Cold]",
+                "name": "damage_cold",
                 "type": "roll"
               },
               {
@@ -10488,10 +10493,15 @@
                 "effects": [
                   {
                     "dc": "23",
+                    "adv": 0,
                     "fail": [
                       {
                         "type": "damage",
-                        "damage": "{damage}"
+                        "damage": "{damage_bludgeoning}"
+                      },
+                      {
+                        "type": "damage",
+                        "damage": "{damage_cold}"
                       },
                       {
                         "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
@@ -10517,7 +10527,11 @@
                     "success": [
                       {
                         "type": "damage",
-                        "damage": "({damage}) / 2"
+                        "damage": "({damage_bludgeoning}) / 2"
+                      },
+                      {
+                        "type": "damage",
+                        "damage": "({damage_cold}) / 2"
                       }
                     ]
                   }
@@ -15060,6 +15074,11 @@
                     }
                   }
                 ]
+              },
+              {
+                "text": "The selkie magically transforms into a Medium seal or back into its true form, which is Fey. Its statistics, other than its AC, size, and Speed, are the same in each form. Any equipment it is wearing or carrying transforms with it. It reverts to its true form if it dies. If the selkie is in its true form, it can't use this Bonus Action unless it is wearing or carrying its bound sealskin.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 3
@@ -15412,6 +15431,7 @@
                 "effects": [
                   {
                     "end": true,
+                    "desc": "Advantage on attack rolls and saving throws until the end of the shaman's next turn.",
                     "name": "Inspire Ferocity",
                     "type": "ieffect2",
                     "effects": {
@@ -15476,6 +15496,11 @@
                     "stacking": true
                   }
                 ]
+              },
+              {
+                "text": "The shaman inspires ferocity in up to three creatures it can see. Those targets have Advantage on attack rolls and saving throws until the end of the shaman's next turn and gain 10 Temporary Hit Points.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 3
@@ -16647,14 +16672,43 @@
                 "effects": [
                   {
                     "dc": "17",
+                    "adv": 0,
                     "fail": [
                       {
                         "type": "damage",
                         "damage": "{damage}"
                       },
                       {
+                        "desc": "Disadvantage on D20 Tests for 1 minute. A creature can make a save at the end of each of its turns to end this effect.",
                         "name": "Destiny Distortion Wave",
                         "type": "ieffect2",
+                        "buttons": [
+                          {
+                            "verb": "attempts to",
+                            "label": "Resist Destiny Distortion",
+                            "style": "3",
+                            "automation": [
+                              {
+                                "type": "target",
+                                "target": "self",
+                                "effects": [
+                                  {
+                                    "dc": "17",
+                                    "adv": 0,
+                                    "fail": [],
+                                    "stat": "wis",
+                                    "type": "save",
+                                    "success": [
+                                      {
+                                        "type": "remove_ieffect"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
                         "effects": {
                           "save_dis": [
                             "all"
@@ -16836,7 +16890,7 @@
             "phrase": "*Trigger:* The skein witch succeeds on a saving throw against a spell of 4th level or lower that targets only the skein witch. *Response:* The spell has no effect. If the skein witch succeeds on the saving throw by 5 or more, the spell is reflected back at the spellcaster, using the slot level, spell save DC, attack bonus, and spellcasting ability of the caster.",
             "automation": [
               {
-                "text": "",
+                "text": "*Trigger:* The skein witch succeeds on a saving throw against a spell of 4th level or lower that targets only the skein witch. *Response:* The spell has no effect. If the skein witch succeeds on the saving throw by 5 or more, the spell is reflected back at the spellcaster, using the slot level, spell save DC, attack bonus, and spellcasting ability of the caster.",
                 "type": "text",
                 "title": ""
               }
@@ -17182,6 +17236,7 @@
                 "target": "self",
                 "effects": [
                   {
+                    "desc": "The skeljaskra curls into a ball until the start of its next turn.",
                     "name": "Armored Ball",
                     "type": "ieffect2",
                     "effects": {
@@ -17194,6 +17249,11 @@
                     "duration": "1"
                   }
                 ]
+              },
+              {
+                "text": "*Trigger:* The skeljaskra takes 10 or more Bludgeoning, Piercing, or Slashing damage from a single source. *Response:* The skeljaskra curls into a ball until the start of its next turn. While this effect lasts, the creature has Resistance to Bludgeoning, Piercing, and Slashing damage and has the Incapacitated condition.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 4
@@ -19892,8 +19952,15 @@
                     "effects": {}
                   },
                   {
-                    "type": "temphp",
-                    "amount": "18"
+                    "type": "condition",
+                    "onTrue": [
+                      {
+                        "type": "temphp",
+                        "amount": "18"
+                      }
+                    ],
+                    "onFalse": [],
+                    "condition": "caster.temp_hp < 18"
                   }
                 ]
               },
@@ -20082,6 +20149,11 @@
                     "damage": "1d8[{choice or 'cold'}]"
                   }
                 ]
+              },
+              {
+                "text": "Once on each of its turns, when the druid hits a creature with an attack, it deals an extra 1d8 Cold, Fire, Lightning, or Thunder damage (chosen on a successful hit).",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 2
@@ -20701,6 +20773,7 @@
                     "adv": 0,
                     "fail": [
                       {
+                        "desc": "Disadvantage on attack rolls until the start of the warlord's next turn.",
                         "name": "Intimidated",
                         "type": "ieffect2",
                         "effects": {
@@ -20715,6 +20788,11 @@
                     "success": []
                   }
                 ]
+              },
+              {
+                "text": "*Wisdom Saving Throw:* DC 14 One creature the warlord can see within 30 feet. *Failure:* The target has Disadvantage on attack rolls until the start of the warlord's next turn.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 3

@@ -3,8 +3,13 @@
   "name": "Icy Sweep (Recharge 5\u20136)",
   "automation": [
     {
-      "dice": "8d8 [Bludgeoning] + 12d8 [Cold]",
-      "name": "damage",
+      "dice": "8d8 [Bludgeoning]",
+      "name": "damage_bludgeoning",
+      "type": "roll"
+    },
+    {
+      "dice": "12d8 [Cold]",
+      "name": "damage_cold",
       "type": "roll"
     },
     {
@@ -13,10 +18,15 @@
       "effects": [
         {
           "dc": "23",
+          "adv": 0,
           "fail": [
             {
               "type": "damage",
-              "damage": "{damage}"
+              "damage": "{damage_bludgeoning}"
+            },
+            {
+              "type": "damage",
+              "damage": "{damage_cold}"
             },
             {
               "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
@@ -42,7 +52,11 @@
           "success": [
             {
               "type": "damage",
-              "damage": "({damage}) / 2"
+              "damage": "({damage_bludgeoning}) / 2"
+            },
+            {
+              "type": "damage",
+              "damage": "({damage_cold}) / 2"
             }
           ]
         }

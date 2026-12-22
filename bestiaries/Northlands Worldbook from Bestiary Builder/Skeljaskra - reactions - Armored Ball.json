@@ -9,6 +9,7 @@
       "target": "self",
       "effects": [
         {
+          "desc": "The skeljaskra curls into a ball until the start of its next turn.",
           "name": "Armored Ball",
           "type": "ieffect2",
           "effects": {
@@ -21,6 +22,11 @@
           "duration": "1"
         }
       ]
+    },
+    {
+      "text": "*Trigger:* The skeljaskra takes 10 or more Bludgeoning, Piercing, or Slashing damage from a single source. *Response:* The skeljaskra curls into a ball until the start of its next turn. While this effect lasts, the creature has Resistance to Bludgeoning, Piercing, and Slashing damage and has the Incapacitated condition.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 4,

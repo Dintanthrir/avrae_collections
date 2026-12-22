@@ -11,6 +11,7 @@
           "adv": 0,
           "fail": [
             {
+              "desc": "Disadvantage on attack rolls until the start of the warlord's next turn.",
               "name": "Intimidated",
               "type": "ieffect2",
               "effects": {
@@ -25,6 +26,11 @@
           "success": []
         }
       ]
+    },
+    {
+      "text": "*Wisdom Saving Throw:* DC 14 One creature the warlord can see within 30 feet. *Failure:* The target has Disadvantage on attack rolls until the start of the warlord's next turn.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 3,

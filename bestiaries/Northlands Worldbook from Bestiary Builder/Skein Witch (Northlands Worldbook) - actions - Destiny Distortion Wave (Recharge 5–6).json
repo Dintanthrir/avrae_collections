@@ -13,14 +13,43 @@
       "effects": [
         {
           "dc": "17",
+          "adv": 0,
           "fail": [
             {
               "type": "damage",
               "damage": "{damage}"
             },
             {
+              "desc": "Disadvantage on D20 Tests for 1 minute. A creature can make a save at the end of each of its turns to end this effect.",
               "name": "Destiny Distortion Wave",
               "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "attempts to",
+                  "label": "Resist Destiny Distortion",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "17",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "wis",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
               "effects": {
                 "save_dis": [
                   "all"
