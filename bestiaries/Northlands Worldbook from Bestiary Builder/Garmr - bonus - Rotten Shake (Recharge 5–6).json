@@ -4,6 +4,86 @@
   "automation": [
     {
       "type": "target",
+      "target": "each",
+      "effects": [
+        {
+          "dc": "13",
+          "adv": 0,
+          "fail": [
+            {
+              "desc": "The target is infested with maggots, taking 3 (1d6) Necrotic damage at the beginning of each of its turns. An infested target can make another saving throw at the end of each of its turns to end the effect, and the maggots are burnt away if it takes at least 5 Acid or Fire damage.",
+              "name": "Maggot Infestation",
+              "type": "ieffect2",
+              "buttons": [
+                {
+                  "verb": "is infested with",
+                  "label": "Maggots",
+                  "style": "4",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "type": "damage",
+                          "damage": "1d6[necrotic]"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "verb": "attempts to",
+                  "label": "Remove Maggots",
+                  "style": "3",
+                  "automation": [
+                    {
+                      "type": "target",
+                      "target": "self",
+                      "effects": [
+                        {
+                          "dc": "13",
+                          "adv": 0,
+                          "fail": [],
+                          "stat": "dex",
+                          "type": "save",
+                          "success": [
+                            {
+                              "type": "remove_ieffect"
+                            },
+                            {
+                              "desc": "Immune to Maggoty Hide for 1 hour.",
+                              "name": "Immune to Maggoty Hide",
+                              "type": "ieffect2",
+                              "effects": {},
+                              "duration": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "effects": {}
+            }
+          ],
+          "stat": "dex",
+          "type": "save",
+          "success": [
+            {
+              "desc": "Immune to Maggoty Hide for 1 hour.",
+              "name": "Immune to Maggoty Hide",
+              "type": "ieffect2",
+              "effects": {},
+              "duration": "600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "target",
       "target": "self",
       "effects": [
         {

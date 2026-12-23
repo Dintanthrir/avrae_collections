@@ -5,6 +5,11 @@
     {
       "id": 2619102,
       "type": "spell"
+    },
+    {
+      "text": "The fossegrim casts Disguise Self. It can appear as a Small or Medium Humanoid.",
+      "type": "text",
+      "title": ""
     }
   ],
   "activation_type": 1,

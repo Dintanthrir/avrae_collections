@@ -5200,6 +5200,11 @@
               {
                 "id": 2619102,
                 "type": "spell"
+              },
+              {
+                "text": "The fossegrim casts Disguise Self. It can appear as a Small or Medium Humanoid.",
+                "type": "text",
+                "title": ""
               }
             ],
             "activation_type": 1
@@ -5965,6 +5970,86 @@
             "automation": [
               {
                 "type": "target",
+                "target": "each",
+                "effects": [
+                  {
+                    "dc": "13",
+                    "adv": 0,
+                    "fail": [
+                      {
+                        "desc": "The target is infested with maggots, taking 3 (1d6) Necrotic damage at the beginning of each of its turns. An infested target can make another saving throw at the end of each of its turns to end the effect, and the maggots are burnt away if it takes at least 5 Acid or Fire damage.",
+                        "name": "Maggot Infestation",
+                        "type": "ieffect2",
+                        "buttons": [
+                          {
+                            "verb": "is infested with",
+                            "label": "Maggots",
+                            "style": "4",
+                            "automation": [
+                              {
+                                "type": "target",
+                                "target": "self",
+                                "effects": [
+                                  {
+                                    "type": "damage",
+                                    "damage": "1d6[necrotic]"
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "verb": "attempts to",
+                            "label": "Remove Maggots",
+                            "style": "3",
+                            "automation": [
+                              {
+                                "type": "target",
+                                "target": "self",
+                                "effects": [
+                                  {
+                                    "dc": "13",
+                                    "adv": 0,
+                                    "fail": [],
+                                    "stat": "dex",
+                                    "type": "save",
+                                    "success": [
+                                      {
+                                        "type": "remove_ieffect"
+                                      },
+                                      {
+                                        "desc": "Immune to Maggoty Hide for 1 hour.",
+                                        "name": "Immune to Maggoty Hide",
+                                        "type": "ieffect2",
+                                        "effects": {},
+                                        "duration": "600"
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        "effects": {}
+                      }
+                    ],
+                    "stat": "dex",
+                    "type": "save",
+                    "success": [
+                      {
+                        "desc": "Immune to Maggoty Hide for 1 hour.",
+                        "name": "Immune to Maggoty Hide",
+                        "type": "ieffect2",
+                        "effects": {},
+                        "duration": "600"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "target",
                 "target": "self",
                 "effects": [
                   {
@@ -6176,6 +6261,7 @@
                     "adv": 0,
                     "fail": [
                       {
+                        "desc": "The target is infested with maggots, taking 3 (1d6) Necrotic damage at the beginning of each of its turns. An infested target can make another saving throw at the end of each of its turns to end the effect, and the maggots are burnt away if it takes at least 5 Acid or Fire damage.",
                         "name": "Maggot Infestation",
                         "type": "ieffect2",
                         "buttons": [
@@ -6216,6 +6302,7 @@
                                         "type": "remove_ieffect"
                                       },
                                       {
+                                        "desc": "Immune to Maggoty Hide for 1 hour.",
                                         "name": "Immune to Maggoty Hide",
                                         "type": "ieffect2",
                                         "effects": {},
@@ -6235,6 +6322,7 @@
                     "type": "save",
                     "success": [
                       {
+                        "desc": "Immune to Maggoty Hide for 1 hour.",
                         "name": "Immune to Maggoty Hide",
                         "type": "ieffect2",
                         "effects": {},
@@ -6920,7 +7008,27 @@
             "phrase": "Nonmagical flames within 15 feet of the troll are snuffed out. Ongoing magical flames, such as those from a Flaming Sphere or Wall of Fire spell, also have a chance of being snuffed out. If any part of such a magical flame overlaps with the aura, the caster must make a DC 16 Constitution saving throw. *Failure:* The spell ends. If the caster succeeds on the save, they do not need to make additional saves for that casting of that spell.",
             "automation": [
               {
-                "text": "",
+                "type": "target",
+                "target": "each",
+                "effects": [
+                  {
+                    "dc": "16",
+                    "adv": 0,
+                    "fail": [
+                      {
+                        "text": "Magical flames are extinguished.",
+                        "type": "text",
+                        "title": ""
+                      }
+                    ],
+                    "stat": "con",
+                    "type": "save",
+                    "success": []
+                  }
+                ]
+              },
+              {
+                "text": "Nonmagical flames within 15 feet of the troll are snuffed out. Ongoing magical flames, such as those from a Flaming Sphere or Wall of Fire spell, also have a chance of being snuffed out. If any part of such a magical flame overlaps with the aura, the caster must make a DC 16 Constitution saving throw. *Failure:* The spell ends. If the caster succeeds on the save, they do not need to make additional saves for that casting of that spell.",
                 "type": "text",
                 "title": ""
               }
