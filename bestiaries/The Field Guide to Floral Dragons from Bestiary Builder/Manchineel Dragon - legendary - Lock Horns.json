@@ -9,8 +9,18 @@
         {
           "fail": [
             {
+              "text": "The target is pushed back up to 15 feet away from it to an unoccupied space.",
+              "type": "text",
+              "title": ""
+            },
+            {
               "type": "condition",
               "onTrue": [
+                {
+                  "text": "The target is sent flying and lands prone in the unoccupied space.",
+                  "type": "text",
+                  "title": ""
+                },
                 {
                   "desc": "A prone creature's only movement option is to crawl, unless it stands up and thereby ends the condition",
                   "name": "Prone",
@@ -31,14 +41,20 @@
                 }
               ],
               "onFalse": [],
-              "condition": "lastCheckRollTotal <= lastCheckDC - 10"
+              "condition": "lastCheckRollTotal <= lastContestRollTotal - 10"
             }
           ],
           "type": "check",
           "ability": [
             "athletics"
           ],
-          "success": [],
+          "success": [
+            {
+              "text": "The target wins the contest, it can push the dragon up to 15 feet away from it to an unoccupied space.",
+              "type": "text",
+              "title": ""
+            }
+          ],
           "contestAbility": [
             "athletics"
           ]
